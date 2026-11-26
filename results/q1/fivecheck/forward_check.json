@@ -1,0 +1,14 @@
+{
+  "held_date": {
+    "rows": 108,
+    "folds": 16,
+    "decision_changes": 0,
+    "max_abs_probability_error": 8.791685436548846e-06
+  },
+  "forward_year": {
+    "rows": 81,
+    "folds": 1,
+    "decision_changes": 0,
+    "max_abs_probability_error": 7.4505801650470715e-06
+  }
+}

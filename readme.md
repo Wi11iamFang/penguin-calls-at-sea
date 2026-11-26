@@ -4,11 +4,15 @@
 
 后续建模与论文写作以[团队确认的四问研究主线](research_plan.md)为入口。第 1 问已完成，模型成绩、检验结果及局限见[第 1 问自评](review_q1.md)。
 
+**第 1 问正文采用 fivecheck 的经典嵌套选模。** 主流程逐日留出认对 **67/108，准确率 62.04%，平衡准确率 59.44%，宏 F1 0.5951**。2021 年训练、2022 年测试时，认对 **35/81，准确率 43.21%，平衡准确率 47.82%，宏 F1 0.4298**。双视图 TabICLv2 和我方两阶段模型作为对照。两阶段同时报告原有硬分流与概率融合的完整结果。[逐日成绩](results/q1/fivecheck/daily_scores.csv) · [跨年成绩](results/q1/fivecheck/year_scores.csv)
+
+双视图逐日／跨年分别认对 **59/108、34/81**，我方两阶段硬分流为 **55/108、37/81**，我方两阶段概率融合为 **57/108、40/81**。跨年时经典主流程找回 15/19 条双声型，软融合找回 2/19 条。自评中列有各方案的查准率、宏 F1、概率损失与类别取舍。[第 1 问自评](review_q1.md)
+
 ## 四问的衔接
 
 | 章节 | 采用的方案 | 读者能得到什么 |
 |---|---|---|
-| 1 · 声型 | 用六个共同特征、同日秩检验和逐日留出的分类比较 | 哪些测量在同一日期仍有差异，哪些声型换一天就容易认混 |
+| 1 · 声型 | 六项共测声学量，日期内秩检验，fivecheck 经典嵌套选模与两类模型对照 | 同日的声学差异，以及换日期、换年份后三类的识别表现 |
 | 2 · 传播 | 对声谱图、幅度谱、包络分别建距离曲线。统一比较分段直线、指数、幂律、普通平滑、单调平滑、等序与中心等序七种实现 | 宽松和严格条件下的连续达标范围，以及阈值、权重、共享录音对结论的影响 |
 | 3 · 回放 | 自然声与海浪对照按群体实验配对，比较八种动作组合。三种行为分别计时，补充首次任意行为，次数与持续时间另答 | 固定群体 8 只和 50、100、150 米时，各情境如何改变回应的类型、机会与等待时间 |
 | 4 · 功能 | 将声学门槛与第 3 问的群体回应概率连接，分别用发声和接近作为联系、招募的代理 | 两种目标的条件性半径，噪声情景下的变化，以及参与个体比例假设的影响 |
@@ -21,8 +25,8 @@ Q2 的形状约束平滑和中心等序曲线分别借鉴 Pya 与 Wood、Oron �
 
 1. **先比较声音。** 按三类统计样本量、中位数和四分位数，绘制特征分布。题源用 Kruskal–Wallis 总体检验与两两秩和检验。沿用队员第三版的改进，在同一日期内置换声型检验总体差异，再限定到当天同时出现两类声音的记录作精确两两比较。对六项总体检验和十八项成对检验分别作 Holm 校正。按日期比较还需要同日记录在零假设下可交换。[题源 Table 2](https://ore.eu/article/view/1538) · [条件置换的一般框架](https://doi.org/10.18637/jss.v028.i08) · [Holm 校正](https://www.jstor.org/stable/4615733)
 2. **让分类器回答同一个问题。** 使用 Duration、F01、Fpeak、Q25、Q50、Q75。每次留出一整个日期，其他日期用于训练和必要的内部选参。基频 F02 只在双声型有值，平直型也缺少脉冲率，这两个字段作结构描述。日期、地点、结构性缺失标记均不进入六特征分类器。日期分组借鉴分块验证原则，具体折分是本题设计。[Roberts 等，2017](https://doi.org/10.1111/ecog.02881)
-3. **六个候选平等比较。** 经典模型为岭惩罚多项逻辑回归、线性判别分析、浅决策树和支持向量机。Favaro 等在圈养非洲企鹅的另一组类别上使用过判别分析，本文以共同特征实现线性判别。队员还采用两个冻结的预训练表格分类器 TabICLv2、Mitra-v2。两篇模型论文说明算法，本题成绩以逐条折外预测为准。[Favaro 等的统计方法和表 4](https://doi.org/10.1371/journal.pone.0103460) · [TabICLv2 论文](https://proceedings.mlr.press/v306/qu26a.html) · [Mitra-v2 技术报告](https://arxiv.org/abs/2609.04540)
-4. **先定评价，再解释误判。** 将每条录音恰好一次的折外预测合并，以宏平均 F1 为主排序，平衡准确率、对数损失和混淆矩阵并列。宏 F1 并列时参考平衡准确率。用同一组日期成对重抽样比较固定预测对日期组成的敏感性。另对表现好的模型删去一组声学测量、重复验证，评价在其余特征已知时该组提供多少额外信息。模型分数衡量的是新日期上复现人工声型标签的能力。
+3. **经典嵌套选模为主。** 本仓库接入 Zeta-li 的 `fivecheck` 固定提交 `bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697`。每个外层训练集再按日期分四折，用平衡准确率选择输入表达、核邻域／极端随机树及普通／训练先验调整判决，并列时比较原始概率的对数损失。对数六项可附加相对峰频、到最近谐波的偏差、相对带宽及谱形位置等逐行衍生量。逐日评估的 16 折均选中衍生特征、128 株极端随机树和训练先验判决。具体特征和选择顺序来自上游实现。[上游经典代码](https://github.com/Zeta-li/penguin-calls-at-sea/blob/bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697/v5/第五版实验/classical.py) · [上游预设方案](https://github.com/Zeta-li/penguin-calls-at-sea/blob/bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697/v5/第五版实验/独立分类器预设方案.md)
+4. **用完整预测比较三条路线。** 第五版双视图将原六项和声学扩展视图的 TabICLv2 概率等权平均，再按训练类频率调整判决。此前本队的两阶段使用六项版判断双声型，用平直型／调制型专用模型处理其余录音；也报告将两关概率相乘后的三类预测。每条路线共同报告普通准确率、平衡准确率、宏 F1、双声型召回和查准。有有效三类概率时再报对数损失。原先六模型的宏 F1 排名保留在历史探索记录中。[上游双视图代码](https://github.com/Zeta-li/penguin-calls-at-sea/blob/bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697/v5/第五版实验/foundation.py) · [我方两阶段](review_q1_exploration.md) · [TabICLv2 模型出处](https://proceedings.mlr.press/v306/qu26a.html)
 
 ## 输入与执行
 
@@ -36,7 +40,9 @@ python -m pip install -r requirements.txt
 python -m q1 --data $data01
 ```
 
-基础入口依次生成描述检验和四个经典分类器的结果。`--stage statistics` 或 `--stage classical` 可单独运行。结果目录默认为 `results/q1`，可用 `--out` 替换。冻结模型与合并评分的精确命令见下文。
+默认入口生成描述检验、早期四个常规模型和现行主方案。`python -m q1 --data $data01 --stage fivecheck` 单独运行已采用的主方案与对照，同时输出 16 次逐日留出和 2021→2022 两种评估。主流程每次重新拟合，双视图和两阶段默认从带校验的预测复算，常规运行只需要基础依赖。`--stage core`、`statistics`、`classical` 保留早期流程。可用 `--out` 指定结果根目录。[主流程入口](q1/fivecheck.py) · [模型选择与逐条结果](results/q1/fivecheck/)
+
+如需从冻结权重核验对照，从下方基础模型环境运行 `python -m q1.fivecheck_comparators --data $data01 --cache $weights`。该入口重新推理双视图和两阶段的全部逐日、跨年切分，检查逐条决策与数值误差。第五版的两个概率归档保留原始出处与文件哈希；两阶段的第二关使用本队录音日期和专用分类器的概率。[归档清单](q1/assets/fivecheck/manifest.json) · [本机前向核验](results/q1/fivecheck/forward_check.json)
 
 ```powershell
 # 在隔离的 Python 3.12 环境中运行。两个冻结模型均支持 CPU。
@@ -69,7 +75,7 @@ python -m q1.enhanced --data $data01 --cache $weights
 python -m q1.enhanced --data $data01 --cache $weights --device cuda:0 --out results/q1/enhanced_cuda
 ```
 
-本次增强版准确率为 50.00%，双声型的召回率由 33.33% 降至 20.83%。正文沿用通过原六项测量得到的模型。[两版成绩与逐日先验](results/q1/enhanced/scores.csv) · [增强版逐条预测](results/q1/enhanced/oof_enhanced.csv) · [按日期配对差值](results/q1/enhanced/paired_date_sensitivity.csv) · [选型检查](results/q1/enhanced/selection.json)
+在早期六项／八项比较中，增强版准确率为 50.00%，双声型召回率由 33.33% 降至 20.83%；该轮保留六项模型作为后续对照。[两版成绩与逐日先验](results/q1/enhanced/scores.csv) · [增强版逐条预测](results/q1/enhanced/oof_enhanced.csv) · [按日期配对差值](results/q1/enhanced/paired_date_sensitivity.csv) · [选型检查](results/q1/enhanced/selection.json)
 
 ## 第 1 问探索复核
 

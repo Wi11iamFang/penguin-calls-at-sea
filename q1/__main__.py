@@ -1,4 +1,4 @@
-"""Run analyses with python -m q1 --data PATH [--stage statistics|classical]."""
+"""Run Q1 statistics, the fivecheck main method, and date-matched controls."""
 
 import argparse
 import json
@@ -13,22 +13,27 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, required=True, help="Path to original Data01 CSV.")
     parser.add_argument("--out", type=Path, default=Path("results/q1"))
-    parser.add_argument("--stage", choices=("core", "statistics", "classical"), default="core")
+    parser.add_argument("--stage", choices=("all", "core", "statistics", "classical", "fivecheck"),
+                        default="all", help="all includes the original core and the adopted main comparison.")
     args = parser.parse_args()
     data = load_data(args.data)
     args.out.mkdir(parents=True, exist_ok=True)
-    if args.stage in ("core", "statistics"):
+    if args.stage in ("all", "core", "statistics"):
         from . import statistics
 
         output = args.out / "statistics"
         output.mkdir(exist_ok=True)
         statistics.run(data, output)
-    if args.stage in ("core", "classical"):
+    if args.stage in ("all", "core", "classical"):
         from . import classifiers
 
         output = args.out / "classical"
         output.mkdir(exist_ok=True)
         classifiers.run(data, output)
+    if args.stage in ("all", "fivecheck"):
+        from . import fivecheck
+
+        fivecheck.run(data, args.out / "fivecheck")
     manifest = {
         "source": f"https://zenodo.org/records/21376649/files/{DATA01}",
         "sha256": SOURCE_SHA256,

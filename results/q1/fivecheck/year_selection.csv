@@ -1,0 +1,6 @@
+fold,held_date,method,candidate,decision_rule,inner_balanced_accuracy,inner_log_loss,n_train,n_test
+1,2022,classical_nested,trees_common_10,balanced,0.5122507122507122,1.1546538800685455,27,81
+1,2022,common_six_only,trees_common_10,balanced,0.5122507122507122,1.1546538800685455,27,81
+1,2022,ordinary_decision_only,kernel_common_0.65,ordinary,0.3789173789173789,1.1305211482976254,27,81
+1,2022,kernel_only,kernel_acoustic_0.35,balanced,0.5094017094017094,1.122202228396318,27,81
+1,2022,trees_only,trees_common_10,balanced,0.5122507122507122,1.1546538800685455,27,81

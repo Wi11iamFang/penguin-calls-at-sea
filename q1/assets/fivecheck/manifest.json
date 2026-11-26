@@ -1,0 +1,21 @@
+{
+  "fivecheck_repo": "https://github.com/Zeta-li/penguin-calls-at-sea",
+  "fivecheck_commit": "bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697",
+  "upstream_inputs_dir": "v5/第五版实验/inputs/",
+  "upstream_reference_signatures": {
+    "daily": "q1f_inputs.json",
+    "year": "q1t_inputs.json"
+  },
+  "data_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "weight_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "local_year_binary_origin": "2021 training / 2022 holdout CPU forward with the six-feature three-class gate and the eight-feature flat/mod-only specialist. Values are taken from the 81 held-out records of our own earlier cross-year comparison (ours_temporal.csv).",
+  "local_day_origin": "Previously validated six-measurement and flat/mod-only probabilities from this repository, with identical recording dates.",
+  "hash_convention": "SHA-256 of CSV bytes with CRLF converted to LF.",
+  "sha256": {
+    "q1/assets/fivecheck/q1f_held_probabilities.csv": "a68d2ff15683a317ec05632c0a30e370254ea20e9db3cdcb3236db6229177e06",
+    "q1/assets/fivecheck/q1t_held_probabilities.csv": "84bb837abfc12a32ccc5859f000d216fa8e9b9d7ee339bff463d3a7ca305534b",
+    "q1/assets/our_temporal_binary.csv": "e1b8c6a970e3742088e3be008edf3359a877f859d8f5cefcca210ed1e2a41831",
+    "results/q1/exploration/specialist_trace.csv": "c8160b6870de87d52d0973f748c6d5baffac25eb5907b68a0bd4d059ad62169f",
+    "results/q1/foundation/oof_TabICLv2.csv": "245855010b957b4b84d1e4c4a8845cb937f5e329a44f8584becc0aa9cb4f19ab"
+  }
+}
