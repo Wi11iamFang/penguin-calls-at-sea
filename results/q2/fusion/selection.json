@@ -1,0 +1,19 @@
+{
+  "version": "fusion-v2",
+  "mean_model": "M7",
+  "bottleneck_model": "M4",
+  "selection_basis": "User-approved task-specific roles after internal comparison; not external validation",
+  "same_model_aggregation_controls": true,
+  "uncertainty_types": [
+    "setting_sensitivity",
+    "PAVA_missing_completion_outer_bounds",
+    "new_source_sampling_not_identified"
+  ],
+  "completion_bound_scope": "IR_LOG only; does not bound M7, M4 or biological recognition",
+  "support_m": [
+    4,
+    256
+  ],
+  "no_significance_claim": true,
+  "calibrated_recognition_probability": false
+}

@@ -1,0 +1,82 @@
+{
+  "numerical_second_run_identical": {
+    "boundary_diagnostics.csv": true,
+    "call_order_sensitivity.csv": true,
+    "completion_bounds.csv": true,
+    "completion_conditional_bounds.csv": true,
+    "completion_rank_guarantees.csv": true,
+    "distance_summary.csv": true,
+    "example_ranges.csv": true,
+    "fit_diagnostics.csv": true,
+    "fitted_curves.csv": true,
+    "fitted_parameters.json": true,
+    "narrative_tables/comparison.csv": true,
+    "narrative_tables/completion_conditional_mean_bounds.csv": true,
+    "narrative_tables/completion_mean_bounds.csv": true,
+    "narrative_tables/raw_vs_fitted_support.csv": true,
+    "narrative_tables/same_model_rules.csv": true,
+    "narrative_tables/selected_ranges.csv": true,
+    "narrative_tables/setting_ranges.csv": true,
+    "observed_node_guarantees.csv": true,
+    "playback_checks.csv": true,
+    "raw_first_crossings.csv": true,
+    "raw_nodes.csv": true,
+    "raw_rebounds.csv": true,
+    "recommended_curves.csv": true,
+    "recommended_threshold_grid.csv": true,
+    "row_order_diagnostic.csv": true,
+    "selection.json": true,
+    "setting_validation_scores.csv": true,
+    "threshold_local_diagnostic.csv": true,
+    "threshold_ranges.csv": true,
+    "threshold_stability.csv": true,
+    "training_residuals.csv": true,
+    "unified_validation.csv": true,
+    "validation_by_call.csv": true,
+    "validation_by_distance_m.csv": true,
+    "validation_by_metric.csv": true,
+    "validation_edf2.5_predictions.csv": true,
+    "validation_edf3.5_predictions.csv": true,
+    "validation_median_predictions.csv": true,
+    "validation_predictions.csv": true,
+    "validation_scores.csv": true
+  },
+  "source_hashes_current": {
+    "__init__.py": true,
+    "__main__.py": true,
+    "figures.py": true,
+    "fusion.py": true,
+    "fusion_figures.py": true,
+    "fusion_models.py": true,
+    "legacy_report.py": true,
+    "models.py": true,
+    "report.py": true,
+    "test_fusion.py": true,
+    "test_q2.py": true,
+    "test_uncertainty.py": true,
+    "uncertainty.py": true,
+    "verify_peer.py": true
+  },
+  "protected_file_count": 256,
+  "protected_files_changed": [],
+  "figure_inputs_current": {
+    "distance_summary.csv": true,
+    "fitted_curves.csv": true,
+    "threshold_ranges.csv": true,
+    "threshold_stability.csv": true
+  },
+  "broken_document_links": [],
+  "unit_tests_passed": 28,
+  "prior_peer_comparisons_passed": 18,
+  "validation_winners": {
+    "mean": {
+      "mae": "M7",
+      "rmse": "M7"
+    },
+    "all": {
+      "mae": "M4",
+      "rmse": "M4"
+    }
+  },
+  "all_passed": true
+}

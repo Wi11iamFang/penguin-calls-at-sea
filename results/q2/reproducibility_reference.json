@@ -1,0 +1,7 @@
+{
+  "validation_predictions.csv": "8f9c89ee9b4baf9862b6af24430453a014baa76f172e18cc6ab7b8bcc4854f12",
+  "threshold_ranges.csv": "e2479d78a41471980c59d2b484252192de75edafa563d69c7ed473d3289298d6",
+  "threshold_stability.csv": "b87f28f9985978914957e4c800513feb41209aeae716b3f6a5ebbb51dc49d822",
+  "fitted_parameters.json": "8a1075970dafbe0527ae1ab12b72e55db6dbceef142266e392fca2ace19bb5b5",
+  "fitted_curves.csv": "273d28d5fe50cce90d9c1d696c5cf2288f165856306600945a33731b12aab990"
+}

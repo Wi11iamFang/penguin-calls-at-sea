@@ -1,0 +1,19 @@
+﻿model_id,rule,call,n_total,n_in_support,n_pass,n_fail,n_beyond_range,responses_beyond_range,response_definition,threshold,max_playback_distance_m,radius_m,status
+M7,mean,flat,48,48,30,18,18,12,original ResponseYesNo,0.5,200,88.07326923,crossing
+M7,all,flat,48,48,5,43,43,24,original ResponseYesNo,0.5,200,34.32526649,crossing
+M7,mean,modulated,33,33,30,3,3,2,original ResponseYesNo,0.5,150,149.3431433,crossing
+M7,all,modulated,33,33,19,14,14,7,original ResponseYesNo,0.5,150,76.86155916,crossing
+M7,mean,twovoice,58,58,54,4,4,4,original ResponseYesNo,0.5,200,182.3817304,crossing
+M7,all,twovoice,58,58,52,6,6,6,original ResponseYesNo,0.5,200,105.9484433,crossing
+M4,mean,flat,48,48,30,18,18,12,original ResponseYesNo,0.5,200,90.97701166,crossing
+M4,all,flat,48,48,5,43,43,24,original ResponseYesNo,0.5,200,35.86169733,crossing
+M4,mean,modulated,33,33,33,0,0,0,original ResponseYesNo,0.5,150,158.4898016,crossing
+M4,all,modulated,33,33,19,14,14,7,original ResponseYesNo,0.5,150,78.98391519,crossing
+M4,mean,twovoice,58,58,54,4,4,4,original ResponseYesNo,0.5,200,189.9492224,crossing
+M4,all,twovoice,58,58,41,17,17,13,original ResponseYesNo,0.5,200,85.27355196,crossing
+IR_LOG,mean,flat,48,48,30,18,18,12,original ResponseYesNo,0.5,200,84.7214625,crossing
+IR_LOG,all,flat,48,48,5,43,43,24,original ResponseYesNo,0.5,200,35.70191547,crossing
+IR_LOG,mean,modulated,33,33,30,3,3,2,original ResponseYesNo,0.5,150,144.5630587,crossing
+IR_LOG,all,modulated,33,33,23,10,10,3,original ResponseYesNo,0.5,150,82.45536725,crossing
+IR_LOG,mean,twovoice,58,58,54,4,4,4,original ResponseYesNo,0.5,200,169.725358,crossing
+IR_LOG,all,twovoice,58,58,41,17,17,13,original ResponseYesNo,0.5,200,81.75253933,crossing

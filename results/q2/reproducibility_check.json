@@ -1,0 +1,19 @@
+{
+  "numerical_files_identical_on_second_run": {
+    "validation_predictions.csv": true,
+    "threshold_ranges.csv": true,
+    "threshold_stability.csv": true,
+    "fitted_parameters.json": true,
+    "fitted_curves.csv": true
+  },
+  "source_hashes_current": {
+    "__init__.py": true,
+    "__main__.py": true,
+    "figures.py": true,
+    "models.py": true,
+    "report.py": true,
+    "test_q2.py": true
+  },
+  "all_passed": true,
+  "unit_tests_passed": 9
+}

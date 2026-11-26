@@ -1,0 +1,92 @@
+{
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.8.4"
+  },
+  "inputs": [
+    {
+      "file": "Data03_correlation1m_flat_call_spectrogram.csv",
+      "sha256": "a75ab6b2828ed7f7529151c9fb9ba253cf7ab37c7e59f232395adb4d8c43f045",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data04_correlation1m_modulated_call_spectrogram.csv",
+      "sha256": "2934077adf9fc73a292c1598bc8960ed8aac0964f59dc5cf8aa644db504ac0c8",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data05_correlation1m_twovoice_call_spectrogram.csv",
+      "sha256": "7b2caf853e081badf344336204ff1a348a9251185a8fc863597ccf56eeadbd86",
+      "rows": 300,
+      "valid_values": 1860
+    },
+    {
+      "file": "Data06_correlation1m_flat_call_amplitude_spectrum.csv",
+      "sha256": "3ad36a05550833806aa8eb9907ad17ef5c2ac2a49ee9360f14c60f4f6013bb64",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data07_correlation1m_modulated_call_amplitude_spectrum.csv",
+      "sha256": "242c542f98a9220e37d4dbbc9919a623adc5313ad5d090d391cdc0822033cc14",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv",
+      "sha256": "0e30187ab35b9951c631b42d783b316e1c2bab8df5880f2a7245cc0b1625fdd5",
+      "rows": 300,
+      "valid_values": 1860
+    },
+    {
+      "file": "Data09_correlation1m_flat_call_envelope.csv",
+      "sha256": "99fcc427448d7abac15dcf097b73095a25942ab2094fbe2a8274b51da1293ed4",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data10_correlation1m_modulated_call_envelope.csv",
+      "sha256": "100aac915d008ccc6775cd7b4b5ccbb3e65769c760b0dbacb42f617b6e09e771",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data11_correlation1m_twovoice_call_envelope.csv",
+      "sha256": "7644f11053056cfc3e86db0ebce98001ee9e7d7ee428602101cf18acd083157c",
+      "rows": 300,
+      "valid_values": 1860
+    }
+  ],
+  "sources": {
+    "__init__.py": "c0493450f9dadc12665298573bed21eadc4d990dc906fc37d87f4839eab42cc9",
+    "__main__.py": "042b1dfe26a473b49935b4e9218e97cde189596d7bc757ac07a1af93040623f9",
+    "figures.py": "6862748c8e6acd382841ab02dbb39c6eefc67142f73478ce9c5b9c355a854db2",
+    "models.py": "3e703ad5b2ba13b37d44ccc28f162f74fd74d627ff36d2d2c2f0aa8e4bdf3444",
+    "report.py": "f812a605008da1489db23dc10a2c83ec98bbb12f9974d46b16760074f06ca81c",
+    "test_q2.py": "ae33c23c02076f39fa58ba746810394fe5aebeda65c787aaf4306a56f464d171"
+  },
+  "protocol_sha256": "a3bfe9295b62a1b7f5ea0da85d628f8d3c2dd38471f87888c06473396768601e",
+  "main_folds": [
+    8.0,
+    16.0,
+    32.0,
+    64.0,
+    128.0
+  ],
+  "boundary_folds": [
+    4,
+    256
+  ],
+  "top_two_for_deep_review": [
+    "M4",
+    "M3"
+  ],
+  "threshold_resolution_m": 0.0615234375,
+  "source_calls_per_call_type": 3,
+  "independent_recording_ids_available": false
+}

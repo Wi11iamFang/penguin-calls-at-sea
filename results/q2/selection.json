@@ -1,0 +1,20 @@
+{
+  "recommended": "M4",
+  "runner_up": "M3",
+  "recommendation_type": "descriptive_main_display",
+  "maegap": 0.0008803445899999984,
+  "no_significance_claim": true,
+  "supported_distance_m": [
+    4,
+    256
+  ],
+  "coordinate": "actual distance",
+  "primary_aggregation": "mean",
+  "threshold_examples": [
+    0.5,
+    0.6,
+    0.7
+  ],
+  "thresholds_are_assumptions": true,
+  "confidence_intervals_available": false
+}

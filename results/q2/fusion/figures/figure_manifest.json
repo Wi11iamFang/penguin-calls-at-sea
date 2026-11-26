@@ -1,0 +1,116 @@
+{
+  "figures": [
+    "profiles_rebound",
+    "model_rule_thresholds",
+    "component_curves"
+  ],
+  "inputs": {
+    "distance_summary.csv": "e67648161cc3cc7d9d78866ecf1ade7f83ca8423d41fe0f896fa2647ec1210aa",
+    "fitted_curves.csv": "4be601bacbd06a60d1f3600321bafee0fbb41877a5d848c4d61b4c2028aa6dba",
+    "threshold_ranges.csv": "b81114f9a139eb9231813703aafbfda551079c3a81fcd4e6f7eef9401364a12d",
+    "threshold_stability.csv": "b3f7a3d35fd13f8df60265374e42f8e7f0c7cf0f192e99d1d6de5dfb5d191f47"
+  },
+  "alignment_and_pdf_audits_run": true,
+  "uncertainty": "deterministic setting envelope, not statistical confidence",
+  "visual_review": "passed: each panel and complete PNG inspected; no clipping or label overlap",
+  "panel_review": [
+    {
+      "figure": "profiles_rebound",
+      "panel": "a",
+      "role": "S mean curves and all seven raw mean nodes, three calls",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "profiles_rebound",
+      "panel": "b",
+      "role": "Raw two-voice dip and rebound versus monotone S and M4; threshold 0.7",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "model_rule_thresholds",
+      "panel": "a",
+      "role": "Selected S mean task",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "model_rule_thresholds",
+      "panel": "b",
+      "role": "M4 mean control isolates model choice",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "model_rule_thresholds",
+      "panel": "c",
+      "role": "S minimum control isolates aggregation choice",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "model_rule_thresholds",
+      "panel": "d",
+      "role": "Selected M4 minimum task",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "component_curves",
+      "panel": "a",
+      "role": "Flat three-metric decomposition",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "component_curves",
+      "panel": "b",
+      "role": "Modulated three-metric decomposition",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    },
+    {
+      "figure": "component_curves",
+      "panel": "c",
+      "role": "Two-voice spectral/envelope decomposition",
+      "labels": "pass",
+      "geometry": "pass",
+      "uncertainty": "descriptive means or explicit deterministic setting range; no CI",
+      "visual": "pass"
+    }
+  ],
+  "static_preflight": {
+    "pass": 20,
+    "fail": 0,
+    "warn": 1,
+    "warning_accepted": "PNG600 plus editable PDF/SVG required; TIFF submission file is outside this task contract"
+  },
+  "outputs": {
+    "component_curves.pdf": "968b14f537641490e9701df0a69ff5b610262f3759cdb82d2953c2fbd95b70b5",
+    "component_curves.png": "d87a945b6eee1a0850f7c4e3765d62e7d8ac2416d894bc1cd87a59c7c0f415f7",
+    "component_curves.svg": "b0ce0281860138c387d9c2280abb970a0a51d432bb9608f8868a7464f665ce83",
+    "model_rule_thresholds.pdf": "7363cd1a8b1556e3f29c53e412aadb288e21fc0e3334a90c5443bce2a22be7a3",
+    "model_rule_thresholds.png": "ea3769a30dc717a0bdba50ac852c79cdc333d1dea7da8077dff98af247c82c17",
+    "model_rule_thresholds.svg": "620747b88d53123ce885dc181782830278a4d7bbc8bcc6bfca49b16a8997a359",
+    "profiles_rebound.pdf": "b722ed9c0534838f3f6576aad29263c55d059aec0bc322ee5b7caa7a211722d3",
+    "profiles_rebound.png": "11e0b039887b680a92dab6e2b473a872337e31c77bbf329eefc20e4e8a4cc10c",
+    "profiles_rebound.svg": "15b5fb5f89c6b0e208e74974cd5b5f2ebc384ca02795ed9223682fb1121f99d2"
+  }
+}

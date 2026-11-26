@@ -1,0 +1,120 @@
+{
+  "tolerance": 1e-06,
+  "all_passed": true,
+  "checks": [
+    {
+      "model_id": "M7",
+      "dropped_distance_m": null,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": null,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": null,
+      "max_absolute_difference": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "model_id": "M7",
+      "dropped_distance_m": 8.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": 8.0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": 8.0,
+      "max_absolute_difference": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "model_id": "M7",
+      "dropped_distance_m": 16.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": 16.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": 16.0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "model_id": "M7",
+      "dropped_distance_m": 32.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": 32.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": 32.0,
+      "max_absolute_difference": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "model_id": "M7",
+      "dropped_distance_m": 64.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": 64.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": 64.0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "model_id": "M7",
+      "dropped_distance_m": 128.0,
+      "max_absolute_difference": 0.0,
+      "passed": true
+    },
+    {
+      "model_id": "IR_LOG",
+      "dropped_distance_m": 128.0,
+      "max_absolute_difference": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "model_id": "SPLINE_LOG",
+      "dropped_distance_m": 128.0,
+      "max_absolute_difference": 3.3306690738754696e-16,
+      "passed": true
+    }
+  ],
+  "scope": "Full fit and five interior distance folds; endpoints outside training support excluded",
+  "peer_sources": {
+    "models_acoustic.py": "7b2bb86676a4b48e5afbaa2aa8c11b9b373f0d514c12fffc571de22eee1ef5f0",
+    "第三版实验\\propagation.py": "57da0aa21020894963cc8f39d481bda61c3a6209ad2f8cfbb453ba367bac8105",
+    "第四版实验\\propagation_v4.py": "77fc2a2ba2a2c2796ac726290fe736199c8b879999187db8682267f3e544e6d5"
+  }
+}
