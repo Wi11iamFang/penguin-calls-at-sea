@@ -1,0 +1,12 @@
+{
+  "elapsed_seconds": 16.149,
+  "software": {
+    "torch": "2.6.0+cu126",
+    "tabicl": "2.0.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.4.2"
+  },
+  "records": 108,
+  "test_dates": 16
+}

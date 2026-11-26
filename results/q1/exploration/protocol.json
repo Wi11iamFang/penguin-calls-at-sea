@@ -1,0 +1,53 @@
+{
+  "data_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "reference_hash_format": "SHA-256 with CRLF line endings normalized to LF",
+  "reference_oof_files": {
+    "run.json": "b1d760d42bc3e0aa4a96f787d7459a35a0d15ecfe8e2e09de690aab0c7643ab6",
+    "oof_original.csv": "7cd8667a6d1f1b99bcc5544e4933cb46ab6132e7ad913a0fef164b147fe984fb",
+    "oof_enhanced.csv": "6fa9cfe7ed9d715e68b0e146b852c05738739e701c14f95e28f59cec058af26e"
+  },
+  "device": "cpu",
+  "tabicl_ensemble_members": 4,
+  "seed": 20261126,
+  "primary_metric": "pooled out-of-date macro F1",
+  "outer_split": "leave one complete Date out",
+  "tuning": "fixed configurations, no parameter or threshold fit to outer predictions",
+  "candidates": {
+    "tv-gate-specialist": {
+      "gate": "locked six-feature predictions",
+      "binary_features": [
+        "Duration",
+        "F01",
+        "Fpeak",
+        "Q25",
+        "Q50",
+        "Q75",
+        "spectral_iqr_hz",
+        "peak_to_f01"
+      ]
+    },
+    "compact-five": {
+      "features": [
+        "Duration",
+        "F01",
+        "Q50",
+        "spectral_iqr_hz",
+        "peak_to_f01"
+      ]
+    },
+    "regularized-qda": {
+      "features": [
+        "Duration",
+        "F01",
+        "Fpeak",
+        "Q25",
+        "Q50",
+        "Q75"
+      ],
+      "reg_param": 0.5,
+      "scaling": "train-fold only"
+    }
+  },
+  "scope": "exploratory comparison on the original 16 dates after prior results were examined"
+}

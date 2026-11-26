@@ -1,0 +1,10 @@
+model,actual,flat,mod,tv
+TabICLv2-six,flat,25,9,10
+TabICLv2-six,mod,15,18,7
+TabICLv2-six,tv,8,8,8
+TabICLv2-enhanced,flat,28,7,9
+TabICLv2-enhanced,mod,13,21,6
+TabICLv2-enhanced,tv,11,8,5
+train-prior,flat,38,6,0
+train-prior,mod,40,0,0
+train-prior,tv,21,3,0

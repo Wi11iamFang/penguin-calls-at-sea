@@ -6,6 +6,7 @@ import platform
 import sys
 import tempfile
 import zipfile
+from functools import partial
 from importlib.metadata import version
 from pathlib import Path
 from urllib.request import urlopen
@@ -109,27 +110,27 @@ def predict_mitra(pretrained, train_x, train_y, test_x):
         return logits.softmax(dim=-1).cpu().numpy()
 
 
-def predict_tabicl(checkpoint, train_x, train_y, test_x):
+def predict_tabicl(checkpoint, train_x, train_y, test_x, *, device="cpu"):
     from tabicl import TabICLClassifier
 
     model = TabICLClassifier(
-        n_estimators=4, random_state=SEED, device="cpu", n_jobs=4,
+        n_estimators=4, random_state=SEED, device=device, n_jobs=4,
         model_path=checkpoint, allow_auto_download=False, use_amp=False, use_fa3=False,
     )
     model.fit(train_x, train_y)
-    np.testing.assert_array_equal(model.classes_, np.arange(len(CLASSES)))
+    np.testing.assert_array_equal(model.classes_, np.unique(train_y))
     return model.predict_proba(test_x)
 
 
-def held_date_predictions(data, features, model, pretrained):
+def held_date_predictions(data, features, model, pretrained, *, tabicl_device="cpu"):
     x = data[list(features)].to_numpy()
     y = pd.Categorical(data.CallType, categories=CLASSES).codes
     dates = pd.to_datetime(data.Date, format="%d/%m/%Y")
     p = np.full((len(data), len(CLASSES)), np.nan)
+    predict = partial(predict_tabicl, device=tabicl_device) if model == "TabICLv2" else predict_mitra
     for train, test in LeaveOneGroupOut().split(x, y, groups=dates):
         if len(np.unique(y[train])) != len(CLASSES):
             raise ValueError("All three classes must be represented in the training context")
-        predict = predict_tabicl if model == "TabICLv2" else predict_mitra
         p[test] = predict(pretrained, x[train], y[train], x[test])
     if not np.isfinite(p).all() or p.min() < 0 or p.max() > 1:
         raise ValueError("Invalid out-of-fold probabilities")

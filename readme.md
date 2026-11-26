@@ -57,3 +57,20 @@ python -c "from pathlib import Path; import sys; from q1.data import load_data; 
 ```
 
 **结果入口。** [六模型成绩](results/q1/comparison/scores.csv) · [各类混淆计数](results/q1/comparison/confusion.csv) · [六模型混淆图](results/q1/comparison/confusion.png) · [日期成对重抽样](results/q1/comparison/paired_date_sensitivity.csv) · [胜出模型删组结果](results/q1/foundation/ablations_TabICLv2.csv)。每个候选的 108 条测试概率见[传统模型逐条预测](results/q1/classical/oof.csv)和[冻结模型逐条预测](results/q1/foundation/oof.csv)。
+
+## 第 1 问固定特征增强
+
+在原六项上增加 `Q75 − Q25`（能量带宽）和 `Fpeak / F01`（峰频相对第一基频的倍数）。用同一 TabICLv2 检查点、种子和设备重跑原版与增强版，两者使用相同的 16 个日期划分。逐日训练折先验使用其他日期的声型频率分配概率。结果包括按日期配对的差值、双声型误判及删去单个测试日期评分贡献的敏感性。
+
+```powershell
+# $weights 指向已缓存且经过哈希校验的 TabICLv2 权重目录。
+python -m q1.enhanced --data $data01 --cache $weights
+# 有可用 CUDA 设备时，可为两个版本一起指定设备。
+python -m q1.enhanced --data $data01 --cache $weights --device cuda:0 --out results/q1/enhanced_cuda
+```
+
+本次增强版准确率为 50.00%，双声型的召回率由 33.33% 降至 20.83%。正文沿用通过原六项测量得到的模型。[两版成绩与逐日先验](results/q1/enhanced/scores.csv) · [增强版逐条预测](results/q1/enhanced/oof_enhanced.csv) · [按日期配对差值](results/q1/enhanced/paired_date_sensitivity.csv) · [选型检查](results/q1/enhanced/selection.json)
+
+## 第 1 问探索复核
+
+冻结双声型判断后的专用二分类版认对 55/108，宏 F1 为 0.483，是这轮探索中表现最好的候选。其双声型预测逐条与六项版相同。对照另含五项紧凑特征、固定收缩的二次判别与既有组合规则。[文献证据、复现方法与正文表述](review_q1_exploration.md)

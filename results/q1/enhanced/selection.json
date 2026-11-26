@@ -1,0 +1,35 @@
+{
+  "recommend_enhanced": false,
+  "selected_model": "TabICLv2-six",
+  "checks": {
+    "macro_f1_gain": true,
+    "positive_paired_interval": false,
+    "positive_after_each_date_omission": false,
+    "tv_recall_maintained": false,
+    "tv_precision_maintained": false
+  },
+  "macro_f1_gain": 0.004409588812988696,
+  "macro_f1_paired_date_interval": [
+    -0.08873349966528499,
+    0.10325304071409508
+  ],
+  "valid_bootstrap_draws": 5000,
+  "minimum_macro_f1_gain_after_omitting_a_date": -0.01340933488524887,
+  "original_tv": {
+    "tv_correct": 8,
+    "tv_actual": 24,
+    "tv_predicted": 25,
+    "tv_false_positive": 17,
+    "tv_precision": 0.32,
+    "tv_recall": 0.3333333333333333
+  },
+  "enhanced_tv": {
+    "tv_correct": 5,
+    "tv_actual": 24,
+    "tv_predicted": 20,
+    "tv_false_positive": 15,
+    "tv_precision": 0.25,
+    "tv_recall": 0.20833333333333334
+  },
+  "interval_scope": "Date-composition sensitivity of fixed held-out predictions."
+}
