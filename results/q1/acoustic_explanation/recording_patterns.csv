@@ -1,0 +1,13 @@
+F02_recorded,PR_recorded,call,count,call_total,pattern_total,fraction_of_call,descriptive_call_fraction_in_pattern
+0,0,flat,44,44,50,1,0.88
+0,0,mod,6,40,50,0.15,0.12
+0,0,tv,0,24,50,0,0
+0,1,flat,0,44,34,0,0
+0,1,mod,34,40,34,0.85,1
+0,1,tv,0,24,34,0,0
+1,0,flat,0,44,4,0,0
+1,0,mod,0,40,4,0,0
+1,0,tv,4,24,4,0.166666666667,1
+1,1,flat,0,44,20,0,0
+1,1,mod,0,40,20,0,0
+1,1,tv,20,24,20,0.833333333333,1

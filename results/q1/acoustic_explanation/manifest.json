@@ -1,0 +1,21 @@
+{
+  "input_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "source_rows": 108,
+  "new_classifier_fitted": false,
+  "latent_structure_parameters_fitted": false,
+  "measurement_error_estimated": false,
+  "observed_pattern_total": 108,
+  "interpretation": "Presence flags are observed recording events, not verified physical absence indicators.",
+  "existing_predictive_evidence": "results/q1/research/",
+  "new_checks": [
+    "recording-pattern counts",
+    "conditional numeric distributions",
+    "bounded frequency-rounding sensitivity",
+    "within-tv matched dual harmonic grids"
+  ],
+  "source_code_sha256": {
+    "explanation.py": "a55f0bd5ec437875db78adf22305ec86edeee90d6f1fa4d810d298b86edcb8b5",
+    "resolution.py": "0b436da593126006d9bf8bf2621f53433fa617183f408eda2fc7c11dbc3e2e4b",
+    "dual_grid.py": "f33ad1acd81c8e03495da646e080e48acbb70c872dfe18a72dde27886adc8c08"
+  }
+}

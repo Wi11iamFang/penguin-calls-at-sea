@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "reproduced_files": [
+    "conditional_measurements.csv",
+    "dual_grid\\date_blocks.csv",
+    "dual_grid\\paired_distances.csv",
+    "dual_grid\\permutations.csv",
+    "dual_grid\\summary.json",
+    "manifest.json",
+    "observed_records.csv",
+    "recording_patterns.csv",
+    "resolution\\class_medians.csv",
+    "resolution\\pairwise_summary.csv",
+    "resolution\\row_intervals.csv",
+    "resolution\\same_date_pairs.csv",
+    "resolution\\summary.json",
+    "resolution\\verification.json"
+  ],
+  "dual_grid_enumeration_independently_verified": true,
+  "permutation_p_recomputed": 0.0005,
+  "source_rows": 108,
+  "F02_missing_preserved": 84,
+  "PulseRate_missing_preserved": 54,
+  "preexisting_files_preserved": 229,
+  "markdown_links_resolve": true,
+  "classification_models_changed": false
+}

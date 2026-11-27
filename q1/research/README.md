@@ -41,3 +41,13 @@ python -m q1.research.verify --data "C:/path/to/Data01_AfricanPenguins_seasurfac
 先按任务身份读成绩，再看逐类误判与跨年表现。A的增量用于声学线索解释，B用于量化测量/记录协议，C明确当前没有足够资料评价。拍频仅是双声型内的工作假设，不能因为有几个接近的点就填补缺失PulseRate，或把它直接变成三分类规则。
 
 现有16个日期已被多轮开发查看。严格分组和内层选参能控制当前流程的信息边界，但不构成一份从未看过的独立最终测试集。
+
+## 后续声学解释模型
+
+论文阐述见[声学结构与观测过程模型](../acoustic_explanation.md)。该补充围绕已有结果说明结构、数值和记录过程的区别，并增加两项有界诊断，不修改上述分类器。
+
+```powershell
+python -m q1.research.explanation --data "C:/path/to/Data01_AfricanPenguins_seasurface_calls_acoustics.csv"
+```
+
+输出到 `results/q1/acoustic_explanation/`：记录模式、条件测量分布、频率精度情景界和双声型的双基频参照检验。方法范围见[EXPLANATION_PROTOCOL.md](EXPLANATION_PROTOCOL.md)。新增诊断与原分类实验分开存放，原结果不会被覆盖。

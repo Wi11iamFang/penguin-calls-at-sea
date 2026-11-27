@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "exact_corner_cases": 11,
+  "dense_grid_cases": 100,
+  "grid_points_per_case": 10001,
+  "invalid_cases_rejected": 3,
+  "all_nominal_values_contained": true,
+  "widening_bounds_preserves_nesting": true,
+  "no_guaranteed_order_created_by_widening": true,
+  "all_108_rows_per_scenario": true
+}

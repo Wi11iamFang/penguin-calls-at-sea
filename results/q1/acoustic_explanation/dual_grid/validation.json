@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "observations": 24,
+  "permutations": 3999,
+  "independent_distance_enumeration": true,
+  "independent_summary_arithmetic": true,
+  "no_missing_replacement": true,
+  "classifier_unchanged": true
+}
