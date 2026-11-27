@@ -1,0 +1,43 @@
+# 第一问 声学线索与三种分类任务
+
+本轮以解释声学线索为主，区分以下三个问题，避免用一个分数代表不同能力。
+
+- **A 共有测量中的判别线索**：主峰相对基频的位置、到整数谐波的偏离、谱形各有什么增量？保留固定树参照，并检验一个低自由度可解释模型。
+- **B 同记录协议下的表格分类**：填写标志能解释多少分数？实际F02/PR数值还贡献多少？高分不解释为未知原声识别性能。
+- **C 原始音频识别与模型复核**：仅核查可评价性。提供的三段示例没有108行音频映射，不生成复核准确率。
+
+本轮只使用原Data01和附带音频例子，不引入合成标签，不修补原始测量，不改变已有Q1主方案。研究范围与停止条件见[PROTOCOL.md](PROTOCOL.md)，实际发现见仓库根目录的[研究结果稿](../../review_q1_research.md)。
+
+## 复现
+
+从仓库根目录运行，Python依赖沿用根目录 `requirements.txt`。`--data` 必须指向原始比赛Data01，程序核验SHA-256；默认在同一目录搜集WAV例子，可用 `--audio-dir` 指定原附件目录。
+
+```powershell
+python -m q1.research --data "C:/path/to/Data01_AfricanPenguins_seasurface_calls_acoustics.csv"
+python -m q1.research.verify --data "C:/path/to/Data01_AfricanPenguins_seasurface_calls_acoustics.csv"
+```
+
+默认结果写到 `results/q1/research/`。指定 `--out` 可在新目录重算而不覆盖归档。`--bootstrap-draws` 默认2000；较少次数仅用于执行检查，论文应保留默认结果。`--skip-plots` 只跳过图件，不跳过数值实验。训练、选择和数值表都在本地CPU完成，无需模型权重下载。
+
+## 结果位置
+
+| 文件 | 用途 |
+|---|---|
+| `run_manifest.json` | 数据、代码、约定哈希与依赖版本 |
+| `predictions.csv` / `scores.csv` | 三类概率及普通/先验调整判决的独立评分 |
+| `comparisons.csv` | 预定比较的按日期成对差值；固定折外结果的探索敏感性 |
+| `folds.csv` / `fitting_audit.csv` | 外层/内层分组和训练内预处理依据 |
+| `cues.csv` / `harmonic_orders.csv` | 每条录音的声学表达与谐波位置 |
+| `beat_pairs.csv` / `beat_summary.json` | 双声型两基频差与脉冲率的类内机制检查 |
+| `beat_oof.csv` | 物理恒等规则与训练日期均值的条件留日预测 |
+| `audio_readiness.json` | 音频材料的可评价性，不能替代实际听音模型测试 |
+| `verification.json` | 独立重算输出分数与行号一致性 |
+| `figures/` | 结果图与图注、检查记录 |
+
+`ordinary`直接选择最大概率；`balanced`用训练类先验调整判决，属于错误代价取舍。两种规则共用原始预测概率，对数损失与Brier不因改判决而改变。多类Brier为三类平方误差之和再对录音平均。
+
+## 如何使用
+
+先按任务身份读成绩，再看逐类误判与跨年表现。A的增量用于声学线索解释，B用于量化测量/记录协议，C明确当前没有足够资料评价。拍频仅是双声型内的工作假设，不能因为有几个接近的点就填补缺失PulseRate，或把它直接变成三分类规则。
+
+现有16个日期已被多轮开发查看。严格分组和内层选参能控制当前流程的信息边界，但不构成一份从未看过的独立最终测试集。

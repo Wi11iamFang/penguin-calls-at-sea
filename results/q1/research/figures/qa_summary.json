@@ -1,0 +1,51 @@
+{
+  "backend": "Python/Matplotlib",
+  "all_four_figures_visually_inspected": true,
+  "final_width_mm": 180,
+  "pdf_minimum_font_pt": 8.0,
+  "source_preflight": {
+    "pass": 17,
+    "warn": 4,
+    "fail": 0
+  },
+  "source_warning_dispositions": {
+    "EXPORT-RASTER": "PDF and SVG are the manuscript assets; PNG is a 300 dpi preview. TIFF was not requested.",
+    "RASTER-DPI": "300 dpi preview is intentional; quantitative vector outputs remain authoritative.",
+    "FINAL-WIDTH": "WIDTH_IN=180/25.4; final PDF dimensions and render-time manifests confirm 180 mm width.",
+    "DATA-EXCLUSION": "Beat source preserves all24two-voice records;20complete pairs plotted;4missing pulse rates documented in caption and manifest."
+  },
+  "panels": [
+    {
+      "figure": "cue_plane",
+      "single_panel_alignment": "NOT APPLICABLE",
+      "pdf_text_audit": "PASS",
+      "pdf_collision_audit": "PASS,0fail,0warn",
+      "visual_review": "PASS",
+      "intentional_overlaps": "Raw measured points may overlap without jitter; coincident ordinary and adjusted score markers mean equal estimates."
+    },
+    {
+      "figure": "beat_consistency",
+      "single_panel_alignment": "NOT APPLICABLE",
+      "pdf_text_audit": "PASS",
+      "pdf_collision_audit": "PASS,0fail,0warn",
+      "visual_review": "PASS",
+      "intentional_overlaps": "Raw measured points may overlap without jitter; coincident ordinary and adjusted score markers mean equal estimates."
+    },
+    {
+      "figure": "common_measurement_scores",
+      "single_panel_alignment": "NOT APPLICABLE",
+      "pdf_text_audit": "PASS",
+      "pdf_collision_audit": "PASS,0fail,0warn",
+      "visual_review": "PASS",
+      "intentional_overlaps": "Raw measured points may overlap without jitter; coincident ordinary and adjusted score markers mean equal estimates."
+    },
+    {
+      "figure": "recorded_protocol_scores",
+      "single_panel_alignment": "NOT APPLICABLE",
+      "pdf_text_audit": "PASS",
+      "pdf_collision_audit": "PASS,0fail,0warn",
+      "visual_review": "PASS",
+      "intentional_overlaps": "Raw measured points may overlap without jitter; coincident ordinary and adjusted score markers mean equal estimates."
+    }
+  ]
+}

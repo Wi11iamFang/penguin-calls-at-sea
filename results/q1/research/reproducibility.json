@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "same_seed_same_environment": true,
+  "numeric_files_identical": [
+    "additive_coefficients.csv",
+    "additive_knots.csv",
+    "additive_tuning.csv",
+    "audio_readiness.json",
+    "beat_leave_one_date.csv",
+    "beat_oof.csv",
+    "beat_pairs.csv",
+    "beat_summary.json",
+    "beat_within_date.csv",
+    "calibration.csv",
+    "comparisons.csv",
+    "cue_summary.json",
+    "cue_tests.csv",
+    "cues.csv",
+    "feature_summary.csv",
+    "fitting_audit.csv",
+    "folds.csv",
+    "harmonic_orders.csv",
+    "models_summary.json",
+    "predictions.csv",
+    "scores.csv",
+    "within_date_pairwise.csv",
+    "within_date_pairwise_by_day.csv"
+  ],
+  "bootstrap_draws": 2000
+}

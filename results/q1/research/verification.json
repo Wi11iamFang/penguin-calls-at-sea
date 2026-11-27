@@ -1,0 +1,517 @@
+{
+  "passed": true,
+  "prediction_groups": 36,
+  "checks": [
+    {
+      "validation": "date_holdout",
+      "model": "A_additive",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_additive",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_common",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_common",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_detuning",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_detuning",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_full",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_full",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_harmonic",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_harmonic",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_order",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "A_order",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_common_flags",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_common_flags",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_common_flags_values",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_common_flags_values",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_flags",
+      "rule": "balanced",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "date_holdout",
+      "model": "B_flags",
+      "rule": "ordinary",
+      "n": 108,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_additive",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_additive",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_common",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_common",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_detuning",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_detuning",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_full",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_full",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_harmonic",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_harmonic",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_order",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "A_order",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_common_flags",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_common_flags",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_common_flags_values",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_common_flags_values",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_flags",
+      "rule": "balanced",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    },
+    {
+      "validation": "year_forward",
+      "model": "B_flags",
+      "rule": "ordinary",
+      "n": 81,
+      "metrics_recomputed": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "log_loss",
+        "brier",
+        "tv_recall"
+      ]
+    }
+  ],
+  "probability_rule_separation": true,
+  "all_expected_test_rows": true,
+  "no_beat_imputation": true,
+  "no_audio_accuracy_claim": true,
+  "training_boundary_records_checked": 357,
+  "training_only_medians_and_priors": true,
+  "scope": "Output identities, arithmetic and saved fit boundaries; pipeline construction is also code-reviewed."
+}

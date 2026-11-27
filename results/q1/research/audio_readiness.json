@@ -1,0 +1,39 @@
+{
+  "task": "C_raw_audio_recognition",
+  "status": "not_evaluable",
+  "examples_found": 3,
+  "files": [
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_flat.wav",
+      "sha256": "e3d58553ca5ba6e6d50790b7e9b1e0d0287329b5f3bd7ee320d7e8d515f3f948",
+      "frames": 14535,
+      "sample_rate": 12000,
+      "channels": 1,
+      "seconds": 1.21125
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_modulated.wav",
+      "sha256": "0ec277a41bd35a93f7a6f6cb1cf3bad0f9dfc087d3a9e4f35215fba640fb995d",
+      "frames": 12000,
+      "sample_rate": 12000,
+      "channels": 1,
+      "seconds": 1.0
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_two-voice.wav",
+      "sha256": "4147ddbeb3dfaddd65e1e564580892dafae7c61b78c15d750ba17350823ab141",
+      "frames": 12000,
+      "sample_rate": 12000,
+      "channels": 1,
+      "seconds": 1.0
+    }
+  ],
+  "record_level_audio_mapping_available": false,
+  "classifier_or_llm_listening_run": false,
+  "accuracy": null,
+  "missing_evidence": [
+    "Original audio mapped to the 108 Data01 rows",
+    "Independent blind reference labels and validated audio rater"
+  ],
+  "scope": "Inventory of provided examples, not an audio classifier evaluation."
+}

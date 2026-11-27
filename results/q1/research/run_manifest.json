@@ -1,0 +1,30 @@
+{
+  "input_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "expected_input_sha256": "1328f92601a84d81dbf8e1404fa0eeabc36cdf17a7626d9746aa62794827d02e",
+  "input_filename": "Data01_AfricanPenguins_seasurface_calls_acoustics.csv",
+  "recordings": 108,
+  "dates": 16,
+  "protocol_sha256": "29a83620cd34858792fb32ce28a44bb3bc8f5ce60926222b4427156635738eda",
+  "bootstrap_draws": 2000,
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.8.4"
+  },
+  "source_code_sha256": {
+    "__init__.py": "85fd3e4bd1dcfd90b7eb026d4cf71efdf34f6ed7b541d0bf694c88620f0ad82f",
+    "__main__.py": "0bf858d57288bed92eddcbfea5c9cccf067b316dbee1db7856e2a8b88ee7c418",
+    "cues.py": "3cf60d0d3088ab183950bf1953fc0b371d4787307c6df2dff8c8b821c5302164",
+    "models.py": "0170d7435b6d96efd4bc2ef21f28c910d6c23f0370822cac520ffa200c328194",
+    "models_tests.py": "1cdbc84f8e8950fb4993ade951b3c4fe1c317f9f28cdb59c01f2eead126f5bdc",
+    "plots.py": "8c663a27c1ac1f43236e593b9235034bbb2f424b99c4b5c9e511f9df980af37d",
+    "verify.py": "4cbe88e6b74ad63cdf4224e255b7b9e4f9201fd9150752c11309d71ffa33f442"
+  },
+  "all_source_rows_preserved": true,
+  "new_labels_created": false,
+  "exploratory_existing_dates": true,
+  "row_id": "1-based data row, excluding CSV header"
+}

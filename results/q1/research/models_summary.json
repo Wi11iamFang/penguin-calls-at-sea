@@ -1,0 +1,29 @@
+{
+  "models": [
+    "A_common",
+    "A_order",
+    "A_detuning",
+    "A_harmonic",
+    "A_full",
+    "B_flags",
+    "B_common_flags",
+    "B_common_flags_values",
+    "A_additive"
+  ],
+  "prediction_rows": 3402,
+  "score_rows": 36,
+  "outer_splits": 17,
+  "bootstrap_draws": 2000,
+  "all_outer_groups_disjoint": true,
+  "optional_imputation": "training_only_raw_median_then_log",
+  "brier_definition": "mean sum over three classes of squared probability error",
+  "class_order": [
+    "flat",
+    "mod",
+    "tv"
+  ],
+  "probability_scores_use_unadjusted_probabilities": true,
+  "date_sensitivity": "row weight 1/n_recordings_on_date; class recall reweighted separately",
+  "exploratory_reused_dates": true,
+  "scores_path": "scores.csv"
+}
