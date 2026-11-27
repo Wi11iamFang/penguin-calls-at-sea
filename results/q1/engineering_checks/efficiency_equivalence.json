@@ -1,0 +1,142 @@
+{
+  "reference_commit": "8d1dc5d0d163d6778d83c8a473ff838c699ccb28",
+  "bootstrap_draws": 2000,
+  "stages": {
+    "models": {
+      "single_run_wall_seconds": {
+        "reference": 10.658053300110623,
+        "optimized": 10.5851304999087
+      },
+      "files": [
+        {
+          "file": "additive_coefficients.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "additive_knots.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "additive_tuning.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "calibration.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "comparisons.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "fitting_audit.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "folds.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "models_summary.json",
+          "equal_after_excluding": []
+        },
+        {
+          "file": "predictions.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "scores.csv",
+          "bytes_identical": true
+        }
+      ]
+    },
+    "cues": {
+      "single_run_wall_seconds": {
+        "reference": 1.752396399853751,
+        "optimized": 0.8866317998617887
+      },
+      "files": [
+        {
+          "file": "beat_leave_one_date.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "beat_oof.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "beat_pairs.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "beat_summary.json",
+          "equal_after_excluding": []
+        },
+        {
+          "file": "beat_within_date.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "cue_summary.json",
+          "equal_after_excluding": []
+        },
+        {
+          "file": "cue_tests.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "cues.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "feature_summary.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "harmonic_orders.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "within_date_pairwise.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "within_date_pairwise_by_day.csv",
+          "bytes_identical": true
+        }
+      ]
+    },
+    "dual_grid": {
+      "single_run_wall_seconds": {
+        "reference": 1.2878721999004483,
+        "optimized": 0.1126800999045372
+      },
+      "files": [
+        {
+          "file": "date_blocks.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "paired_distances.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "permutations.csv",
+          "bytes_identical": true
+        },
+        {
+          "file": "summary.json",
+          "equal_after_excluding": [
+            "code_sha256"
+          ]
+        }
+      ]
+    }
+  },
+  "all_3402_prediction_rows_preserved": true,
+  "maximum_probability_difference": 0.0,
+  "all_decisions_equal": true,
+  "method_seed_folds_and_hyperparameters_unchanged": true,
+  "archived_files_unchanged": true,
+  "timing_scope": "One run per implementation, BLAS limited to one thread; descriptive end-to-end stage timing, not a median benchmark."
+}

@@ -1,0 +1,61 @@
+{
+  "recordings": 108,
+  "dates": 16,
+  "primary_test_family": [
+    "ratio",
+    "detuning"
+  ],
+  "primary_tests": [
+    {
+      "feature": "ratio",
+      "H": 1.6876488035250925,
+      "p_within_date": 0.3545,
+      "p_holm_two": 0.3545,
+      "permutations": 3999,
+      "recordings": 108,
+      "dates": 16,
+      "mixed_label_dates": 11,
+      "assumption": "within-date label exchangeability; no bird identity available"
+    },
+    {
+      "feature": "detuning",
+      "H": 25.516236317520537,
+      "p_within_date": 0.00025,
+      "p_holm_two": 0.0005,
+      "permutations": 3999,
+      "recordings": 108,
+      "dates": 16,
+      "mixed_label_dates": 11,
+      "assumption": "within-date label exchangeability; no bird identity available"
+    }
+  ],
+  "beat_complete": 20,
+  "beat_dates": 9,
+  "beat_point_estimates": {
+    "n": 20,
+    "dates": 9,
+    "pearson": 0.2696828241339777,
+    "spearman": 0.47196115895080504,
+    "mean_error_hz": 0.69695,
+    "mae_hz": 7.66315,
+    "median_abs_error_hz": 3.876999999999999,
+    "rmse_hz": 11.28457503630509,
+    "median_ratio": 0.9705470085470085
+  },
+  "beat_prediction_comparison": {
+    "ideal_beat_prediction": {
+      "n": 20,
+      "mae_hz": 7.66315,
+      "rmse_hz": 11.28457503630509,
+      "date_equal_rmse_hz": 10.731906395400104
+    },
+    "training_date_mean_prediction": {
+      "n": 20,
+      "mae_hz": 6.86188374613003,
+      "rmse_hz": 9.59175731813665,
+      "date_equal_rmse_hz": 8.760253281828355
+    }
+  },
+  "missing_value_policy": "Describe observed values; no cross-class imputation or deleted input rows.",
+  "no_classifier_performance_claim": true
+}

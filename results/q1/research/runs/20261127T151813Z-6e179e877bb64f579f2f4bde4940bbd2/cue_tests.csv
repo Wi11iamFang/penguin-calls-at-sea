@@ -1,0 +1,3 @@
+feature,H,p_within_date,p_holm_two,permutations,recordings,dates,mixed_label_dates,assumption
+ratio,1.68764880353,0.3545,0.3545,3999,108,16,11,within-date label exchangeability; no bird identity available
+detuning,25.5162363175,0.00025,0.0005,3999,108,16,11,within-date label exchangeability; no bird identity available

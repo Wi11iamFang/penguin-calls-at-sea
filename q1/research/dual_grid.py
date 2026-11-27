@@ -32,6 +32,32 @@ def grid_distances(peak, first, second):
     return k1, k2, d1, d2, union
 
 
+def permutation_statistics(peak, first, second, blocks, draws=N_PERMUTATIONS, seed=SEED):
+    """Batch arithmetic, preserving every draw and within-date RNG call.
+
+    Member checks are applied to the full permutation matrix, not removed.
+    The immutable first-grid distance is evaluated just once.
+    """
+    _, _, d1, _, _ = grid_distances(peak, first, second)
+    rng = np.random.default_rng(seed)
+    permuted = np.empty((draws, len(second)), dtype=float)
+    for row in permuted:
+        for block in blocks:
+            row[block] = rng.permutation(second[block])
+    for block in blocks:
+        np.testing.assert_array_equal(
+            np.sort(permuted[:, block], axis=1),
+            np.tile(np.sort(second[block]), (draws, 1)))
+    d2 = np.abs(peak[None, :] - np.rint(peak[None, :] / permuted) * permuted)
+    gain = d1[None, :] - np.minimum(d1[None, :], d2)
+    return pd.DataFrame({
+        "permutation": np.arange(1, draws + 1),
+        "mean_improvement_hz": gain.mean(axis=1),
+        "median_improvement_hz": np.median(gain, axis=1),
+        "second_grid_closer_count": (d2 < d1[None, :]).sum(axis=1),
+    })
+
+
 def run(data, out):
     """Write the fixed 24-record, 3,999-draw diagnostic and return its summary."""
     tv = data.loc[data.CallType.eq("tv"), ["row_id", "Date", "F01", "F02", "Fpeak"]].copy()
@@ -56,20 +82,7 @@ def run(data, out):
     })
     dates = sorted(tv.date.unique())
     blocks = [np.flatnonzero(tv.date.to_numpy() == date) for date in dates]
-    rng = np.random.default_rng(SEED)
-    draws = []
-    for draw in range(N_PERMUTATIONS):
-        permuted = second.copy()
-        for block in blocks:
-            permuted[block] = rng.permutation(second[block])
-            np.testing.assert_array_equal(np.sort(permuted[block]), np.sort(second[block]))
-        _, _, ref_d1, ref_d2, ref_union = grid_distances(peak, first, permuted)
-        np.testing.assert_array_equal(ref_d1, d1)
-        null_gain = ref_d1 - ref_union
-        draws.append({"permutation": draw + 1, "mean_improvement_hz": float(null_gain.mean()),
-                      "median_improvement_hz": float(np.median(null_gain)),
-                      "second_grid_closer_count": int((ref_d2 < ref_d1).sum())})
-    null = pd.DataFrame(draws)
+    null = permutation_statistics(peak, first, second, blocks)
     exceeds = int((null.mean_improvement_hz.to_numpy() >= observed - 1e-12).sum())
     p_value = (1 + exceeds) / (1 + N_PERMUTATIONS)
     summary = {

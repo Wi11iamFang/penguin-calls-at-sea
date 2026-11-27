@@ -1,0 +1,80 @@
+{
+  "task": "A_within_tv_mechanism",
+  "all_tv": 24,
+  "missing_pulse_rate": 4,
+  "point_estimates": {
+    "n": 20,
+    "dates": 9,
+    "pearson": 0.2696828241339777,
+    "spearman": 0.47196115895080504,
+    "mean_error_hz": 0.69695,
+    "mae_hz": 7.66315,
+    "median_abs_error_hz": 3.876999999999999,
+    "rmse_hz": 11.28457503630509,
+    "median_ratio": 0.9705470085470085
+  },
+  "date_cluster_intervals": {
+    "pearson": {
+      "lower": 0.06341493281795291,
+      "upper": 0.5380243549073418,
+      "valid_draws": 2000
+    },
+    "spearman": {
+      "lower": 0.06997608757575084,
+      "upper": 0.7400284161909849,
+      "valid_draws": 2000
+    },
+    "mean_error_hz": {
+      "lower": -2.5521428571428566,
+      "upper": 5.009117857142857,
+      "valid_draws": 2000
+    },
+    "mae_hz": {
+      "lower": 4.245058928571428,
+      "upper": 11.123960961538462,
+      "valid_draws": 2000
+    },
+    "median_abs_error_hz": {
+      "lower": 2.4959999999999987,
+      "upper": 6.4510000000000005,
+      "valid_draws": 2000
+    },
+    "rmse_hz": {
+      "lower": 6.125969412816327,
+      "upper": 15.269349683067436,
+      "valid_draws": 2000
+    },
+    "median_ratio": {
+      "lower": 0.9314028232412586,
+      "upper": 1.117069683908046,
+      "valid_draws": 2000
+    }
+  },
+  "bootstrap_draws": 2000,
+  "prediction_comparison": {
+    "ideal_beat_prediction": {
+      "n": 20,
+      "mae_hz": 7.66315,
+      "rmse_hz": 11.28457503630509,
+      "date_equal_rmse_hz": 10.731906395400104
+    },
+    "training_date_mean_prediction": {
+      "n": 20,
+      "mae_hz": 6.86188374613003,
+      "rmse_hz": 9.59175731813665,
+      "date_equal_rmse_hz": 8.760253281828355
+    }
+  },
+  "hypothesis": "For ideal two-tone beating, pulse rate equals abs(F02-F01). No scale or integer multiple was fitted.",
+  "interval_scope": "Exploratory complete-record, date-cluster sensitivity; not a confidence claim about novel recordings.",
+  "limitations": [
+    "20 complete observations in the supplied input; missing PR records remain unfilled.",
+    "F01/F02 are average-spectrum measurements while PR comes from temporal amplitude analysis.",
+    "Within-tv association cannot demonstrate three-class discrimination or causal sound production.",
+    "Descriptive within-date correlations with fewer than three records or no variance are undefined.",
+    "The training-mean comparator is refit without the held date; the ideal beat rule has no fitted parameter."
+  ],
+  "no_record_removal": true,
+  "no_relabeling": true,
+  "no_imputation": true
+}

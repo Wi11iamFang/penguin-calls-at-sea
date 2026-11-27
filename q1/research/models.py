@@ -14,6 +14,7 @@ import warnings
 
 import numpy as np
 import pandas as pd
+from sklearn.base import clone
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import ExtraTreesClassifier
 from sklearn.exceptions import ConvergenceWarning
@@ -159,6 +160,29 @@ def _fit_additive(x, y, train, test, c):
     return model, p
 
 
+def _prepare_additive_fold(x, y, train, test):
+    """Fit the C-independent transforms on this training fold only.
+
+    The returned arrays live only in the enclosing outer fold. No fitted
+    transformer or array is reused across recording-date boundaries.
+    """
+    preprocessing = Pipeline(additive_pipeline(C_VALUES[0]).steps[:-1])
+    tx = preprocessing.fit_transform(x[train], y[train])
+    vx = preprocessing.transform(x[test])
+    return tx, vx
+
+
+def _fit_prepared_additive(tx, train_y, vx, c):
+    classifier = clone(additive_pipeline(c).named_steps["classifier"])
+    with warnings.catch_warnings():
+        warnings.simplefilter("error", ConvergenceWarning)
+        classifier.fit(tx, train_y)
+    np.testing.assert_array_equal(classifier.classes_, np.arange(3))
+    p = classifier.predict_proba(vx)
+    check_probabilities(p, len(vx))
+    return p
+
+
 def grouped_predictions(data):
     """Produce complete outer-fold predictions for all frozen candidates."""
     data = data.reset_index(drop=True)
@@ -186,6 +210,10 @@ def grouped_predictions(data):
             medians, chosen_c = None, None
             if name == "A_additive":
                 inner_splits = list(GroupKFold(n_splits=4).split(train, y[train], dates[train]))
+                # Only C varies below; preparing each inner fold once preserves
+                # its fitted basis/scaling while avoiding three identical fits.
+                prepared = [_prepare_additive_fold(x[name], y, train[sub], train[val])
+                            for sub, val in inner_splits]
                 candidates = []
                 for c in C_VALUES:
                     inner_p = np.empty((len(train), 3))
@@ -195,7 +223,8 @@ def grouped_predictions(data):
                         audits.append(_audit_record(data, dates, y, validation, held, name,
                                                     "inner_tuning", inner_train, inner_test,
                                                     c=c, inner_fold=number))
-                        _, inner_p[val] = _fit_additive(x[name], y, inner_train, inner_test, c)
+                        tx, vx = prepared[number - 1]
+                        inner_p[val] = _fit_prepared_additive(tx, y[inner_train], vx, c)
                         seen[val] += 1
                     if not np.all(seen == 1):
                         raise AssertionError("Each inner-training record needs one held-out prediction.")

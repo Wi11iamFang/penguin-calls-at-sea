@@ -17,13 +17,29 @@ python -m q1.research --data "C:/path/to/Data01_AfricanPenguins_seasurface_calls
 python -m q1.research.verify --data "C:/path/to/Data01_AfricanPenguins_seasurface_calls_acoustics.csv"
 ```
 
-默认结果写到 `results/q1/research/`。指定 `--out` 可在新目录重算而不覆盖归档。`--bootstrap-draws` 默认2000；较少次数仅用于执行检查，论文应保留默认结果。`--skip-plots` 只跳过图件，不跳过数值实验。训练、选择和数值表都在本地CPU完成，无需模型权重下载。
+默认结果容器为 `results/q1/research/`。每次运行写入新的 `runs/<run_id>/`；完整数值、图件和语义验证通过后，才原子更新 `CURRENT.json`。验证命令会自动读取当前成功run。`--out`可指定另一个容器或在验证时指向某个具体run目录。
+
+旧版平铺在容器根目录的文件保留为历史归档，新运行不会覆盖它们；它们没有完整封存契约，不能再被旧式PASS当作新运行认证。首次执行上述命令会生成新的可验证run。
+
+`--bootstrap-draws`默认2000；较少次数仅用于执行检查。`--skip-plots`明确发布不含图件的数值run，不继承旧图。训练与计算仍在本地CPU完成，无需模型权重下载。失败run保留诊断状态，之前的CURRENT不变；若计算验证完成但CURRENT写入失败，则该run已完成但尚未发布，可独立验证。
+
+例如用Python取得当前结果目录：
+
+```python
+from pathlib import Path
+from q1.research.artifacts import resolve_bundle
+current = resolve_bundle(Path("results/q1/research"))
+print(current / "scores.csv")
+```
+
+封存后不要向run目录补写QA日志或手改CSV；缺文件、额外文件或哈希改变会使验证失败。QA及试验草稿应放在run目录之外。修复范围、等价性证据及精度洞察见[FIXES.md](FIXES.md)。
 
 ## 结果位置
 
 | 文件 | 用途 |
 |---|---|
-| `run_manifest.json` | 数据、代码、约定哈希与依赖版本 |
+| `CURRENT.json`（容器内） | 原子发布的当前成功run指针 |
+| `run_manifest.json`（run内） | schema-2运行身份、状态、输出哈希、数据与代码来源 |
 | `predictions.csv` / `scores.csv` | 三类概率及普通/先验调整判决的独立评分 |
 | `comparisons.csv` | 预定比较的按日期成对差值；固定折外结果的探索敏感性 |
 | `folds.csv` / `fitting_audit.csv` | 外层/内层分组和训练内预处理依据 |
@@ -31,7 +47,7 @@ python -m q1.research.verify --data "C:/path/to/Data01_AfricanPenguins_seasurfac
 | `beat_pairs.csv` / `beat_summary.json` | 双声型两基频差与脉冲率的类内机制检查 |
 | `beat_oof.csv` | 物理恒等规则与训练日期均值的条件留日预测 |
 | `audio_readiness.json` | 音频材料的可评价性，不能替代实际听音模型测试 |
-| `verification.json` | 独立重算输出分数与行号一致性 |
+| `verification.json` | 绑定当前manifest哈希的验证结论；失败时写为passed=false |
 | `figures/` | 结果图与图注、检查记录 |
 
 `ordinary`直接选择最大概率；`balanced`用训练类先验调整判决，属于错误代价取舍。两种规则共用原始预测概率，对数损失与Brier不因改判决而改变。多类Brier为三类平方误差之和再对录音平均。
@@ -51,3 +67,5 @@ python -m q1.research.explanation --data "C:/path/to/Data01_AfricanPenguins_seas
 ```
 
 输出到 `results/q1/acoustic_explanation/`：记录模式、条件测量分布、频率精度情景界和双声型的双基频参照检验。方法范围见[EXPLANATION_PROTOCOL.md](EXPLANATION_PROTOCOL.md)。新增诊断与原分类实验分开存放，原结果不会被覆盖。
+
+解释诊断入口仍使用独立目录，不属于分类run的CURRENT发布流程；使用`--out`指定新的诊断目录可保留旧归档。其双网格计算已采用等价的批量实现。

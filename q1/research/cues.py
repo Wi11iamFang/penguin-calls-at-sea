@@ -224,18 +224,23 @@ def correlation(x, y):
     return float(np.corrcoef(x, y)[0, 1])
 
 
-def beat_metrics(frame):
-    x = frame.delta_f.to_numpy(float)
-    y = frame.PulseRate.to_numpy(float)
+def _beat_metrics_arrays(x, y):
+    """Numerical summaries; ranks must be recomputed for each resample."""
+    x, y = np.asarray(x, float), np.asarray(y, float)
     error = y - x
     ratios = np.divide(y, x, out=np.full(len(x), np.nan), where=x > 0)
-    return dict(n=len(frame), dates=frame.date.nunique(),
-                pearson=correlation(x, y), spearman=correlation(rankdata(x), rankdata(y)),
+    return dict(pearson=correlation(x, y), spearman=correlation(rankdata(x), rankdata(y)),
                 mean_error_hz=error.mean() if len(error) else np.nan,
                 mae_hz=np.abs(error).mean() if len(error) else np.nan,
                 median_abs_error_hz=np.median(abs(error)) if len(error) else np.nan,
                 rmse_hz=np.sqrt(np.mean(error ** 2)) if len(error) else np.nan,
                 median_ratio=np.nanmedian(ratios) if np.isfinite(ratios).any() else np.nan)
+
+
+def beat_metrics(frame):
+    return dict(n=len(frame), dates=frame.date.nunique(),
+                **_beat_metrics_arrays(frame.delta_f.to_numpy(float),
+                                       frame.PulseRate.to_numpy(float)))
 
 
 def beat_diagnostics(cues, out, bootstrap_draws):
@@ -248,12 +253,17 @@ def beat_diagnostics(cues, out, bootstrap_draws):
     point = beat_metrics(complete)
     rng = np.random.default_rng(SEED + 2)
     dates = sorted(complete.date.unique())
-    blocks = [complete[complete.date == date] for date in dates]
+    # Preserve the original draw-major RNG order and concatenated row order,
+    # but select NumPy rows instead of constructing 2,000 temporary DataFrames.
+    date_values = complete.date.to_numpy()
+    blocks = [np.flatnonzero(date_values == date) for date in dates]
+    all_x = complete.delta_f.to_numpy(float)
+    all_y = complete.PulseRate.to_numpy(float)
     samples = {key: [] for key in BEAT_METRICS}
     for _ in range(bootstrap_draws):
         chosen = rng.integers(len(blocks), size=len(blocks))
-        resample = pd.concat([blocks[i] for i in chosen], ignore_index=True)
-        metrics = beat_metrics(resample)
+        rows = np.concatenate([blocks[i] for i in chosen])
+        metrics = _beat_metrics_arrays(all_x[rows], all_y[rows])
         for key in BEAT_METRICS:
             if np.isfinite(metrics[key]):
                 samples[key].append(metrics[key])

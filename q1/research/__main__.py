@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 
 from q1.data import FEATURES, SOURCE_SHA256, load_data
+from . import artifacts
 
 
 def dump(path, value):
@@ -38,7 +39,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--audio-dir", type=Path)
-    parser.add_argument("--out", type=Path, default=Path("results/q1/research"))
+    parser.add_argument("--out", type=Path, default=Path("results/q1/research"),
+                        help="Result container; verified runs are published via CURRENT.json.")
     parser.add_argument("--bootstrap-draws", type=int, default=2000)
     parser.add_argument("--skip-plots", action="store_true")
     args = parser.parse_args()
@@ -55,31 +57,44 @@ def main():
             raise ValueError(f"Invalid measured values in {col}; do not silently impute them.")
     if data.duplicated(subset=[c for c in data.columns if c != "row_id"]).any():
         raise ValueError("Duplicate source rows.")
-    args.out.mkdir(parents=True, exist_ok=True)
     source_hash = hashlib.sha256(args.data.read_bytes()).hexdigest()
     protocol = Path(__file__).with_name("PROTOCOL.md")
-    dump(args.out / "run_manifest.json", {
+    metadata = {
         "input_sha256": source_hash, "expected_input_sha256": SOURCE_SHA256,
         "input_filename": args.data.name, "recordings": len(data), "dates": data.Date.nunique(),
-        "protocol_sha256": hashlib.sha256(protocol.read_bytes()).hexdigest(),
+        "protocol_sha256": hashlib.sha256(protocol.read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
         "bootstrap_draws": args.bootstrap_draws, "python": platform.python_version(),
+        "plots_requested": not args.skip_plots,
         "packages": {name: version(name) for name in ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib"]},
-        "source_code_sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+        "source_code_sha256": {p.name: hashlib.sha256(p.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
                                for p in sorted(Path(__file__).parent.glob("*.py"))},
+        "source_hash_normalization": "LF newlines",
         "all_source_rows_preserved": True, "new_labels_created": False,
         "exploratory_existing_dates": True,
-        "row_id": "1-based data row, excluding CSV header"})
-    from . import cues, models
-    print("Running acoustic cue and beat checks", flush=True)
-    cues.run(data.copy(), args.out, bootstrap_draws=args.bootstrap_draws)
-    print("Running grouped three-class comparisons", flush=True)
-    models.run(data.copy(), args.out, bootstrap_draws=args.bootstrap_draws)
-    dump(args.out / "audio_readiness.json", audio_inventory(args.audio_dir or args.data.parent))
-    if not args.skip_plots:
-        from . import plots
-        plots.run(args.out)
-    assert hashlib.sha256(args.data.read_bytes()).hexdigest() == source_hash
-    print(f"Completed: {args.out.resolve()}", flush=True)
+        "row_id": "1-based data row, excluding CSV header"}
+    bundle = artifacts.begin_run(args.out, metadata)
+    try:
+        from . import cues, models
+        from .verify import verify
+        print(f"Running acoustic cue and beat checks: {bundle.name}", flush=True)
+        cues.run(data.copy(), bundle, bootstrap_draws=args.bootstrap_draws)
+        print("Running grouped three-class comparisons", flush=True)
+        models.run(data.copy(), bundle, bootstrap_draws=args.bootstrap_draws)
+        dump(bundle / "audio_readiness.json", audio_inventory(args.audio_dir or args.data.parent))
+        # Figures record source hashes; normalize numeric text before rendering.
+        artifacts.canonicalize_payload(bundle)
+        if not args.skip_plots:
+            from . import plots
+            plots.run(bundle)
+        if hashlib.sha256(args.data.read_bytes()).hexdigest() != source_hash:
+            raise ValueError("Source data changed during the run.")
+        artifacts.seal_run(bundle)
+        result = verify(data, bundle, staging=True, write=False)
+        artifacts.complete_run(args.out, bundle, result)
+    except BaseException as exc:
+        artifacts.mark_failed(bundle, exc)
+        raise
+    print(f"Completed and verified: {bundle.resolve()}", flush=True)
 
 
 if __name__ == "__main__":

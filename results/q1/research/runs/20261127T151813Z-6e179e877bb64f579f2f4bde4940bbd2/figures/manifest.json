@@ -1,0 +1,59 @@
+{
+  "backend": "Python/Matplotlib",
+  "width_mm": 180,
+  "figures": [
+    {
+      "stem": "cue_plane",
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "source_rows": 108,
+      "alignment": "not_applicable_single_panel"
+    },
+    {
+      "stem": "beat_consistency",
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "source_rows": 24,
+      "alignment": "not_applicable_single_panel",
+      "plotted_rows": 20,
+      "unplottable_missing_pulse": 4,
+      "annotated_original_row_ids": [
+        28,
+        30,
+        83
+      ]
+    },
+    {
+      "stem": "common_measurement_scores",
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "source_rows": 12,
+      "alignment": "not_applicable_single_panel"
+    },
+    {
+      "stem": "recorded_protocol_scores",
+      "formats": [
+        "pdf",
+        "svg",
+        "png"
+      ],
+      "source_rows": 6,
+      "alignment": "not_applicable_single_panel"
+    }
+  ],
+  "inputs": {
+    "cues.csv": "4f296b0d76f799a65e6e7604552b40fcc7f86d8dc77cd54143a91e23f7beb7d6",
+    "beat_pairs.csv": "2ae2faaef7a47c9d172af25200763cbf99b5af5519a2e450427e779c572da7e8",
+    "scores.csv": "30f679ef32611d9ccecc5e480169756180890792fa0ba6b87a34d3f5922f4103"
+  },
+  "qa_scope": "Single-panel geometry captured; external PDF text/collision and visual review recorded separately."
+}

@@ -1,0 +1,15 @@
+{
+  "verdict": "NOT APPLICABLE",
+  "reason": "One rendered plot-area; no multi-panel alignment comparison.",
+  "plot_area_count": 1,
+  "canvas_mm": [
+    180.0,
+    105.00000000000001
+  ],
+  "plot_area_pt": [
+    214.2992125984252,
+    56.55118110236219,
+    275.5275590551181,
+    172.62992125984255
+  ]
+}
