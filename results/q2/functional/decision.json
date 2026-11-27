@@ -1,0 +1,50 @@
+{
+  "decision": "retain_existing_Q2_integration",
+  "adopt_new_integration": false,
+  "practical_brier_margin": 0.002,
+  "candidates": [
+    {
+      "method": "selected_compensation",
+      "primary_comparisons": [
+        {
+          "reference": "mean_equal",
+          "difference": 0.000775724564641,
+          "lower": -0.000198871744364,
+          "upper": 0.00191502804572,
+          "meets_practical_and_interval_gate": false
+        },
+        {
+          "reference": "distance_quad",
+          "difference": 0.00135832481416,
+          "lower": -0.000234827259407,
+          "upper": 0.00299789159837,
+          "meets_practical_and_interval_gate": false
+        }
+      ],
+      "primary_gate_pass": false
+    },
+    {
+      "method": "selected_weights",
+      "primary_comparisons": [
+        {
+          "reference": "mean_equal",
+          "difference": 0.000747270278691,
+          "lower": -0.00023345441271,
+          "upper": 0.00191560543142,
+          "meets_practical_and_interval_gate": false
+        },
+        {
+          "reference": "distance_quad",
+          "difference": 0.00132987052821,
+          "lower": -0.000264145357923,
+          "upper": 0.00300098617226,
+          "meets_practical_and_interval_gate": false
+        }
+      ],
+      "primary_gate_pass": false
+    }
+  ],
+  "reason": "Neither complete selection procedure improves the primary paired task over equal arithmetic mean and matched distance curvature. Track-only improvement does not override primary failure.",
+  "production_curves": "M7 mean and M4 strict diagnostic unchanged",
+  "scope": "net-vocal functional task, not auditory recognition calibration"
+}

@@ -1,0 +1,19 @@
+{
+  "rows": 278,
+  "pairs": 139,
+  "natural_tracks": 28,
+  "events": 81,
+  "natural_events": 76,
+  "control_events": 5,
+  "distance_min": 5.0,
+  "distance_max": 200.0,
+  "propagation_support": [
+    4,
+    256
+  ],
+  "excluded_pairs": 0,
+  "pair_distance_disagreements": 90,
+  "target": "VocalNcalls > VocalNcallsBefore, matching VocalYesNo",
+  "q1_predictions_used": false,
+  "control_cues_zero": true
+}

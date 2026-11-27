@@ -57,6 +57,28 @@ $q2Data = (Get-ChildItem -LiteralPath '..' -Recurse -Filter 'Data03_correlation1
 
 `weight=equal`为各1/3；`w_i_j_k`按声谱、幅度谱、包络顺序表示`(i,j,k)/4`。推荐均值模型仍提供权重敏感性，不将这些设计权重解释成企鹅感知权重。
 
+## 文献与任务反思后的诊断入口
+
+2026-11-27新增独立任务诊断，不重新拟合或更换M7/M4。按题设保留三档门槛，另外检查0.40—0.90网格；识别阈值仍为操作假设，不是外部动物实验标定。研究来源和功能验证见 [research/EVIDENCE.md](research/EVIDENCE.md) 与 [research/REPORT.md](research/REPORT.md)。
+
+    python -m q2.task_audit
+    python -m unittest q2.test_task_audit -v
+
+默认读取 results/q2/fusion，写入 results/q2/task_audit；可用 --source、--out 指定目录。主融合计算仍按原入口运行；更新融合结果后再运行任务诊断。
+
+| 新输出 | 对应的研究问题 |
+|---|---|
+| threshold_scores.csv | 每个阈值命中、漏报、错报多少？与恒通过/恒失败基准相比怎样？无某类时相关指标保留不可评估 |
+| threshold_point_errors.csv | 哪个声型、哪个留出距离决定了边界错误？是否在阈值±0.05内？ |
+| observed_pass_sets.csv | 原距离/log2组件插值下，全部通过区段和近端连续段分别是什么？ |
+| fitted_trend_pass_sets.csv | M7/M4趋势的通过集合，明确是归档稠密网格线性近似 |
+| near_reference_decomposition.csv | 低相关是4米时已经存在，还是之后继续下降？保留反弹造成的负变化 |
+| same_model_rule_controls.csv | 固定模型后，mean与all规则造成多大差异？ |
+| same_rule_model_controls.csv | 固定规则后，M7与M4曲线造成多大差异？ |
+| manifest.json、任务对齐诊断摘要.md | 输入与代码身份、表义、范围和可读摘要 |
+
+全部通过区段是指定插值或模型的条件结果，不是在每个连续距离都实测过。新模块保留原近端连续范围定义，不把最远通过点替换成旧半径，也不通过4米归一化人为使起点达标。
+
 ## 向Q4交接
 
 以`model_id=M7, rule=mean`读取总体保真度；以`model_id=M4, rule=all`读取瓶颈判据。**切换这两组结果同时改变了模型和聚合规则**，因此机制解释必须回到同模型均值/最小值对照。所有声学输出限制在4–256 m，Q4还应进一步取与其回放数据共同支持的距离。
@@ -66,3 +88,13 @@ IR_LOG缺失完成界只界定该固定保序管线在完成数据假设下可�
 ## 历史首轮
 
 `results/q2`根目录的七方法结果属于融合前的历史记录，当前权威结果在其`fusion`子目录。`python -m q2 --legacy --data-dir ...`保留首轮计算；历史报告生成器为`q2.legacy_report`，复查时应另指定输出报告位置，避免覆盖当前综述。原七方法预先约定保留于协议前半部分；融合选型基于已经完成的内部比较，不冒充未经选择的外部泛化成绩。
+
+## 线索整合的净增回叫验证
+
+[功能实验结果](research/REPORT.md)已完成冻结M7后的有限补偿与任务权重检验。主整对验证未达到替换条件，因此原M7均值与M4严格对照不变。
+
+    python -m q2.research.functional --validation both --bootstrap 5000
+    python -m q2.research.validate_functional
+    python -m unittest q2.research.test_functional -v
+
+数据、协议和运行说明见 [research/README.md](research/README.md)。此实验不依赖未提交的Q3模块，也不读取Q1预测；默认写results/q2/functional。代码与结果使用LF以保持Git检出后的字节哈希一致。

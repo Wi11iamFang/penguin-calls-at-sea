@@ -1,0 +1,4 @@
+validation,subset,n,brier,reference,posthoc,used_for_selection_or_gate
+pair,all,278,0.145020189983,outer_training_type_event_rate,True,False
+pair,natural,139,0.255070985884,outer_training_type_event_rate,True,False
+pair,control,139,0.0349693940827,outer_training_type_event_rate,True,False

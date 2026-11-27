@@ -1,0 +1,5 @@
+!data/
+data/*
+!data/README.md
+!data/behavior_inputs.csv
+!data/source.json

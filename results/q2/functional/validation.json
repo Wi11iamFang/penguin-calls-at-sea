@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "input_and_code_hashes_verified": true,
+  "frozen_cues_independently_recomputed": true,
+  "validation_runs": [
+    {
+      "validation": "pair",
+      "rows": 278,
+      "methods": 8,
+      "outer_folds": 5,
+      "inner_settings_checked": 180,
+      "selections_checked": 40,
+      "preprocessing_records_checked": 40,
+      "scores_recomputed": 24,
+      "paired_intervals_recomputed": 36,
+      "passed": true
+    },
+    {
+      "validation": "track",
+      "rows": 278,
+      "methods": 8,
+      "outer_folds": 5,
+      "inner_settings_checked": 180,
+      "selections_checked": 40,
+      "preprocessing_records_checked": 40,
+      "scores_recomputed": 24,
+      "paired_intervals_recomputed": 36,
+      "passed": true
+    }
+  ],
+  "checker_sha256": "8cf5fda23760cd01c8b20e43ec47a4c72355bb6d04c4d178e8ee803e48a9ac98",
+  "scope": "recomputed from stored nested OOF and train-preprocessing records; not full model refitting"
+}
