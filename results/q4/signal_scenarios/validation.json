@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "maximum_probability_error": 1.3211653993039363e-14,
+  "scenario_rows": 2400,
+  "timed_eight_state_rows": 14400,
+  "formal_event_counts": {
+    "heads": 68,
+    "vocal": 85,
+    "approach": 23
+  },
+  "baseline_matches_selected_q3": true,
+  "conditional_compositions_fixed_under_signal_loss": true,
+  "control_distribution_fixed": true,
+  "inherited_support_preserved": true,
+  "critical_times_are_first_passing_times": true,
+  "weighted_effectiveness_and_participation_checked": true,
+  "continuous_boundary_rows": 1350,
+  "supported_ranges_replayed": 1200,
+  "continuous_first_failure_reentry_and_support_checked": true,
+  "new_fits_or_tuning": 0
+}
