@@ -1,0 +1,50 @@
+{
+  "python": "3.12.4",
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.4.2",
+    "statsmodels": "0.14.2",
+    "matplotlib": "3.8.4"
+  },
+  "elapsed_seconds": 58.468182699987665,
+  "summarize_only": false,
+  "joint_bootstrap": 300,
+  "time_intensity_bootstrap": 200,
+  "source_hashes": {
+    "supplement.py": "fb3a3fa8d639483cd9f904465f9b4169454936679d074069822ad75fcf4dbe35",
+    "supplement_common.py": "97c9c3c693111481d0e0d881ab396b71d805f8311f9b5b617e4a883cec16f840",
+    "supplement_intensity.py": "b363addb41456b3fae744cd980314f03f90a9c1e206e8cd2df387864a5d5defa",
+    "supplement_joint.py": "0c01c9189c8eea5f649461e58261d6974df9cbeb3437e7d2007312f27b869f66",
+    "supplement_report.py": "806492b42c1c88b1280d1474ab5036994487951069ff6a8daf4560b257f19a81",
+    "supplement_time.py": "178024192546e1d558695600554308ebffbb97ded032d683fdde9c27b56d3c97",
+    "supplement_validate.py": "fa3f76e7144b3c52db55d5c45a0fffe9cfc9fc92ad495c2c067967b169232be5"
+  },
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "input_source": "Data02_AfricanPenguins_playbacks_data.csv",
+  "figure_qa": [
+    {
+      "figure": "intensity_baseline_validation.pdf",
+      "text_passed": true,
+      "collision_passed": true
+    },
+    {
+      "figure": "joint_structure_validation.pdf",
+      "text_passed": true,
+      "collision_passed": true
+    },
+    {
+      "figure": "time_family_validation.pdf",
+      "text_passed": true,
+      "collision_passed": true
+    }
+  ],
+  "final_report_command": "python -m q3.supplement_report",
+  "final_report_code_sha256": "838807c5416dd98b49f86feb762c66b9ae805c88f7ab7e042c3edafc9b1b5708",
+  "final_figures_passed": [
+    "intensity_baseline_validation.pdf",
+    "joint_structure_validation.pdf",
+    "time_family_validation.pdf"
+  ]
+}

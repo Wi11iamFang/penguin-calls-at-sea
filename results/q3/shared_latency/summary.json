@@ -1,0 +1,30 @@
+{
+  "rows": 278,
+  "pairs": 139,
+  "outer_folds": 5,
+  "ordinary_event_counts": {
+    "heads": 68,
+    "vocal": 85,
+    "approach": 23,
+    "any": 111
+  },
+  "bootstrap_draws": 5000,
+  "bootstrap_scope": "Complete expID pairs with fixed out-of-fold predictions. The same pair draws are used across endpoints.",
+  "conditional_definition": "Observed responders only. Shared uses training-fold empirical CDF. Both CDFs retain zero-second mass.",
+  "primary_endpoints": [
+    "heads",
+    "vocal",
+    "approach"
+  ],
+  "secondary_endpoint": "any is a separate marginal clock. It is not constrained to the union bounds at intermediate times.",
+  "max_oof_p60_gap_between_models": 0.0,
+  "max_oof_p60_gap_from_shared_occurrence": 0.0,
+  "max_representative_p60_gap_from_joint": 0.0,
+  "representative_rows": 144,
+  "median_reporting_grid_step_s": 1,
+  "representative_clock_scope": "Conditional median is the first grid second with G >= 0.5. Unconditional median is unavailable when P60 < 0.5. RMST60 is on the one-second grid.",
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "joint_table_input_audit": "matched",
+  "joint_table_sha256": "0ae8cc6c793449e1ed8be6ad0665337b9b7e49ab481a1274a27a264e9585b55d",
+  "joint_table_hash_format": "SHA256 of stored CSV bytes with CRLF normalized to LF."
+}

@@ -1,0 +1,9 @@
+{
+  "procedure": "Each outer fold selects structure and ridge using inner folds separately for each endpoint; matching outer-fold CDFs projected, no test outcome used in projection.",
+  "nll": 1.4463803323908193,
+  "integrated_brier": 0.15723895225128925,
+  "brier60": 0.16215677266786693,
+  "oof_zero_event_mass": 0,
+  "raw_selected_nll": 1.4722449225367726,
+  "raw_selected_ibs": 0.16010381303555216
+}

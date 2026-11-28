@@ -1,0 +1,26 @@
+{
+  "stage": "Final figure/table/manuscript rendering after full fit; final statistical inputs unchanged",
+  "commands": [
+    "python -m q3.figures",
+    "python -m q3.report",
+    "python -m q3.validate --require-time"
+  ],
+  "source_hashes": {
+    "__init__.py": "b5bf1d015e97d028c795b16e7b89f9b59e44b45ac5e0ee02ba2bc221d3e34c28",
+    "audit.py": "879ed55a001dfc7edc1f426a2c71621473d0fd390d3c8a34727f3e503ee7e967",
+    "figures.py": "ab7dfc26ee4794ca5aa5c01f7b89e470e57bab018a7a81b5ef845aa557b2887f",
+    "joint.py": "b137602581793fa2f066c67035e5b292870b01516f4e13256315acd295717845",
+    "report.py": "153d20d5bdb4193eae54fa0b7dc7bb2169ac15657c98d93627db8b59b63e9ce4",
+    "run.py": "33e9757619a96a196eb90a7b608b02a5574e4f0a13e05e37ddeef823e5229680",
+    "time_intensity.py": "c0f813c77cd4d3a66bcd3e6482596c4e284d1f8140e51007748e2bcb9de87208",
+    "validate.py": "3e13e665dbe7e55182d6b9112ff2ab63e2aa7351f762f11f8f6e734f1c9d99ae"
+  },
+  "model_sources_match_full_run": true,
+  "full_fit_manifest": "run_manifest.json",
+  "figure_qa": "figure_qa.md",
+  "validation": {
+    "passed": true,
+    "n_checks": 1360,
+    "n_failed": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "python": "3.12.4",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.4.2",
+    "statsmodels": "0.14.2",
+    "matplotlib": "3.8.4"
+  },
+  "seed": 20261126,
+  "joint_bootstrap": 300,
+  "time_bootstrap": 200,
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "elapsed_seconds": 33.278870000038296,
+  "report_only": false,
+  "source_hashes": {
+    "__init__.py": "b5bf1d015e97d028c795b16e7b89f9b59e44b45ac5e0ee02ba2bc221d3e34c28",
+    "audit.py": "879ed55a001dfc7edc1f426a2c71621473d0fd390d3c8a34727f3e503ee7e967",
+    "figures.py": "6e39397567f0a9296ebbb2dc9782b2d8485a2e5476ae7009a2e405a55004cd70",
+    "joint.py": "b137602581793fa2f066c67035e5b292870b01516f4e13256315acd295717845",
+    "report.py": "745dc47d538c382708c77c20950090991f3959f24f9ab1f5cfaa8bf474efff90",
+    "run.py": "a1faefa4625fea2b5b3b4348d36cc06ebf40255e87df9ff062841c80310a2d1d",
+    "time_intensity.py": "c0f813c77cd4d3a66bcd3e6482596c4e284d1f8140e51007748e2bcb9de87208",
+    "validate.py": "3e13e665dbe7e55182d6b9112ff2ab63e2aa7351f762f11f8f6e734f1c9d99ae"
+  }
+}

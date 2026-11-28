@@ -1,0 +1,69 @@
+{
+  "full_selections": [
+    {
+      "field": "VocalNcalls",
+      "selected_model": "hurdle_shared",
+      "lambda": 1.0,
+      "full_inner_mse": 5.03436546462523
+    },
+    {
+      "field": "HeadsUpDuration",
+      "selected_model": "hurdle_callslopes",
+      "lambda": 1.0,
+      "full_inner_mse": 146.44007263928862
+    },
+    {
+      "field": "ApproachDuration",
+      "selected_model": "hurdle_callslopes",
+      "lambda": 1.0,
+      "full_inner_mse": 127.21439328902183
+    },
+    {
+      "field": "VocalRelNCalls",
+      "selected_model": "hurdle_shared",
+      "lambda": 1.0,
+      "full_inner_mse": 4.044233292506529
+    },
+    {
+      "field": "HeadsUpDuration_capped",
+      "selected_model": "hurdle_callslopes",
+      "lambda": 1.0,
+      "full_inner_mse": 144.33970036675606
+    },
+    {
+      "field": "ApproachDuration_capped",
+      "selected_model": "hurdle_callslopes",
+      "lambda": 1.0,
+      "full_inner_mse": 100.71381919420074
+    }
+  ],
+  "bootstrap_replicates": 200,
+  "bootstrap_unit": "whole expID; same resamples for every field; structure/lambda fixed",
+  "oof_diff_bootstrap": 5000,
+  "oof_diff_scope": "fixed OOF predictions, paired expID percentile intervals; no retraining uncertainty or multiplicity adjustment",
+  "legacy_scope": "Frozen historical full-data configuration, refit each outer train fold. Diagnostic conditional comparator, not unbiased evaluation of the historical model-selection pipeline.",
+  "fields": [
+    "VocalNcalls",
+    "HeadsUpDuration",
+    "ApproachDuration",
+    "VocalRelNCalls",
+    "HeadsUpDuration_capped",
+    "ApproachDuration_capped"
+  ],
+  "primary_fields": [
+    "VocalNcalls",
+    "HeadsUpDuration",
+    "ApproachDuration"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "seed": 20261126,
+  "n_pairs": 139,
+  "n_rows": 278,
+  "oof_rows": 10008,
+  "representative_selected_rows": 216,
+  "optimizer_fits": 3852,
+  "optimizer_failures": 0,
+  "elapsed_seconds": 11.516375800129026,
+  "source_sha256": "b363addb41456b3fae744cd980314f03f90a9c1e206e8cd2df387864a5d5defa"
+}

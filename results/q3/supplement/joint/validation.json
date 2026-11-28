@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": [
+    "pair grouped assignment",
+    "pair inner no leakage, nested choices, scores/probabilities",
+    "track grouped assignment",
+    "track inner no leakage, nested choices, scores/probabilities",
+    "full coefficients and Q4 probability reconstruction",
+    "300 paired and 300 track bootstrap percentile intervals"
+  ],
+  "n_probability_rows": 480,
+  "bootstrap_shapes": {
+    "pair": [
+      300,
+      36,
+      8
+    ],
+    "track": [
+      300,
+      36,
+      8
+    ]
+  }
+}
