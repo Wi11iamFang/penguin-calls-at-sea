@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "structure": {
+    "passed": true,
+    "validations": [
+      {
+        "validation": "pair",
+        "oof_rows": 278,
+        "free_replay_exact": true,
+        "inner_models_replayed": 240,
+        "inner_score_replay_absolute_tolerance": 1e-08,
+        "training_preprocessing_verified": 20
+      },
+      {
+        "validation": "track",
+        "oof_rows": 278,
+        "free_replay_exact": true,
+        "inner_models_replayed": 240,
+        "inner_score_replay_absolute_tolerance": 1e-08,
+        "training_preprocessing_verified": 20
+      }
+    ],
+    "tolerance_status": "uncertain"
+  },
+  "decision": {
+    "passed": true,
+    "q3_export_rows_independently_replayed": 480,
+    "envelope_requirements_forward_checked": 900,
+    "decision_rows_checked": 1620,
+    "supported_decision_rows": 1440,
+    "unsupported_rows": 180,
+    "behavior_boundary_sets_cross_checked": 48,
+    "range_check_scope": "frozen-parameter forward checks and independent dense log-grid/bracketed roots; not a general completeness proof for arbitrary functions"
+  },
+  "protected_files_unchanged": 756,
+  "validator_sha256": "19fa6067dfa252eb3dc14ca555c6b5cbb60438ed224c82303210652606a1943f",
+  "scope": "Independent numerical and provenance checks; no production refit, new hearing calibration or confirmation-set inference"
+}

@@ -1,0 +1,10 @@
+CallType,Context,stratum_n,observed_distance_min_m,observed_distance_max_m,support_min_m,support_max_m,group_min,group_max,group_supported,baseline_min,baseline_max,baseline_supported,exact_group_baseline_n,joint_covariate_support_guaranteed,support_status
+flat,commuting,25,5,150,5,150,2,40,True,0,3,True,1,False,supported_marginal_bounds
+flat,searching,11,50,150,50,150,1,9,True,0,3,True,0,False,supported_marginal_bounds
+flat,after,12,5,200,5,200,1,25,True,0,3,True,1,False,supported_marginal_bounds
+mod,commuting,15,20,150,20,150,4,20,True,0,1,True,2,False,supported_marginal_bounds
+mod,searching,9,10,150,10,150,1,4,False,0,0,True,0,False,group_unsupported
+mod,after,9,30,120,30,120,3,40,True,0,0,True,0,False,supported_marginal_bounds
+tv,commuting,25,20,150,20,150,2,40,True,0,1,True,0,False,supported_marginal_bounds
+tv,searching,18,40,200,40,200,1,10,True,0,5,True,0,False,supported_marginal_bounds
+tv,after,15,20,200,20,200,2,40,True,0,4,True,0,False,supported_marginal_bounds

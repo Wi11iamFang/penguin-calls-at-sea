@@ -1,0 +1,202 @@
+{
+  "compression_tolerance_status": "uncertain",
+  "practical_brier_tolerance": 0.002,
+  "checks": [
+    {
+      "validation": "pair",
+      "subset": "all",
+      "brier_difference": -0.0017313864100203002,
+      "brier_lower": -0.007784781188944226,
+      "brier_upper": 0.003949854174155301,
+      "log_loss_difference": 0.0013601254104845726,
+      "log_loss_direction_conflict": true
+    },
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "brier_difference": -0.0032860881744381015,
+      "brier_lower": -0.015042278441911494,
+      "brier_upper": 0.007810846696964627,
+      "log_loss_difference": -0.002541237995210879,
+      "log_loss_direction_conflict": false
+    },
+    {
+      "validation": "track",
+      "subset": "all",
+      "brier_difference": -0.01767822808052697,
+      "brier_lower": -0.03543215834240639,
+      "brier_upper": -0.0034714754176386783,
+      "log_loss_difference": -0.07627938341792953,
+      "log_loss_direction_conflict": false
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "brier_difference": -0.03343830275799866,
+      "brier_lower": -0.06849194693649689,
+      "brier_upper": -0.005746699651417997,
+      "log_loss_difference": -0.13463566473241412,
+      "log_loss_direction_conflict": false
+    }
+  ],
+  "compact_and_matched_dimension_contrasts": [
+    {
+      "validation": "pair",
+      "subset": "all",
+      "reference": "compact",
+      "metric": "brier",
+      "difference": 0.0044868710325485514,
+      "lower": 0.0021247912147827125,
+      "upper": 0.00680502149299018
+    },
+    {
+      "validation": "pair",
+      "subset": "all",
+      "reference": "compact",
+      "metric": "log_loss",
+      "difference": 0.01730810848054299,
+      "lower": 0.00697319826988096,
+      "upper": 0.030752465894418386
+    },
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "reference": "compact",
+      "metric": "brier",
+      "difference": 0.00819345040017872,
+      "lower": 0.0037120648851730648,
+      "upper": 0.012673919779021828
+    },
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "reference": "compact",
+      "metric": "log_loss",
+      "difference": 0.021440305956377703,
+      "lower": 0.010380754758632173,
+      "upper": 0.03293845002213914
+    },
+    {
+      "validation": "pair",
+      "subset": "all",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": 0.0008508571042258271,
+      "lower": -0.006670691142761041,
+      "upper": 0.007837862937402663
+    },
+    {
+      "validation": "pair",
+      "subset": "all",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": 0.006046365809107597,
+      "lower": -0.018123374381395066,
+      "upper": 0.02866985060736687
+    },
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": 0.00168327869990485,
+      "lower": -0.01299251838422763,
+      "upper": 0.01557325759276078
+    },
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": 0.003928514700388059,
+      "lower": -0.03917978161159944,
+      "upper": 0.04128595960536961
+    },
+    {
+      "validation": "track",
+      "subset": "all",
+      "reference": "compact",
+      "metric": "brier",
+      "difference": 0.000763807651500023,
+      "lower": -0.004108941943894391,
+      "upper": 0.005587855032984092
+    },
+    {
+      "validation": "track",
+      "subset": "all",
+      "reference": "compact",
+      "metric": "log_loss",
+      "difference": 0.0006914988746056483,
+      "lower": -0.010462759183125182,
+      "upper": 0.013177679447430202
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "reference": "compact",
+      "metric": "brier",
+      "difference": 0.001089862586231537,
+      "lower": -0.008816457966294695,
+      "upper": 0.010515679305335117
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "reference": "compact",
+      "metric": "log_loss",
+      "difference": 0.0003353483628263903,
+      "lower": -0.020691532513865463,
+      "upper": 0.020681886654206002
+    },
+    {
+      "validation": "track",
+      "subset": "all",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": -0.004826138461102791,
+      "lower": -0.017763332504408362,
+      "upper": 0.006661740160526622
+    },
+    {
+      "validation": "track",
+      "subset": "all",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": -0.01677686704856914,
+      "lower": -0.04943629770869715,
+      "upper": 0.012792154397885582
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": -0.010108325374194939,
+      "lower": -0.03610814924310393,
+      "upper": 0.012437635250129996
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": -0.034070203939564676,
+      "lower": -0.09878713511882452,
+      "upper": 0.02193221012123182
+    }
+  ],
+  "any_log_loss_direction_conflict": true,
+  "log_loss_worse_in_any_reported_subset": true,
+  "behavior_coefficients_including_intercept": {
+    "compact": 11,
+    "free": 14,
+    "acoustic": 12,
+    "quadratic": 12
+  },
+  "upstream_M7_curve_count": 9,
+  "upstream_M7_parameter_count": 27,
+  "unconditional_adoption_recommended": false,
+  "changed_production_model": false,
+  "scope": "exploratory fixed-OOF compression tolerance; not confirmatory noninferiority or auditory calibration",
+  "interpretation": "F is determined by call type and distance; matched curvature does not identify an acoustic causal mechanism"
+}

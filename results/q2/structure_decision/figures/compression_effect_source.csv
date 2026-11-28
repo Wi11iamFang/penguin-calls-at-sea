@@ -1,0 +1,5 @@
+method,reference,subset,metric,difference,lower,upper,n,groups,group,draws,seed,interval_scope,validation
+acoustic,free,all,brier,-0.00173138641002,-0.00778478118894,0.00394985417416,278,139,expID,5000,2026112708,paired_fixed_oof_cluster_composition_not_retrained_selection,pair
+acoustic,free,natural,brier,-0.00328608817444,-0.0150422784419,0.00781084669696,139,139,expID,5000,2026112708,paired_fixed_oof_cluster_composition_not_retrained_selection,pair
+acoustic,free,all,brier,-0.0176782280805,-0.0354321583424,-0.00347147541764,278,28,pair_track,5000,2026112709,paired_fixed_oof_cluster_composition_not_retrained_selection,track
+acoustic,free,natural,brier,-0.033438302758,-0.0684919469365,-0.00574669965142,139,28,pair_track,5000,2026112709,paired_fixed_oof_cluster_composition_not_retrained_selection,track
