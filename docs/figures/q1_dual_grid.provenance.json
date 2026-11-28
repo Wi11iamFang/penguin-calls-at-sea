@@ -1,0 +1,31 @@
+{
+  "figure": "q1_dual_grid",
+  "question": "Observed second-grid pairing versus date-matched control",
+  "source_files": {
+    "paired_distances.csv": "04a0b821f460d824eb7e3c907d902b1be75e09057bef6e9cb9705432ab53184b",
+    "permutations.csv": "6c8af1b3687ad89f32ca8ce10e59bc4176b55e17db66d6e645c4348e767dea6e",
+    "summary.json": "ac22fd124d60cb48e99b7a970371f5a470cd1732ee1c4d344c5f05dd9e418c18",
+    "date_blocks.csv": "03f92bd5f962bf003f27c0c722ecda0e9c4cb59bdff2378116ca022904be397d"
+  },
+  "plot_script_sha256": "5271f8dbdb550cd2bb924ee7260e178bade1b8f124e97822f5e61dda4104c513",
+  "calls": 24,
+  "dates": 9,
+  "permutations": 3999,
+  "exclusions": [],
+  "imputation": false,
+  "classifier_fitted": false,
+  "pair_horizontal_spread": "Deterministic offsets from -0.09 to +0.09; no vertical changes",
+  "histogram_bin_width_hz": 1,
+  "observed_mean_reduction_hz": 33.75,
+  "null_reference_quantiles_hz": {
+    "q025": 19.0,
+    "q50": 24.333333333333332,
+    "q975": 30.75208333333332
+  },
+  "permutation_p": 0.0005,
+  "exports": {
+    "pdf": "d811ae997a9aeb65c16ff165868d614df436faab8a6aba7cdf45259ffbd73a96",
+    "svg": "569f2cc2539203e6769e853bb03e29ea2a74196b80262c286771ec94f818ae62",
+    "png": "76b9a232a931cc52bed70388d246acbe578be00b0bd79c8e87519b06d84a5271"
+  }
+}
