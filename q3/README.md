@@ -16,6 +16,12 @@
 
 用 `python -m q3.conditional_followup` 复算 [480 行第四问概率](../results/q3/conditional_followup/q4_conditional_probabilities.csv)、[共享首发与等待](../results/q3/conditional_followup/shared_time_q4.csv) 和[连续范围](../results/q3/conditional_followup/boundary/decision_ranges.csv)。招募范围沿用同一接近概率，联系范围由新八格的发声边际重新计算。 [续验报告、图文与验收](CONDITIONAL_FOLLOWUP.md)
 
+## 最后一轮，未靠近时有无回应的情境修正
+
+自然声未靠近时，觅食组的实际回应次数是 26/28，上一版两种留出的期望为 21.72／21.45。只加一个觅食相对其他情境的修正，保持出现回应后的三种搭配。期望升到 **24.60／24.19**，全体八格损失分别下降 **0.00990／0.00735**，两种成簇区间都跨 0。赶路与进食后合并的有无回应损失也下降。此版通过预定验收，作为本研究分支的选定版本。 [试验结果和复算](CONDITIONAL_GATE_TRIAL.md)
+
+用 `python -m q3.conditional_gate_trial` 重建 [第四问概率](../results/q3/conditional_gate_trial/q4_conditional_probabilities.csv)、[首发与等待](../results/q3/conditional_gate_trial/shared_time_q4.csv) 和[条件范围](../results/q3/conditional_gate_trial/boundary/decision_ranges.csv)，加 `--verify` 重放已存结果。接近概率及招募范围与上一版一致，联系范围用相同规则从新发声边际求得。
+
 在 139 对海上回放中，自然叫声后有 **91 次**观察到至少一种行为，海浪对照后有 **20 次**。差异主要体现在哪些组合？换到相同情境、距离和群体规模后，差异还在吗？如果企鹅群有回应，通常在什么时候开始？这三个问题分别由实测分布、八组合的条件预测和首发时间回答。 [配对结果](../results/q3/paired_comparisons.csv) · [题源实验](https://ore.eu/article/view/1538)
 
 ## 1. 先看一次播放实际记录了什么

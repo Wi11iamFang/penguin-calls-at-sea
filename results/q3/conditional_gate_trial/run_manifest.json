@@ -1,0 +1,99 @@
+{
+  "version": "q3-conditional-gate-trial-v1",
+  "source_revision_reference": "f6b14e39913481afc1d40559996364b566e5b791",
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "baseline_oof_sha256": "38122ee16809ce738784647275ed72df11c5f1db9aad00fda1d416a4897d448b",
+  "comparison": {
+    "accepted": true,
+    "selected_variant": "context_gate",
+    "beta": 1.0410306709696107,
+    "searching_center": 0.2413793103448276,
+    "selected_beta": 1.0410306709696107,
+    "selection_rule": "Both schemes: searching count error decreases, all and natural joint NLL decrease, other-context gate NLL does not increase.",
+    "criteria_by_scheme": {
+      "pair": {
+        "searching_error_base": 4.277167946770955,
+        "searching_error_candidate": 1.3954921581425488,
+        "joint_nll_all_delta": -0.009900261016662694,
+        "joint_nll_natural_delta": -0.019800522033325385,
+        "other_context_gate_nll_delta": -0.008426436681161583
+      },
+      "track": {
+        "searching_error_base": 4.548572042651422,
+        "searching_error_candidate": 1.813822228295308,
+        "joint_nll_all_delta": -0.007346386586629725,
+        "joint_nll_natural_delta": -0.01469277317325945,
+        "other_context_gate_nll_delta": -0.00036843910235481915
+      }
+    },
+    "max_approach_marginal_errors": {
+      "pair": 3.3306690738754696e-16,
+      "track": 2.220446049250313e-16
+    },
+    "ridge_penalty": 1.0,
+    "scope": "Exploratory held-out comparison on the original paired experiments."
+  },
+  "checks": {
+    "oof_rows": 556,
+    "a1_sea_wave_and_active_composition_preserved": true,
+    "selected_predictions_match_decision": true,
+    "joint_loss_change_equals_the_action_gate_change": true
+  },
+  "downstream": {
+    "passed": true,
+    "q4_rows": 480,
+    "representative_rows": 36,
+    "support_matches_prior_outputs": true,
+    "approach_and_active_composition_unchanged": true,
+    "q4_waiting_rows": 1920,
+    "representative_time_rows": 144,
+    "representative_time_points": 8784,
+    "oof_time_rows": 2224,
+    "oof_time_folds_train_only": true,
+    "terminal_probability_equals_marginal": true,
+    "time_support_matches_observations": true,
+    "figure_source_matches_representative_curves": true,
+    "any_scope": "Exploratory marginal clock. Intermediate joint timing is not modeled.",
+    "supported_scenarios_checked": 48,
+    "exported_endpoints_and_midpoints_verified": true,
+    "matching_recruitment_scenarios": 810
+  },
+  "previous_result_files_verified": 582,
+  "code_sha256": {
+    "q3/CONDITIONAL_GATE_PROTOCOL.md": "4497be6a2f82c74d1c4d13cc4b935b39b6efef7e31f7b4387b2698da239f83c0",
+    "q3/conditional_gate_trial.py": "a3aaf87235e488a57cdc59cf83cd24f6b23fa5e437ba82580dc70da2232a0918",
+    "q3/conditional_gate_fit.py": "b137ff385cf4db9175ce2926735ade461c5cd876a700deab410c9fb9dbc82032",
+    "q3/conditional_followup_fit.py": "c0aced06ea7aad1e39db88aa4689c0fb896b019da624aa741a258620312fd5d5",
+    "q3/conditional_gate_deploy.py": "89600fe4fbf9b73a140d3a7c4c2ea063feadcf093f550ebcd9275a3fcfc0df39"
+  },
+  "output_sha256": {
+    "boundary/call_rankings.csv": "4d8e51fddde4d8b845a7d6fe259169eacad9eefe1533ffa1569ca79f0ac19b1c",
+    "boundary/decision_ranges.csv": "e735efe30d71c8b1d85bac0ce0520ee3373cf2dc4c2a2d1185c103870cebb18f",
+    "boundary/envelope_requirements.csv": "1f71acb62cefe7d5aed683af4173a8334962660bdefb1566164f4aa754d41ac4",
+    "boundary/functional_order.csv": "fb2e1de9161e01ea367597817f2a46e5ad8767ffe9e6d70695656241685bc9d8",
+    "boundary/manifest.json": "4b0fdabf63e33351938c02ca227cb4f538dc7737b2a9b7f02ed3382eae82d350",
+    "boundary/rule_summary.csv": "87a9e143495a999e52f3e9c6c7ed35d903166f9709a8424a5c4c6f051542d4d0",
+    "boundary/support.csv": "c6189b5b856afe2912cf2d044aaba4bd43e7429403a6d9c56ead9d2733abf5f9",
+    "figures/shared_time.alignment.json": "33ee9098a8208362865a4e8dfbd7fb81b7cecbc7bf0c5a8de52c4ba30f840161",
+    "figures/shared_time.pdf": "2f633cb79c96dd3b79f1906eda578209b469c48f62a1cc3442c1cddd771da7df",
+    "figures/shared_time.png": "ccffb4d5a3f7778b0bed02b0e179b63873a92c8d3ea0322c2a6d550e13aa8d90",
+    "figures/shared_time.svg": "aa92a157f2a9b09638415cbb75d9ee6ff540408e2557a40e99d712dcab589308",
+    "gate_candidate_oof.csv": "f1ee98083390c34f5d2be0f222ac3e01a4b1682ba952e5ffccbcf0b95de14acf",
+    "gate_coefficients.csv": "98af662bd615b523ae50898dfafd4a6d39e0fa6600a2e8c2959c82822f7a79bd",
+    "gate_context_counts.csv": "b35347411b1bf98380a610f76757812db743838ed4bc60d3f1f2f48b80509858",
+    "gate_contrasts.csv": "155919fc43b6eff7f59d53573a9aa84a1aa6b7f2a3c37023a0a6e1e93fddbcbe",
+    "gate_nested_folds.csv": "a7f5308cbc67b8943056a77659776c9971fe23ee1e23824103b9a259f2528f20",
+    "gate_scores.csv": "e809c03a80175cf4f79692851fa9de41243158053d742d39a56eeba1259d5999",
+    "gate_selection.json": "80004b21c1b9a93d2d12ca45296dca2c108971c4c51279d51783e8d20bc845e1",
+    "joint_model.json": "91c805649454437aaea32769144b8a82683314d013b1a25d20aec488f6e7d331",
+    "joint_oof.csv": "f1ee98083390c34f5d2be0f222ac3e01a4b1682ba952e5ffccbcf0b95de14acf",
+    "joint_representative.csv": "2c9e232a1f272e474f345d0a7c6905a8fca1b362110f84ca14bf25540545a53b",
+    "q4_conditional_probabilities.csv": "0ab1ad354b1478902d94886b403fb34d0c2f82373a8af19e6d39b8040ca40f13",
+    "shared_time_figure_source.csv": "dcba30024878f6f3ef5315eb09eec4d5d55c39feafd8c39b4f3dbe0139efaf52",
+    "shared_time_fold_clocks.csv": "69581e64d30e0644574c426e38e541ef4ca0142f0a8647a22330926ca52eccf6",
+    "shared_time_oof.csv": "0801e5a74790645d4991ab06f33c7cd236b6ae17e3aa344be46cd8751c7dcd1f",
+    "shared_time_q4.csv": "1e5d3486eeb7a0f9cc7fb13a8f8a6ac64d84d0d4ed9cc01adaaad3b4ef5e76f6",
+    "shared_time_representative.csv": "40bbbe99dd0bf8371b76660fac97d44bf3268136bba38779c8ecfd2f66e157db",
+    "shared_time_representative_curves.csv": "47d1f109e376949db7936797a94ea31a692c1b44e98555c4a0c21a99ac62264c"
+  }
+}

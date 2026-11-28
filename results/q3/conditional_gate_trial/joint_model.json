@@ -1,0 +1,8 @@
+{
+  "version": "q3-hunting-gate-model-v1",
+  "baseline_model_sha256": "5831bc496a3445f65f6807bfa869bde5e397acdfaf1037ede8c944990f411a05",
+  "beta": 1.0410306709696107,
+  "searching_center": 0.2413793103448276,
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "selected_variant": "context_gate"
+}
