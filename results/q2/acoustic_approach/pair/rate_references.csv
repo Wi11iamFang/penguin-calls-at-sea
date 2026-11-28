@@ -1,0 +1,16 @@
+outer_fold,reference,stratum,n_train,n_events,probability
+1,global_rate,all,222,18,0.0829596412556
+1,type_rate,call,111,18,0.165178571429
+1,type_rate,control,111,0,0.00446428571429
+2,global_rate,all,222,19,0.0874439461883
+2,type_rate,call,111,19,0.174107142857
+2,type_rate,control,111,0,0.00446428571429
+3,global_rate,all,222,18,0.0829596412556
+3,type_rate,call,111,18,0.165178571429
+3,type_rate,control,111,0,0.00446428571429
+4,global_rate,all,222,18,0.0829596412556
+4,type_rate,call,111,18,0.165178571429
+4,type_rate,control,111,0,0.00446428571429
+5,global_rate,all,224,19,0.0866666666667
+5,type_rate,call,112,19,0.172566371681
+5,type_rate,control,112,0,0.00442477876106

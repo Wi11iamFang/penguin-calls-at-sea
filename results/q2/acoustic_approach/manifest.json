@@ -1,0 +1,206 @@
+{
+  "version": "q2-acoustic-approach-v1",
+  "validation": "both",
+  "input_hashes": {
+    "behavior_inputs": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+    "source_manifest": "431bd0af7288fdab9b6566679823774c51d16393b89f8655d011b33008fe1bb8",
+    "frozen_curve_parameters": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+    "protocol": "79aab59cb480e08ded683cb8a6f00e5cd662ec4d29c9a00249ba57e42625ab2e"
+  },
+  "input_paths": {
+    "behavior_inputs": "C:\\Users\\p-c\\.codex\\worktrees\\q2-cue-integration\\penguin-calls-at-sea\\q2\\research\\data\\behavior_inputs.csv",
+    "source_manifest": "C:\\Users\\p-c\\.codex\\worktrees\\q2-cue-integration\\penguin-calls-at-sea\\q2\\research\\data\\source.json",
+    "frozen_curve_parameters": "C:\\Users\\p-c\\.codex\\worktrees\\q2-cue-integration\\penguin-calls-at-sea\\results\\q2\\fusion\\fitted_parameters.json",
+    "protocol": "C:\\Users\\p-c\\.codex\\worktrees\\q2-cue-integration\\penguin-calls-at-sea\\q2\\research\\ACOUSTIC_APPROACH_PROTOCOL.md"
+  },
+  "code_hashes": {
+    "q2/research/acoustic_approach.py": "bebd564ac695fb240fbb3562d21cd4131f5742669f525f24dae6fc782caa9924",
+    "q2/research/structure.py": "0c411db788d2d647e750f5a6ca661c215aee2505dd1baa377068a1be707b8dac",
+    "q2/research/functional.py": "5d513baf81be717d484baa725c96483a965d8feb5be245767f4255480ffca9a4",
+    "q2/fusion_models.py": "d5d69fe3a388e34546fd3283a96d0064a5c9b4403a9c898f0815f0d23db27a37",
+    "q2/models.py": "3e703ad5b2ba13b37d44ccc28f162f74fd74d627ff36d2d2c2f0aa8e4bdf3444"
+  },
+  "output_sha256": {
+    "data_audit.json": "375fa653a0b79fdddcb3d8c9af536775c73ebbbe4c77ddc0ac4e89c18656ff89",
+    "frozen_cue_values.csv": "64d4e8c1c45477d14cd48af74ce77acaa6063d49ad9936bf1090204e60a18846",
+    "decision.json": "f940bbafaaa69a662dd1987f33921423f707a2d134dad9d48fe16f891f306b9d",
+    "pair/oof.csv": "4975fb8b2fa7fad240d45dcb98ae27d8595ec6476a889ff030ac2dfd6aa25aa3",
+    "pair/outer_folds.csv": "477f08116b0fbe22a6ecf183d4e8945e1b227b7415996c0d03e6afd5580df6c1",
+    "pair/inner_folds.csv": "a526defd3dd4e2421e05783fe36f6e9838bb4b025f2e046fee22eb0980df5099",
+    "pair/inner_scores.csv": "919d9a28933539e3df950c5bc335796e000c2ef1070a721f989ef88c7f366d05",
+    "pair/selections.csv": "34c9223c3b6e7a0264875a6d3597e55fcaaba51733027b055b01ce3a2a7ad22f",
+    "pair/coefficients.csv": "fb01653c97197bdff6ca7e3cd614cf622aa34383a7401313477084c51c422ff5",
+    "pair/scores.csv": "c67db5d313a07f9571ab40b76174d2525866fddfce540c06d770e59b3035e052",
+    "pair/calibration.csv": "51d39686fb8cf8df6609d1293cb8a054759c52c1bbd885b359408d78622cc800",
+    "pair/paired_differences.csv": "4dc70f90e2a7f61ac70772ed2993b9b0a08526157384dbe5255beae50ba26221",
+    "pair/rate_references.csv": "c8ec79fe9af803985512e02f045618f6f447fcb9d6e244da5bfd9b26fda6f44d",
+    "pair/outer_preprocessing.json": "7ed54865f85dfaaf36a4d02664d878ec97d00eecb0a4b83e741be6452bc4d58f",
+    "track/oof.csv": "4291b1d23e55c8afb00a5f3567cef5abc734731c9b647a16e54f69e782f2af3a",
+    "track/outer_folds.csv": "57c0593f4e777ccf2bbec32a971c6fc442328540bf2758b7b53408672a1cb3bb",
+    "track/inner_folds.csv": "7a5e24557ac2c15cf16e42599363ac5b39c08316f74d5e8eff81ebf9abccd464",
+    "track/inner_scores.csv": "f1e0440443525cf3df1273712b3236f3d5e4ab9d0ae01d2f5f1c6a9640e4a10a",
+    "track/selections.csv": "64dea7f819c2d35cecd822789fa0b8ab2abc6856d3d88003b934a01c01a0770a",
+    "track/coefficients.csv": "055b1c87a72b95be393df5bc995c54d3464291af04da2763e6956ce96e70fd00",
+    "track/scores.csv": "f191f379843d9a2a793faf9ce09fa191c5688ce9d1b3fe4cf53306cd68342322",
+    "track/calibration.csv": "affb0aac9896f0efd34fc95cdd4b10a9ddae1949fd010f143304ada4b5f31651",
+    "track/paired_differences.csv": "9bd912292779949343e8d8d5f9f3bab9cb3c87517e424c521c14f4a52ad6edf6",
+    "track/rate_references.csv": "528242ca4515112424963e224d0aaf86877b99bf1e1f6464dd68275eff46b39c",
+    "track/outer_preprocessing.json": "a15baaecd024a1fa20382e5e417f73bbaefabdc1041fd7e7c891cc83e5976cde",
+    "scores.csv": "d723a7d56903033433edefc777b2087f83744f0258f6883738a8db4fca51f848",
+    "paired_differences.csv": "ff72a989f300fbe6ddd2a1091d63800cdc51505128499a967448211b8375b0b2",
+    "rate_references.csv": "0464bd5538949bc7f612d7bcf469a0d6b8569385dd9a680f3e96818beb2126e2"
+  },
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.4.2"
+  },
+  "target": "ApproachYesNo == 1",
+  "events": 23,
+  "natural_events": 23,
+  "control_events": 0,
+  "original_net_vocal_events": 81,
+  "rows": 278,
+  "pairs": 139,
+  "natural_tracks": 28,
+  "primary_scoring_subset": "natural",
+  "inner_selection_metric": "all_stimulus_brier",
+  "primary_evaluation": "natural_stimuli_brier",
+  "fitted_methods": [
+    "compact",
+    "free",
+    "acoustic",
+    "quadratic"
+  ],
+  "scoring_methods": [
+    "compact",
+    "free",
+    "acoustic",
+    "quadratic",
+    "global_rate",
+    "type_rate"
+  ],
+  "C_values": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "features": {
+    "compact": [
+      "flat",
+      "mod",
+      "tv",
+      "searching",
+      "after",
+      "natural_searching",
+      "natural_after",
+      "log_distance_50",
+      "log_group_size_8",
+      "log1p_before_calls"
+    ],
+    "free": [
+      "flat",
+      "mod",
+      "tv",
+      "searching",
+      "after",
+      "natural_searching",
+      "natural_after",
+      "log_distance_50",
+      "flat_log_distance",
+      "mod_log_distance",
+      "tv_log_distance",
+      "log_group_size_8",
+      "log1p_before_calls"
+    ],
+    "acoustic": [
+      "flat",
+      "mod",
+      "tv",
+      "searching",
+      "after",
+      "natural_searching",
+      "natural_after",
+      "log_distance_50",
+      "log_group_size_8",
+      "log1p_before_calls",
+      "frozen_M7_equal_mean"
+    ],
+    "quadratic": [
+      "flat",
+      "mod",
+      "tv",
+      "searching",
+      "after",
+      "natural_searching",
+      "natural_after",
+      "log_distance_50",
+      "log_group_size_8",
+      "log1p_before_calls",
+      "natural_log_distance_squared"
+    ]
+  },
+  "comparisons": [
+    [
+      "acoustic",
+      "free"
+    ],
+    [
+      "acoustic",
+      "compact"
+    ],
+    [
+      "acoustic",
+      "quadratic"
+    ],
+    [
+      "free",
+      "compact"
+    ],
+    [
+      "free",
+      "quadratic"
+    ],
+    [
+      "quadratic",
+      "compact"
+    ],
+    [
+      "acoustic",
+      "type_rate"
+    ],
+    [
+      "compact",
+      "type_rate"
+    ],
+    [
+      "acoustic",
+      "global_rate"
+    ],
+    [
+      "compact",
+      "global_rate"
+    ]
+  ],
+  "rate_reference_formula": "(outer-training events + .5)/(outer-training n + 1)",
+  "type_rate_strata": [
+    "call",
+    "control"
+  ],
+  "rate_references_used_for_model_selection": false,
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed_pair": 2026112708,
+  "bootstrap_seed_track": 2026112709,
+  "input_unchanged": true,
+  "changed_production_model": false,
+  "old_net_vocal_replay_required": false,
+  "model_fits_reused_from_structure": true,
+  "residualization": "none",
+  "control_acoustic_input": "raw zero; training StandardScaler may center this value",
+  "scope": "exploratory binary approach prediction; not an adoption or Q3 joint-model replacement",
+  "uncertainty": "paired fixed-OOF cluster composition; no refitting or selection uncertainty"
+}
