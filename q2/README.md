@@ -48,10 +48,19 @@ $q2Data = (Get-ChildItem -LiteralPath '..' -Recurse -Filter 'Data03_correlation1
 | `observed_node_guarantees.csv` | 无需拟合，直接检查各已测距离的缺失合法界、达标状态和可保证排序 |
 | `recommended_curves.csv` / `recommended_threshold_grid.csv` | 携带模型及用途的下游接口；不再默认为所有用途均用M4 |
 | `playback_checks.csv` | 实际回放距离、声学达标和范围外观察响应的参照 |
+| `comparison_retention.csv` | 三档相关门槛下，63个声型/表征/距离单元的有效达标份额、原始均值及计划300位置的缺失完成界；不作动物识别率 |
 | `models.py` / `fusion.py` / `uncertainty.py` | 模型、统一验证及不确定性诊断实现 |
 | `report.py` / `fusion_figures.py` | 从本次结果生成方法报告、论文陈述与图 |
 
 `rule=mean`是三指标加权均值，`rule=all`是三条汇总曲线最小值过线。逐指标曲线均在汇总层面拟合，没有把跨文件同一行当作真实配对。
+
+## 主线的有效比较达标份额
+
+2026-11-28将原始分布份额接入主融合流程：运行 `python -m q2 --data-dir ...` 会自动生成 `comparison_retention.csv`，报告生成器将其加入 `review_q2.md` 与论文陈述。该改动维持原M7/M4预测与半径，增强可解析性和证据追溯，不声称提升预测精度。
+
+每个单元报告原相关性门槛下的通过数h、有效数n、缺失数m、h/n，以及计划300个位置的[h/300,(h+m)/300]完成界；相等算通过。三种表征分别计算，不用跨文件同行恢复联合分布。比较共享录音，不使用二项置信区间。缺失界需要潜在相关值有定义，否则只作完成压力情景。额外80%等达标份额要求若使用，应标为操作选择；当前没有新增这一类默认门槛。
+
+主模型均值曲线回答平均结构保持范围，份额层回答有效比较的原始分布通过情况；两者并列。新层只在七个实测距离给出统计，不自行插值产生新可靠半径。升级记录见 `results/q2/retention_upgrade`，包含原输出保持核验。
 
 `status=crossing`才是窗内交点；`below_near`表示支持窗近端已失败，半径为空而非零；`right_censored`表示至支持窗远端仍达标，数值是窗内可确定的下界；`unsupported`表示算法不支持该预测。平台区间单独保留，等于阈值视为达标并取连续区间右边界。必须一起读取支持窗起止；删4/256 m的结果不能和4–256 m结果直接混合。
 

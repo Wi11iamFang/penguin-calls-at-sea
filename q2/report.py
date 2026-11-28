@@ -45,6 +45,7 @@ def generate(out, review, statement=None):
     conditional=read('completion_conditional_bounds'); ranks=read('completion_rank_guarantees')
     node_guarantees=read('observed_node_guarantees')
     playback=read('playback_checks'); local=read('threshold_local_diagnostic')
+    retention=read('comparison_retention') if (out/'comparison_retention.csv').is_file() else None
     baseline=ranges[(ranges.scenario=='baseline')&(ranges.weight=='equal')]
 
     def rr(model,call,rule,t):
@@ -153,6 +154,26 @@ def generate(out, review, statement=None):
                        ('setting_ranges',sens),('raw_vs_fitted_support',support),('completion_mean_bounds',boundtable),
                        ('completion_conditional_mean_bounds',conditional_table)]:
         table.to_csv(budget/f'{name}.csv',index=False,encoding='utf-8-sig')
+
+    retention_table=None
+    if retention is not None:
+        rows=[]
+        for call,metric,d,t in [('flat','amplitude_spectrum',64,.7),
+                               ('modulated','spectrogram',128,.6),
+                               ('twovoice','envelope',4,.6)]:
+            g=retention[(retention.call==call)&(retention.metric==metric)&
+                (retention.distance_m==d)&np.isclose(retention.threshold,t)]
+            if len(g)!=1:raise ValueError('Missing or duplicate retention example')
+            r=g.iloc[0]
+            label={'spectrogram':'谱图','amplitude_spectrum':'幅度谱','envelope':'包络'}[metric]
+            rows.append({'声型/表征/距离':f'{NAMES[call]} / {label} / {d} m',
+                '相关门槛':f'{t:.2f}','观测均值':f'{r.observed_mean:.4f}',
+                '有效比较达标':f'{int(r.passing_comparisons)}/{int(r.valid_comparisons)}',
+                '达标份额':f'{100*r.observed_passing_share:.1f}%',
+                '计划300位置完成界':f'{100*r.planned_300_passing_lower:.1f}%–{100*r.planned_300_passing_upper:.1f}%'})
+        retention_table=pd.DataFrame(rows)
+        retention_table.to_csv(budget/'retention_examples.csv',index=False,
+            encoding='utf-8-sig',lineterminator='\n')
 
     def text_for(destination, technical=False):
         destination=Path(destination).resolve()
@@ -268,6 +289,21 @@ IR_LOG均值阈值0.50时，若 $\delta\leq0.10$，双声型下界比调制型�
 
 还需补测：带真实录音身份的新源声样，在8–32米附近加密测距以判断早期下探是否重复；在对应条件下做听觉辨别校准。增加匿名相关系数条数不能替代这些信息。
 '''
+        if retention_table is not None:
+            section=fr'''## 平均过线与有效比较的达标份额
+
+本轮保留原预测曲线、阈值与半径，增加从原始系数分布直接计算的证据层。对每个声型、表征、已测距离和门槛，记h为有效相关系数中达到门槛的个数、n为有效个数、m为缺失个数。报告h/n，并同时保留有效分母。它回答的是**已提供的有效比较值中，有多大份额达标**。
+
+{md(retention_table)}
+
+三行观测均值均过各自门槛，但有效比较的过线份额只约一半到六成。平直型64米幅度谱即使将全部50个缺失位置都设为通过，完整300个比较位置也至多62%通过。因此，均值曲线过线不能单独支持“高份额比较都保持达标”的结论。若应用另外指定80%等保持份额要求，应公开标为操作情景，不与0.50/0.60/0.70相关门槛混为同一尺度。
+
+若每个缺失位置存在可定义的潜在相关值，完整300位置的达标份额被[h/300,(h+m)/300]约束；无缺失时上下界重合。缺失位置若没有可定义的相关值，这只是完成压力情景。上述界不是95%置信区间。比较值共享录音，不能将n当独立声样数，也不把份额叫企鹅识别概率。三种表征各自统计，不按跨表同行拼出三项联合通过率。
+
+这一层提高的是结果的可解析性和证据可追溯性，没有改变传播拟合方式或默认预测，也没有形成新的连续距离或重新宣称精度提高。原均值范围与此处的原始测点份额共同报告。{link('全部189个测点阈值统计','comparison_retention.csv')}
+
+'''
+            body=body.replace('## 原始反弹怎样改变严格门槛的答案',section+'## 原始反弹怎样改变严格门槛的答案')
         return body
     review=Path(review); review.parent.mkdir(parents=True,exist_ok=True)
     review.write_text(text_for(review,True),encoding='utf-8')
