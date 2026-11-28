@@ -1,0 +1,11 @@
+endpoint,csv_line,expID,latency,recorded_duration,remaining_window_cap
+heads,80,45,1.0,60.0,59.0
+heads,170,100,3.0,60.0,57.0
+heads,274,156,2.0,60.0,58.0
+approach,2,1,15.0,60.0,45.0
+approach,18,9,13.0,60.0,47.0
+approach,80,45,5.0,60.0,55.0
+approach,174,102,9.0,60.0,51.0
+approach,227,131,7.0,60.0,53.0
+approach,234,135,17.0,60.0,43.0
+approach,279,160,6.0,60.0,54.0

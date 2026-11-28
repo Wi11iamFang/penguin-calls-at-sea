@@ -1,0 +1,20 @@
+{
+  "representative_rows": 144,
+  "expected_rows": 144,
+  "distinct_conditions": 36,
+  "p_valid": true,
+  "rmst_valid": true,
+  "fold_pair_overlap": false,
+  "bootstrap_replicates": 200,
+  "bootstrap_unit": "expID pair; fixed selected model and penalty; excludes new-track and model-selection uncertainty",
+  "count_family": "ztnb",
+  "count_cv_nll": {
+    "ztnb": 2.2708853962839624,
+    "ztp": 2.649550385900044
+  },
+  "duration_conflicts": 10,
+  "coherence_violations_at_60": 4,
+  "coherence_violations_any_time": 36,
+  "max_projection_pp": 4.6327167939665514,
+  "note": "Time endpoint fits separate from eight-state joint fit; p60 can differ. Raw independent timing estimates retained with coherence flags; projected-any table explicitly exploratory, bootstrap projected jointly using matching resamples. No before-after-net-increase onset is inferred from first-call latency."
+}

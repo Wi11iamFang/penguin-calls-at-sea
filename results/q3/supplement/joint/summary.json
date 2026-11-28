@@ -1,0 +1,141 @@
+{
+  "selected_full_model": "natural_context_pair",
+  "selected_lambda": 1.0,
+  "full_cv_nll": 1.1081339504719654,
+  "baseline_exact_reproduction": [
+    {
+      "lambda": 0.1,
+      "max_probability_difference": 0.0
+    },
+    {
+      "lambda": 1.0,
+      "max_probability_difference": 0.0
+    },
+    {
+      "lambda": 10.0,
+      "max_probability_difference": 0.0
+    }
+  ],
+  "selected_procedure_vs_additive_pair_nll": {
+    "validation": "pair",
+    "population": "all",
+    "metric": "nll",
+    "model": "selected_inner",
+    "reference": "additive_pair",
+    "difference": 0.024157153530570328,
+    "low": -0.001894068517226898,
+    "high": 0.05183609581093835,
+    "bootstrap_unit": "expID",
+    "replicates": 5000,
+    "scope": "fixed out-of-fold predictions; not refit intervals"
+  },
+  "selected_procedure_oof": [
+    {
+      "validation": "pair",
+      "model": "selected_inner",
+      "population": "all",
+      "n": 278,
+      "nll": 1.1307840009780898,
+      "brier8": 0.49950314316073824
+    },
+    {
+      "validation": "pair",
+      "model": "selected_inner",
+      "population": "natural",
+      "n": 139,
+      "nll": 1.7415587377357349,
+      "brier8": 0.7593242924425485
+    },
+    {
+      "validation": "pair",
+      "model": "selected_inner",
+      "population": "control",
+      "n": 139,
+      "nll": 0.520009264220445,
+      "brier8": 0.23968199387892788
+    },
+    {
+      "validation": "track",
+      "model": "selected_inner",
+      "population": "all",
+      "n": 278,
+      "nll": 1.1072367741155333,
+      "brier8": 0.4951528457156363
+    },
+    {
+      "validation": "track",
+      "model": "selected_inner",
+      "population": "natural",
+      "n": 139,
+      "nll": 1.665525680152727,
+      "brier8": 0.7348160494882073
+    },
+    {
+      "validation": "track",
+      "model": "selected_inner",
+      "population": "control",
+      "n": 139,
+      "nll": 0.54894786807834,
+      "brier8": 0.2554896419430652
+    }
+  ],
+  "optimizer_retries": [],
+  "optimizer_unresolved_failures": 0,
+  "bootstrap": [
+    {
+      "scheme": "pair",
+      "unit": "expID",
+      "clusters": 139,
+      "replicates": 300
+    },
+    {
+      "scheme": "track",
+      "unit": "pair_track",
+      "clusters": 28,
+      "replicates": 300
+    }
+  ],
+  "sensitivity": [
+    {
+      "definition": "original_vocal",
+      "selection_scope": "reselected_structure_and_penalty",
+      "model": "additive_pair",
+      "lambda": 1.0,
+      "max_abs_state_probability_change_rep": 0.12932614991016034,
+      "max_abs_any_probability_change_rep": 0.12932614991016034
+    },
+    {
+      "definition": "original_vocal",
+      "selection_scope": "fixed_structure_and_penalty",
+      "model": "natural_context_pair",
+      "lambda": 1.0,
+      "max_abs_state_probability_change_rep": 0.03338645468915491,
+      "max_abs_any_probability_change_rep": 0.03338645468915491
+    },
+    {
+      "definition": "approach_time",
+      "selection_scope": "reselected_structure_and_penalty",
+      "model": "natural_context_pair",
+      "lambda": 1.0,
+      "max_abs_state_probability_change_rep": 0.03545470878491003,
+      "max_abs_any_probability_change_rep": 0.025439875006324553
+    },
+    {
+      "definition": "approach_time",
+      "selection_scope": "fixed_structure_and_penalty",
+      "model": "natural_context_pair",
+      "lambda": 1.0,
+      "max_abs_state_probability_change_rep": 0.03545470878491003,
+      "max_abs_any_probability_change_rep": 0.025439875006324553
+    }
+  ],
+  "n_rows": 278,
+  "n_pairs": 139,
+  "representative_conditions": 36,
+  "q4_rows": 480,
+  "seed": 20261126,
+  "elapsed_seconds": 16.06817079987377,
+  "code_sha256": "0c01c9189c8eea5f649461e58261d6974df9cbeb3437e7d2007312f27b869f66",
+  "recommendation_scope": "Supplementary candidate, not automatic replacement of original Q4 table. Compare nested selected pipeline and per-candidate paired intervals; differences exploratory, no multiplicity correction.",
+  "uncertainty_scope": "Prediction percentile intervals fix selected structure and penalty. Pair bootstrap clusters expID; track bootstrap resamples natural track labels with complete paired controls. Both conditional on single sea-wave recording, not unknown individual identities or all day dependence."
+}

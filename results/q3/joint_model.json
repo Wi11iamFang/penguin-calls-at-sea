@@ -1,0 +1,81 @@
+{
+  "family": "bernoulli",
+  "lambda": 1.0,
+  "features": [
+    "intercept",
+    "searching",
+    "after",
+    "flat",
+    "mod",
+    "tv",
+    "log_distance_50",
+    "log_npenguins_8",
+    "log1p_baseline_calls"
+  ],
+  "states": "HVA, 000..111",
+  "theta": [
+    -2.0729188702204873,
+    -3.2745702431243435,
+    -4.42352554694627,
+    -0.07714210699778987,
+    0.41579454194424514,
+    0.1396983640417483,
+    -0.10516195813863152,
+    0.18343838517766248,
+    -0.07229087904659574,
+    1.2297300438872474,
+    2.2252919979158854,
+    0.17121303160165696,
+    1.1240211134836329,
+    1.8091722841088644,
+    1.3931220416966246,
+    0.5615500749292768,
+    2.594407972549152,
+    1.2036159617855982,
+    -0.7839660025593449,
+    0.34621945720185987,
+    -0.45206628887113276,
+    -0.20840705523180084,
+    -0.4857454721731734,
+    -0.09794285880767413,
+    -0.37516760069707983,
+    1.1515570022926134,
+    -0.08624783922841257,
+    1.2335771287674648,
+    1.2598256333871676,
+    1.579702999136269
+  ],
+  "bootstrap": [
+    {
+      "scheme": "pair",
+      "clusters": 139,
+      "replicates": 300,
+      "failed": 0
+    },
+    {
+      "scheme": "track",
+      "clusters": 28,
+      "replicates": 300,
+      "failed": 0
+    }
+  ],
+  "sensitivity": [
+    {
+      "definition": "original_vocal",
+      "family": "bernoulli",
+      "lambda": 1.0,
+      "max_abs_representative_probability_change": 0.03665304543021758,
+      "mean_abs_representative_probability_change": 0.004593129113181422
+    },
+    {
+      "definition": "approach_time",
+      "family": "bernoulli",
+      "lambda": 1.0,
+      "max_abs_representative_probability_change": 0.03683051681280752,
+      "mean_abs_representative_probability_change": 0.005607636608986971
+    }
+  ],
+  "interval_scope": "Percentile 95%, fixed selected architecture and lambda. Pair bootstrap clusters expID; track bootstrap clusters natural PlaybackTrack and includes its paired controls. Both condition on the single control recording; neither represents new control recordings or unobserved animal identity.",
+  "covariates": "Additive main effects; fixed log physical scaling; no fitted preprocessing; baseline=0 for every scenario.",
+  "validation": "5 outer grouped folds; 3 inner grouped folds; all architecture/penalty choice inside training; final fit chosen by full-data 5-fold CV."
+}

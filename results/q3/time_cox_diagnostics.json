@@ -1,0 +1,297 @@
+[
+  {
+    "endpoint": "heads",
+    "events": 68,
+    "zero_events": 9,
+    "unique_event_times": 8,
+    "tied_event_fraction": 0.8823529411764706,
+    "fit_finite": true,
+    "max_abs_beta": 1.8232868017163983,
+    "coefficients": {
+      "context_searching": 0.0496427127416039,
+      "context_after": -0.13207320784845367,
+      "call_flat": 1.8232868017163983,
+      "call_mod": 1.7925603725150083,
+      "call_tv": 1.3758794750014987,
+      "distance_per_100m": -0.9526366964171273,
+      "log_npenguins_over_8": -0.2969260837789875,
+      "log1p_pre_calls": -0.08361613647307176
+    },
+    "cluster_expID_standard_errors": {
+      "context_searching": 0.41724126864235567,
+      "context_after": 0.34651415223634946,
+      "call_flat": 0.32882044696624035,
+      "call_mod": 0.3565815550995118,
+      "call_tv": 0.3242255988616162,
+      "distance_per_100m": 0.4397483937281709,
+      "log_npenguins_over_8": 0.1556003553492596,
+      "log1p_pre_calls": 0.29742985260801175
+    },
+    "residual_time_screen": [
+      {
+        "feature": "context_searching",
+        "spearman_r": 0.5126487518594153,
+        "p_descriptive_only": 7.842361069500359e-06
+      },
+      {
+        "feature": "context_after",
+        "spearman_r": -0.5961474748910575,
+        "p_descriptive_only": 8.147311918339397e-08
+      },
+      {
+        "feature": "call_flat",
+        "spearman_r": 0.49404292367191166,
+        "p_descriptive_only": 1.8557875183229746e-05
+      },
+      {
+        "feature": "call_mod",
+        "spearman_r": 0.6583780324659723,
+        "p_descriptive_only": 1.04863585984056e-09
+      },
+      {
+        "feature": "call_tv",
+        "spearman_r": -0.39455328897418956,
+        "p_descriptive_only": 0.0008702549924448273
+      },
+      {
+        "feature": "distance_per_100m",
+        "spearman_r": 0.002446062298835662,
+        "p_descriptive_only": 0.9842054653560279
+      },
+      {
+        "feature": "log_npenguins_over_8",
+        "spearman_r": -0.04046982003890743,
+        "p_descriptive_only": 0.7431613380025361
+      },
+      {
+        "feature": "log1p_pre_calls",
+        "spearman_r": 0.5661048934631092,
+        "p_descriptive_only": 4.872649285361482e-07
+      }
+    ],
+    "warnings": [],
+    "use": "Starting diagnostic only; residual screen is not a cluster-valid PH test."
+  },
+  {
+    "endpoint": "vocal",
+    "events": 85,
+    "zero_events": 0,
+    "unique_event_times": 51,
+    "tied_event_fraction": 0.4,
+    "fit_finite": true,
+    "max_abs_beta": 3.205617218194829,
+    "coefficients": {
+      "context_searching": 0.42860452862314796,
+      "context_after": 0.018999922101996865,
+      "call_flat": 3.0125179148266943,
+      "call_mod": 3.1269347740080558,
+      "call_tv": 3.205617218194829,
+      "distance_per_100m": 0.1131725990934873,
+      "log_npenguins_over_8": -0.42568497386411663,
+      "log1p_pre_calls": 0.9945047659880276
+    },
+    "cluster_expID_standard_errors": {
+      "context_searching": 0.4406416055611996,
+      "context_after": 0.3182396138804259,
+      "call_flat": 0.4270169641177859,
+      "call_mod": 0.4627283659393772,
+      "call_tv": 0.40098528085262797,
+      "distance_per_100m": 0.2407593626883039,
+      "log_npenguins_over_8": 0.18386371050498493,
+      "log1p_pre_calls": 0.2339667883824439
+    },
+    "residual_time_screen": [
+      {
+        "feature": "context_searching",
+        "spearman_r": 0.35277724854411086,
+        "p_descriptive_only": 0.0009281866051909054
+      },
+      {
+        "feature": "context_after",
+        "spearman_r": -0.3423513439754222,
+        "p_descriptive_only": 0.0013408540314449888
+      },
+      {
+        "feature": "call_flat",
+        "spearman_r": -0.292134950808523,
+        "p_descriptive_only": 0.006669233341019034
+      },
+      {
+        "feature": "call_mod",
+        "spearman_r": -0.3155913028801932,
+        "p_descriptive_only": 0.0032598498437402296
+      },
+      {
+        "feature": "call_tv",
+        "spearman_r": 0.4625412962550245,
+        "p_descriptive_only": 8.320276482774082e-06
+      },
+      {
+        "feature": "distance_per_100m",
+        "spearman_r": 0.33206386611781935,
+        "p_descriptive_only": 0.0019043866942491338
+      },
+      {
+        "feature": "log_npenguins_over_8",
+        "spearman_r": -0.029890884540887064,
+        "p_descriptive_only": 0.7859598448834278
+      },
+      {
+        "feature": "log1p_pre_calls",
+        "spearman_r": 0.4856185762636722,
+        "p_descriptive_only": 2.466308365334211e-06
+      }
+    ],
+    "warnings": [],
+    "use": "Starting diagnostic only; residual screen is not a cluster-valid PH test."
+  },
+  {
+    "endpoint": "approach",
+    "events": 23,
+    "zero_events": 0,
+    "unique_event_times": 15,
+    "tied_event_fraction": 0.34782608695652173,
+    "fit_finite": false,
+    "max_abs_beta": 24.84243951117494,
+    "coefficients": {
+      "context_searching": 0.28305061015679256,
+      "context_after": -0.03347403864588729,
+      "call_flat": 23.808810185406447,
+      "call_mod": 24.84243951117494,
+      "call_tv": 24.62111260114081,
+      "distance_per_100m": -1.079985493357383,
+      "log_npenguins_over_8": -0.2826681947747936,
+      "log1p_pre_calls": 0.11548269708569331
+    },
+    "cluster_expID_standard_errors": {
+      "context_searching": 0.715232919113957,
+      "context_after": 0.5633395218118905,
+      "call_flat": null,
+      "call_mod": null,
+      "call_tv": null,
+      "distance_per_100m": 0.7010017306742266,
+      "log_npenguins_over_8": 0.2943503581260758,
+      "log1p_pre_calls": 0.5239914768363508
+    },
+    "residual_time_screen": [
+      {
+        "feature": "context_searching",
+        "spearman_r": 0.3704631893329715,
+        "p_descriptive_only": 0.081835809286753
+      },
+      {
+        "feature": "context_after",
+        "spearman_r": -0.29970271469832044,
+        "p_descriptive_only": 0.1647262038842174
+      },
+      {
+        "feature": "call_flat",
+        "spearman_r": -0.6784315183469442,
+        "p_descriptive_only": 0.0003732525485772208
+      },
+      {
+        "feature": "call_mod",
+        "spearman_r": 0.29268307186260356,
+        "p_descriptive_only": 0.17532800091338163
+      },
+      {
+        "feature": "call_tv",
+        "spearman_r": -0.1908081659760408,
+        "p_descriptive_only": 0.3831509014023824
+      },
+      {
+        "feature": "distance_per_100m",
+        "spearman_r": 0.17125956366896442,
+        "p_descriptive_only": 0.4346095526327749
+      },
+      {
+        "feature": "log_npenguins_over_8",
+        "spearman_r": -0.15335108454680305,
+        "p_descriptive_only": 0.48481326850925555
+      },
+      {
+        "feature": "log1p_pre_calls",
+        "spearman_r": 0.11290740809417518,
+        "p_descriptive_only": 0.6079978666000203
+      }
+    ],
+    "warnings": [
+      "Maximum Likelihood optimization failed to converge. Check mle_retvals",
+      "invalid value encountered in sqrt"
+    ],
+    "use": "Starting diagnostic only; residual screen is not a cluster-valid PH test."
+  },
+  {
+    "endpoint": "any",
+    "events": 111,
+    "zero_events": 9,
+    "unique_event_times": 46,
+    "tied_event_fraction": 0.5855855855855856,
+    "fit_finite": true,
+    "max_abs_beta": 2.2584451964484122,
+    "coefficients": {
+      "context_searching": 0.3375739044766844,
+      "context_after": -0.0663535046341132,
+      "call_flat": 2.0370976851443743,
+      "call_mod": 2.2584451964484122,
+      "call_tv": 2.0999326006652725,
+      "distance_per_100m": -0.3973418663127186,
+      "log_npenguins_over_8": -0.30304304553160905,
+      "log1p_pre_calls": 0.6920945336188951
+    },
+    "cluster_expID_standard_errors": {
+      "context_searching": 0.3314167618053731,
+      "context_after": 0.28555058264358385,
+      "call_flat": 0.27893782166036046,
+      "call_mod": 0.3367337836420059,
+      "call_tv": 0.27984838337262735,
+      "distance_per_100m": 0.27317626984929594,
+      "log_npenguins_over_8": 0.13515069532145427,
+      "log1p_pre_calls": 0.18404491297562614
+    },
+    "residual_time_screen": [
+      {
+        "feature": "context_searching",
+        "spearman_r": 0.49736884172438794,
+        "p_descriptive_only": 2.8045974237078044e-08
+      },
+      {
+        "feature": "context_after",
+        "spearman_r": -0.466859688858025,
+        "p_descriptive_only": 2.40444919719951e-07
+      },
+      {
+        "feature": "call_flat",
+        "spearman_r": 0.17483089395792614,
+        "p_descriptive_only": 0.066465895694548
+      },
+      {
+        "feature": "call_mod",
+        "spearman_r": 0.5121324502285075,
+        "p_descriptive_only": 9.173956049606732e-09
+      },
+      {
+        "feature": "call_tv",
+        "spearman_r": 0.3634994142295098,
+        "p_descriptive_only": 8.804773102864904e-05
+      },
+      {
+        "feature": "distance_per_100m",
+        "spearman_r": 0.18108343509896593,
+        "p_descriptive_only": 0.057172270920118035
+      },
+      {
+        "feature": "log_npenguins_over_8",
+        "spearman_r": -0.17133244744067538,
+        "p_descriptive_only": 0.07217934883895623
+      },
+      {
+        "feature": "log1p_pre_calls",
+        "spearman_r": 0.6468260982904509,
+        "p_descriptive_only": 1.7331751429235523e-14
+      }
+    ],
+    "warnings": [],
+    "use": "Starting diagnostic only; residual screen is not a cluster-valid PH test."
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "n_rows": 278,
+  "n_pairs": 139,
+  "bootstrap": 200,
+  "fold_seed": 20261126,
+  "inner_seed": 20261143,
+  "primary_metric": "Mean Brier at 3,10,30,60 s, then equal average over heads/vocal/approach; any reported separately.",
+  "primary_scores": [
+    {
+      "endpoint": "three_primary_average",
+      "model": "discrete_nonph",
+      "brier4": 0.1095013612506792,
+      "ibs": 0.11406686148636025,
+      "brier60": 0.12250901444450181,
+      "brier0": 0.010526486319001539,
+      "nll": 0.9189309812956156
+    },
+    {
+      "endpoint": "three_primary_average",
+      "model": "discrete_selected",
+      "brier4": 0.10953630064041017,
+      "ibs": 0.11410074280965515,
+      "brier60": 0.1225891054232057,
+      "brier0": 0.010526486319001539,
+      "nll": 0.9167633225156243
+    },
+    {
+      "endpoint": "three_primary_average",
+      "model": "discrete_shared",
+      "brier4": 0.10969372415220716,
+      "ibs": 0.11423404256409181,
+      "brier60": 0.12268616273707753,
+      "brier0": 0.01049890774492377,
+      "nll": 0.9129376529315878
+    },
+    {
+      "endpoint": "three_primary_average",
+      "model": "selected",
+      "brier4": 0.10885016788697982,
+      "ibs": 0.11343428196645239,
+      "brier60": 0.1217224914100957,
+      "brier0": 0.010477003470833158,
+      "nll": 0.9301871418922554
+    },
+    {
+      "endpoint": "three_primary_average",
+      "model": "two_part",
+      "brier4": 0.10926132712326311,
+      "ibs": 0.1138012943225911,
+      "brier60": 0.12204247394586168,
+      "brier0": 0.010477003470833158,
+      "nll": 0.9327431379229797
+    }
+  ],
+  "primary_differences": [
+    {
+      "endpoint": "three_primary_average",
+      "model": "two_part",
+      "reference": "discrete_selected",
+      "metric": "brier4",
+      "difference": -0.0002749735171470469,
+      "low": -0.0031511761057683245,
+      "high": 0.0024216310799948407
+    },
+    {
+      "endpoint": "three_primary_average",
+      "model": "selected",
+      "reference": "discrete_selected",
+      "metric": "brier4",
+      "difference": -0.0006861327534303429,
+      "low": -0.002921564732933895,
+      "high": 0.0012237816218327656
+    }
+  ],
+  "selected_models": {
+    "heads": {
+      "discrete_selected": "discrete_nonph",
+      "selected": "two_part"
+    },
+    "vocal": {
+      "discrete_selected": "discrete_nonph",
+      "selected": "discrete_nonph"
+    },
+    "approach": {
+      "discrete_selected": "discrete_nonph",
+      "selected": "two_part"
+    },
+    "any": {
+      "discrete_selected": "discrete_nonph",
+      "selected": "two_part"
+    }
+  },
+  "occurrence_lambda": 1.0,
+  "zero_mass_floor_count": 0,
+  "optimizer_failures": 0,
+  "interval_scope": "5000 full-pair fixed-OOF resamples for score differences; predictive intervals use matched full-pair refits, fixed selected family/penalties, exclude new track and selection uncertainty.",
+  "recommendation": "Judge primary paired differences with interval and coherence; do not replace Q4 probabilities with time margins."
+}

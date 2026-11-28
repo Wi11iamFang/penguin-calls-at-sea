@@ -1,0 +1,9 @@
+{
+  "joint_primary": "../q4_conditional_probabilities.csv",
+  "joint_replacement": false,
+  "joint_sensitivity": "joint/q4_conditional_probabilities.csv",
+  "time_consistent_alternative": "probability_consistent_time_table.csv",
+  "time_superiority_established": false,
+  "approach_duration_recommendation": "Use observed description and stimulus-mean baseline; covariate-specific regression remains exploratory.",
+  "comparison_scope": "Matched event definitions and outer pairs; exploratory conditional fixed-OOF score intervals."
+}
