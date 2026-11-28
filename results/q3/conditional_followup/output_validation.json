@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "q4_rows": 480,
+  "representative_rows": 36,
+  "support_matches_prior_outputs": true,
+  "approach_matches_acoustic_donor_for_natural": true,
+  "sea_wave_matches_original_eight_cells": true,
+  "q4_waiting_rows": 1920,
+  "representative_time_rows": 144,
+  "representative_time_points": 8784,
+  "oof_time_rows": 2224,
+  "oof_time_folds_train_only": true,
+  "terminal_probability_equals_marginal": true,
+  "time_support_matches_observations": true,
+  "figure_source_matches_representative_curves": true,
+  "any_scope": "Exploratory marginal clock. Intermediate joint timing is not modeled."
+}

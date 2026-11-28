@@ -1,0 +1,104 @@
+{
+  "version": "q3-conditional-followup-v1",
+  "source_revision_reference": "06f357bc1e81508535a07340fb3ed07aa41f2bc8",
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "fitting": {
+    "selected_variant": "a0_tilt",
+    "selection_rule": "No positive joint loss point deltas for either all or natural in either held-out scheme.",
+    "scope": "Exploratory held-out comparison on the existing 139 pairs and 28 natural tracks.",
+    "held_out_point_deltas": {
+      "pair": {
+        "joint_nll_all": -0.0004213335537871406,
+        "joint_nll_natural": -0.0008426671075742828
+      },
+      "track": {
+        "joint_nll_all": -0.004970403360609114,
+        "joint_nll_natural": -0.00994080672121823
+      }
+    },
+    "fitted_full_shift": 0.22551299508370296,
+    "selected_shift": 0.22551299508370296,
+    "natural_a0_n": 116,
+    "natural_a0_110": 28,
+    "ridge_penalty": 1.0,
+    "maximum_a_marginal_errors": {
+      "pair": 2.220446049250313e-16,
+      "track": 2.220446049250313e-16
+    },
+    "a1_and_control_cells_are_identical": true
+  },
+  "forecasts": {
+    "rows": 480,
+    "state_and_marginal_columns": 12,
+    "maximum_absolute_error": 4.440892098500626e-16,
+    "tolerance": 2e-12,
+    "passed": true,
+    "approach_margin_preserved": true,
+    "approach_group_composition_preserved": true,
+    "observation_support_unchanged": true,
+    "selected_held_out_rows": 556,
+    "folds_and_protected_probabilities_match": true
+  },
+  "timing": {
+    "passed": true,
+    "q4_rows": 480,
+    "representative_rows": 36,
+    "support_matches_prior_outputs": true,
+    "approach_matches_acoustic_donor_for_natural": true,
+    "sea_wave_matches_original_eight_cells": true,
+    "q4_waiting_rows": 1920,
+    "representative_time_rows": 144,
+    "representative_time_points": 8784,
+    "oof_time_rows": 2224,
+    "oof_time_folds_train_only": true,
+    "terminal_probability_equals_marginal": true,
+    "time_support_matches_observations": true,
+    "figure_source_matches_representative_curves": true,
+    "any_scope": "Exploratory marginal clock. Intermediate joint timing is not modeled."
+  },
+  "boundary": {
+    "supported_scenarios_checked": 48,
+    "exported_endpoints_and_midpoints_verified": true,
+    "matching_recruitment_scenarios": 810
+  },
+  "previous_result_files_verified": 553,
+  "code_sha256": {
+    "q3/CONDITIONAL_FOLLOWUP_PROTOCOL.md": "798b4cd592b21aa88505e378bef08d057ccca6cb3ed4f1a52a2d7e114c03f10f",
+    "q3/conditional_followup.py": "726175200b0c9da5fd5d92a4f3a41e545c04a569e8615ada08c248e683d7a262",
+    "q3/conditional_followup_fit.py": "c0aced06ea7aad1e39db88aa4689c0fb896b019da624aa741a258620312fd5d5",
+    "q3/conditional_followup_outputs.py": "7f3e96055a645e7790abd8eb6afc2dfc192848ae7ceac08f484383c5813463e4",
+    "q3/conditional_followup_figure.py": "28a32347bbe8ff6bb9d2f4762241aa0d1ea92400c9f1df38daada0dd198e67db",
+    "q3/conditional_boundary.py": "7f85e1cb1bce181eac70918b6b5e024cbf6ce96927f5e1278208bd9615710972",
+    "q2/research/decision_audit.py": "8b2f596b0396264a53b5a63a84cd97ac402604b8c7ce08b41513bc6a3adf4123"
+  },
+  "output_sha256": {
+    "a0_candidate_oof.csv": "38122ee16809ce738784647275ed72df11c5f1db9aad00fda1d416a4897d448b",
+    "a0_coefficients.csv": "612849bb7202d662055d8c8ca50910a72c06c5fed2d007e7277d652de3563eb8",
+    "a0_contrasts.csv": "a25941d0372e8e394b36d4f868d208dd06f6dcbf44e3b49b2cfce981e5477214",
+    "a0_nested_folds.csv": "a1eefc07201cf27661b13b532cfa86414e39d1bb2dfd51bad9859f80c976da54",
+    "a0_scores.csv": "49731362f667c5b79c300dc6bb00aa1e284bf595543c50a7e5b9243348fc85ff",
+    "a0_selection.json": "83bfab92820b07e7424143c00ece1e0730dc81701dc0308f4161df8ac05ad796",
+    "boundary/call_rankings.csv": "4d8e51fddde4d8b845a7d6fe259169eacad9eefe1533ffa1569ca79f0ac19b1c",
+    "boundary/decision_ranges.csv": "bee92627e82fcb33ae4c5dc6e68412f46a4ab856e79f00809f29af57422afa80",
+    "boundary/envelope_requirements.csv": "1f71acb62cefe7d5aed683af4173a8334962660bdefb1566164f4aa754d41ac4",
+    "boundary/functional_order.csv": "fb2e1de9161e01ea367597817f2a46e5ad8767ffe9e6d70695656241685bc9d8",
+    "boundary/manifest.json": "e893d1d2ef405543712240ced4acf55a04ea48bfa1716760c420a86225dcf48b",
+    "boundary/rule_summary.csv": "21f4095699d7913b3c18b9acc3fc46c091bed0849c3044504ffb181ac763adaa",
+    "boundary/support.csv": "c6189b5b856afe2912cf2d044aaba4bd43e7429403a6d9c56ead9d2733abf5f9",
+    "figures/shared_time.alignment.json": "33ee9098a8208362865a4e8dfbd7fb81b7cecbc7bf0c5a8de52c4ba30f840161",
+    "figures/shared_time.pdf": "63a1b7c8260b2dc728124af0a8241b1c83b9b2eed4596c22bb99f3af087b8b4d",
+    "figures/shared_time.png": "625322c3d75cbba025143bbc3bf265d9ac078889d07fb878a5b9ac7587d1767d",
+    "figures/shared_time.svg": "2de9d8f2eb686fe7b9468d5139a3388b9de1435118db4962c66af8dec8e75911",
+    "joint_model.json": "5831bc496a3445f65f6807bfa869bde5e397acdfaf1037ede8c944990f411a05",
+    "joint_oof.csv": "38122ee16809ce738784647275ed72df11c5f1db9aad00fda1d416a4897d448b",
+    "joint_representative.csv": "196cc9f07ad1e6441bbc80fb1585981a2e8512690261620cceef29d591e65138",
+    "output_validation.json": "5c45c67f4543e35c7d072c59c04aa1e6e3ca00af79337c8a6c0e446b21e76920",
+    "q4_conditional_probabilities.csv": "5f2ac77bf8dbc954d6bc671f2ffbfa749a264ce039eccdab37d2452860032085",
+    "shared_time_figure_source.csv": "e6bdfdd8ef0b0f5a9e0cf72fdc747fdaa13ac54cfe36d88984b6f0e09d27e255",
+    "shared_time_fold_clocks.csv": "69581e64d30e0644574c426e38e541ef4ca0142f0a8647a22330926ca52eccf6",
+    "shared_time_oof.csv": "269563ce93b7672ca2248818a94d100cfa54233f211b6183fd60019e419f18a0",
+    "shared_time_q4.csv": "ebe509bdaf88f0972323e4610b8423b720d5282f0cfd1d15332f7deb009112b1",
+    "shared_time_representative.csv": "972bbf4336ec365bdc616e8e7e42167b380763a41c542f314727680c065d45f2",
+    "shared_time_representative_curves.csv": "4794019ab489696159fb2ce218eb54c7f632e1f0b1a5119d8e5410c5c005ffa8"
+  }
+}

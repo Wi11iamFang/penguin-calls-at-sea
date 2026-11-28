@@ -1,0 +1,25 @@
+{
+  "selected_variant": "a0_tilt",
+  "selection_rule": "No positive joint loss point deltas for either all or natural in either held-out scheme.",
+  "scope": "Exploratory held-out comparison on the existing 139 pairs and 28 natural tracks.",
+  "held_out_point_deltas": {
+    "pair": {
+      "joint_nll_all": -0.0004213335537871406,
+      "joint_nll_natural": -0.0008426671075742828
+    },
+    "track": {
+      "joint_nll_all": -0.004970403360609114,
+      "joint_nll_natural": -0.00994080672121823
+    }
+  },
+  "fitted_full_shift": 0.22551299508370296,
+  "selected_shift": 0.22551299508370296,
+  "natural_a0_n": 116,
+  "natural_a0_110": 28,
+  "ridge_penalty": 1.0,
+  "maximum_a_marginal_errors": {
+    "pair": 2.220446049250313e-16,
+    "track": 2.220446049250313e-16
+  },
+  "a1_and_control_cells_are_identical": true
+}

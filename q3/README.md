@@ -4,11 +4,17 @@
 
 在 `research/q3-acoustic-adaptation` 中，冻结的 M7 等权保真度只加到接近倾向，再共同重拟合八格概率。接近仍为原始标志的 23 次，发声仍为播放后至少叫过一次。相对同设计的共同距离模型，声学模型在整对与整音轨留出的自然声接近 Brier 分别下降约 0.00076 和 0.00072，差值区间均跨 0。整套重拟合相对历史正式流程改善了接近点分，同时提高了八格损失。 [模型、对照与取舍](ACOUSTIC_ADAPTATION.md)
 
-该联合重拟合提供本分支当前的[第四问表](../results/q3/acoustic_adaptation/q4_conditional_probabilities.csv)、[共享时间](../results/q3/acoustic_adaptation/shared_time_representative.csv)及[连续范围](../results/q3/acoustic_adaptation/boundary/decision_ranges.csv)。用 `python -m q3.acoustic_adaptation --data $data02` 复算，用同一命令加 `--verify` 重放核验。
+该联合重拟合的[第四问表](../results/q3/acoustic_adaptation/q4_conditional_probabilities.csv)、[共享时间](../results/q3/acoustic_adaptation/shared_time_representative.csv)及[连续范围](../results/q3/acoustic_adaptation/boundary/decision_ranges.csv)保留为对照。用 `python -m q3.acoustic_adaptation --data $data02` 复算，用同一命令加 `--verify` 重放核验。
 
 ## 保留原有行为搭配的折外重建
 
-自然声取声学模型的靠近概率，再按原 Q3 在「靠近／未靠近」两组内的抬头、发声搭配重建八格。海浪沿用原八格。相对原 Q3，整对与整音轨的全体八格损失分别下降 **0.00583 和 0.00096**，差值区间均跨 0。固定同一重建规则，相对共同距离供体，M7 又分别降低 **0.00346 和 0.00229**。这一结果供折外比较，时钟和第四问使用上节所述接口。 [试验报告、复算与优化路线](CONDITIONAL_REBUILD.md)
+自然声取声学模型的靠近概率，再按原 Q3 在「靠近／未靠近」两组内的抬头、发声搭配重建八格。海浪沿用原八格。相对原 Q3，整对与整音轨的全体八格损失分别下降 **0.00583 和 0.00096**，差值区间均跨 0。固定同一重建规则，相对共同距离供体，M7 又分别降低 **0.00346 和 0.00229**。 [折外重建报告与复算](CONDITIONAL_REBUILD.md)
+
+## 未靠近组续验与第四问衔接
+
+自然声未靠近时，候选只调整「抬头且发声」相对其他三格的比例。相对原重建，全体八格损失在整对和整音轨留出中分别下降 **0.00042 和 0.00497**，区间均跨 0。按照预定点分规则选它作为研究分支的接口候选，接近概率仍取声学供体。
+
+用 `python -m q3.conditional_followup` 复算 [480 行第四问概率](../results/q3/conditional_followup/q4_conditional_probabilities.csv)、[共享首发与等待](../results/q3/conditional_followup/shared_time_q4.csv) 和[连续范围](../results/q3/conditional_followup/boundary/decision_ranges.csv)。招募范围沿用同一接近概率，联系范围由新八格的发声边际重新计算。 [续验报告、图文与验收](CONDITIONAL_FOLLOWUP.md)
 
 在 139 对海上回放中，自然叫声后有 **91 次**观察到至少一种行为，海浪对照后有 **20 次**。差异主要体现在哪些组合？换到相同情境、距离和群体规模后，差异还在吗？如果企鹅群有回应，通常在什么时候开始？这三个问题分别由实测分布、八组合的条件预测和首发时间回答。 [配对结果](../results/q3/paired_comparisons.csv) · [题源实验](https://ore.eu/article/view/1538)
 
