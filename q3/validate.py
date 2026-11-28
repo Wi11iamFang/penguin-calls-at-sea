@@ -21,6 +21,45 @@ PROBS = [f"p_{k:03b}" for k in range(8)]
 KEYS = ["Context", "CallType", "Distance", "Npenguins", "VocalNcallsBefore"]
 
 
+def validate_shared_latency(out, d, source_sha, check):
+    folder = out / "shared_latency"
+    summary = json.loads((folder / "summary.json").read_text(encoding="utf-8"))
+    joint_path = out / "joint_representative.csv"
+    canonical = joint_path.read_bytes().replace(b"\r\n", b"\n")
+    check("shared_latency_source_hash", summary["input_sha256"] == source_sha)
+    check("shared_latency_joint_hash", summary["joint_table_sha256"] == hashlib.sha256(canonical).hexdigest())
+    joint = pd.read_csv(joint_path)
+    curves = pd.read_csv(folder / "representative_curves.csv")
+    endpoints = ["heads", "vocal", "approach", "any"]
+    marginals = joint.melt(id_vars=KEYS, value_vars=[f"p_{ep}" for ep in endpoints],
+                           var_name="endpoint", value_name="joint_p60")
+    marginals["endpoint"] = marginals["endpoint"].str.removeprefix("p_")
+    series_keys = KEYS + ["endpoint"]
+    terminal = curves[curves.time_s.eq(60)].merge(marginals, on=series_keys, validate="one_to_one")
+    check("shared_latency_representative_support", len(curves) == len(marginals) * 61
+          and len(terminal) == len(marginals) and not curves.duplicated(series_keys + ["time_s"]).any())
+    check("shared_latency_joint_terminal",
+          np.allclose(terminal[["p60", "shared_cdf", "covariate_cdf"]],
+                      terminal[["joint_p60"]].to_numpy(), atol=1e-10, rtol=0))
+    predictions = pd.read_csv(folder / "oof_predictions.csv")
+    check("shared_latency_outer_coverage", len(predictions) == len(d) * len(endpoints)
+          and not predictions.duplicated(["endpoint", "csv_line"]).any()
+          and predictions.groupby("expID").fold.nunique().eq(1).all())
+    for ep in endpoints:
+        observed = d.set_index("csv_line")
+        held = predictions.loc[predictions.endpoint.eq(ep)].set_index("csv_line")
+        check(f"shared_latency_{ep}_outcome", held.index.is_unique and set(held.index) == set(observed.index)
+              and held.event.eq(observed.loc[held.index, f"event_{ep}"]).all()
+              and held.expID.eq(observed.loc[held.index, "expID"]).all())
+        for name in ("shared", "covariate"):
+            cond = held[[f"{name}_G{s}" for s in (0, 3, 10, 30)]].to_numpy()
+            uncond = held[[f"{name}_F{s}" for s in (3, 10, 30)]].to_numpy()
+            check(f"shared_latency_{ep}_{name}_factorization",
+                  np.isfinite(cond).all() and ((cond >= 0) & (cond <= 1)).all()
+                  and (np.diff(cond, axis=1) >= -1e-10).all()
+                  and np.allclose(uncond, held.p60.to_numpy()[:, None] * cond[:, 1:], atol=1e-10, rtol=0))
+
+
 def run(root=None, require_time=False):
     source, out = paths(root)
     checks = []
@@ -372,6 +411,10 @@ def run(root=None, require_time=False):
         details["time_validation"] = "144 raw scenarios, 8784 raw curve points, 36 projected-any scenarios, 2196 projected curve points, coefficients, support, nested selection, folds and scores independently checked. Raw independent-any curve consistency violations are preserved and flagged rather than treated as test failures."
     elif require_time:
         check("time_table_present_and_checked", False, reason="Time table missing.")
+    if (out / "shared_latency" / "summary.json").is_file():
+        validate_shared_latency(out, d, audit["source_sha256"], check)
+    elif require_time:
+        check("shared_latency_present_and_checked", False, reason="Shared latency comparison missing.")
     report = {"passed": all(c["passed"] for c in checks), "n_checks": len(checks),
               "n_failed": sum(not c["passed"] for c in checks), "checks": checks, "details": details}
     (out / "validation.json").write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")

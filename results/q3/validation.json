@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "n_checks": 1360,
+  "n_checks": 1377,
   "n_failed": 0,
   "checks": [
     {
@@ -5441,6 +5441,74 @@
     },
     {
       "check": "intensity_control_approach_unidentified",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_source_hash",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_joint_hash",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_representative_support",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_joint_terminal",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_outer_coverage",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_heads_outcome",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_heads_shared_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_heads_covariate_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_vocal_outcome",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_vocal_shared_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_vocal_covariate_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_approach_outcome",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_approach_shared_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_approach_covariate_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_any_outcome",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_any_shared_factorization",
+      "passed": true
+    },
+    {
+      "check": "shared_latency_any_covariate_factorization",
       "passed": true
     }
   ],

@@ -20,10 +20,16 @@ def main():
     if not args.report_only:
         from .audit import run as audit
         from .joint import run as joint
+        from .shared_latency import run as shared_latency
         from .time_intensity import run as timing
-        audit(root,out); joint(root,out,args.joint_bootstrap); timing(root,out,args.time_bootstrap)
+        audit(root, out)
+        joint(root, out, args.joint_bootstrap)
+        shared_latency(out=out/'shared_latency', joint_path=out/'joint_representative.csv')
+        timing(root, out, args.time_bootstrap)
     from .figures import run as figures
+    from .joint_figure import run as joint_figure
     figures(out)
+    joint_figure(out)
     from .report import run as report
     report(root,out)
     manifest={'python':platform.python_version(),'platform':platform.platform(),
