@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "q4_rows": 480,
+  "representative_rows": 36,
+  "q4_waiting_rows": 1920,
+  "representative_time_points": 8784,
+  "oof_time_rows": 2224,
+  "oof_time_folds_train_only": true,
+  "terminal_probability_equals_marginal": true,
+  "support_matches_observations": true,
+  "figure_source_matches_representative_curves": true,
+  "time_interval_scope": "Point predictions. No frozen historical interval reused.",
+  "any_scope": "Exploratory marginal clock. Intermediate joint timing is not modeled."
+}

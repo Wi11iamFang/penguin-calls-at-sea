@@ -1,0 +1,59 @@
+{
+  "version": "q4-conditional-rebuild-boundaries-v1",
+  "no_approach_log_odds_shift": 0.22551299508370296,
+  "input_sha256": {
+    "results/q3/joint_model.json": "9acf23dd3c83b97e4800cf59d8c3abe96816e54af8708d013d8f784a01dfacd2",
+    "results/q3/acoustic_adaptation/joint_model.json": "f5eaa8adc3672c1d42446000850790b1b599fde2defc1d6f91a6db151091ae81",
+    "results/q2/fusion/fitted_parameters.json": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8"
+  },
+  "q3_export_replay": {
+    "rows": 480,
+    "state_and_marginal_columns": 12,
+    "maximum_absolute_error": 7.771561172376096e-16,
+    "tolerance": 2e-12,
+    "passed": true
+  },
+  "root_method": "Exact expanded contact numerator with hunting gate and original M7 recruitment solver",
+  "scenarios": {
+    "candidates": [
+      "mean_equal",
+      "mean_spectral",
+      "mean_temporal",
+      "geometric_equal",
+      "geometric_spectral",
+      "geometric_temporal",
+      "softmin_equal",
+      "softmin_spectral",
+      "softmin_temporal",
+      "hard_min"
+    ],
+    "tau": [
+      0.5,
+      0.6,
+      0.7
+    ],
+    "q": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "Npenguins": 8,
+    "VocalNcallsBefore": 0
+  },
+  "rows": {
+    "support": 9,
+    "decision_ranges": 1620,
+    "rule_summary": 162,
+    "call_rankings": 54,
+    "functional_order": 81,
+    "envelope_requirements": 900
+  },
+  "output_sha256": {
+    "support.csv": "c6189b5b856afe2912cf2d044aaba4bd43e7429403a6d9c56ead9d2733abf5f9",
+    "decision_ranges.csv": "e735efe30d71c8b1d85bac0ce0520ee3373cf2dc4c2a2d1185c103870cebb18f",
+    "rule_summary.csv": "87a9e143495a999e52f3e9c6c7ed35d903166f9709a8424a5c4c6f051542d4d0",
+    "call_rankings.csv": "4d8e51fddde4d8b845a7d6fe259169eacad9eefe1533ffa1569ca79f0ac19b1c",
+    "functional_order.csv": "fb2e1de9161e01ea367597817f2a46e5ad8767ffe9e6d70695656241685bc9d8",
+    "envelope_requirements.csv": "1f71acb62cefe7d5aed683af4173a8334962660bdefb1566164f4aa754d41ac4"
+  }
+}

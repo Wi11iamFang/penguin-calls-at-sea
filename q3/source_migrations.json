@@ -1,0 +1,76 @@
+{
+  "archive_commit": "d27d6f231bcc467002916ad3e183c696870da857",
+  "q2_base": "700f579aa27b61f7a9eab9bddb388292f86d856c",
+  "replay": "Re-ran each q3.<stage> --out scratch/source-replay/<stage> using its registered inputs. Each original manifest and its original source lock were checked against archive_commit. All CSV columns, selection/model JSONs, scenario/support rows, figure pixel output and archived hashes were compared.",
+  "replayed_source_sha256": {
+    "q2/research/decision_audit.py": "58a7a371c9339e77f48b3c4ae63437dae0ca0d7c1d3333389addc3e285edd510",
+    "q3/acoustic_adaptation.py": "481b372d80c86509ff5bcde2a3d2713845eb0b5caa5d3b9a8a26e30ce43b76c6",
+    "q3/acoustic_boundary.py": "dfff53ad88d9873176732ce432c0c245582214cf838d760cad682ab554dc9763",
+    "q3/conditional_boundary.py": "9bfb5e5918f85beb6e0cb59ca0aa80ca38f5c0fb059c8c31a28949be4acf94d2",
+    "q3/conditional_followup.py": "5ab83514733d1fa2999ca4f4996e7bd0839ad5343994032869083079177b7f30",
+    "q3/conditional_gate_trial.py": "9f696ae27587d217fe90b19aad53436bb57214e05d97cddcb8288217907edfc9",
+    "q3/source_provenance.py": "a44df12d2bff5a58d15f0ab6ecabf4be272ec1bcfb267c5ea5df87a7a08da652"
+  },
+  "archives": {
+    "fad7b6d940c9236305a566360c337a187870c6183bfcf33f775bce99277fd93c": {
+      "stage": "acoustic_adaptation",
+      "certified_paths": [
+        "q2/research/decision_audit.py",
+        "q3/acoustic_adaptation.py",
+        "q3/acoustic_boundary.py",
+        "q3/source_provenance.py"
+      ],
+      "outputs_checked": 30,
+      "byte_identical": 27,
+      "different_bytes": {
+        "boundary/manifest.json": "Only code_hashes changed with the solver relocation.",
+        "figures/shared_time.pdf": "Identical rendered pages (72 dpi).",
+        "figures/shared_time.svg": "Identical after normalizing timestamps and generated element IDs."
+      }
+    },
+    "d1f23b4c824bacc16ad5ef04222476a096e14f726cdd8e5462e5ab5ff674a012": {
+      "stage": "conditional_followup",
+      "certified_paths": [
+        "q2/research/decision_audit.py",
+        "q3/acoustic_boundary.py",
+        "q3/conditional_boundary.py",
+        "q3/conditional_followup.py",
+        "q3/source_provenance.py"
+      ],
+      "outputs_checked": 28,
+      "byte_identical": 25,
+      "different_bytes": {
+        "a0_contrasts.csv": {
+          "max_abs_by_column": {
+            "low": 3.469446951953614e-18,
+            "high": 3.469446951953614e-18
+          }
+        },
+        "figures/shared_time.pdf": "Identical rendered pages (72 dpi).",
+        "figures/shared_time.svg": "Identical after normalizing timestamps and generated element IDs."
+      }
+    },
+    "3cc6d7501516b76be69ab7ad095973b445c27b33fed8888fae605d5e872858a7": {
+      "stage": "conditional_gate_trial",
+      "certified_paths": [
+        "q2/research/decision_audit.py",
+        "q3/acoustic_boundary.py",
+        "q3/conditional_boundary.py",
+        "q3/conditional_gate_trial.py",
+        "q3/source_provenance.py"
+      ],
+      "outputs_checked": 28,
+      "byte_identical": 25,
+      "different_bytes": {
+        "figures/shared_time.pdf": "Identical rendered pages (72 dpi).",
+        "figures/shared_time.svg": "Identical after normalizing timestamps and generated element IDs.",
+        "gate_contrasts.csv": {
+          "max_abs_by_column": {
+            "low": 6.938893903907228e-18,
+            "high": 3.469446951953614e-18
+          }
+        }
+      }
+    }
+  }
+}

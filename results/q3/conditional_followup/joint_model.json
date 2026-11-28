@@ -1,0 +1,11 @@
+{
+  "version": "q3-conditional-rebuild-deploy-v1",
+  "old_model_sha256": "9acf23dd3c83b97e4800cf59d8c3abe96816e54af8708d013d8f784a01dfacd2",
+  "donor_model_sha256": "f5eaa8adc3672c1d42446000850790b1b599fde2defc1d6f91a6db151091ae81",
+  "frozen_m7_sha256": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+  "no_approach_log_odds_shift": 0.22551299508370296,
+  "selected_variant": "a0_tilt",
+  "endpoint_approach": "ApproachYesNo == 1",
+  "endpoint_vocal": "VocalNcalls > 0",
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5"
+}

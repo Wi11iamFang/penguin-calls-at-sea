@@ -1,0 +1,30 @@
+{
+  "accepted": true,
+  "selected_variant": "context_gate",
+  "beta": 1.0410306709696107,
+  "searching_center": 0.2413793103448276,
+  "selected_beta": 1.0410306709696107,
+  "selection_rule": "Both schemes: searching count error decreases, all and natural joint NLL decrease, other-context gate NLL does not increase.",
+  "criteria_by_scheme": {
+    "pair": {
+      "searching_error_base": 4.277167946770955,
+      "searching_error_candidate": 1.3954921581425488,
+      "joint_nll_all_delta": -0.009900261016662694,
+      "joint_nll_natural_delta": -0.019800522033325385,
+      "other_context_gate_nll_delta": -0.008426436681161583
+    },
+    "track": {
+      "searching_error_base": 4.548572042651422,
+      "searching_error_candidate": 1.813822228295308,
+      "joint_nll_all_delta": -0.007346386586629725,
+      "joint_nll_natural_delta": -0.01469277317325945,
+      "other_context_gate_nll_delta": -0.00036843910235481915
+    }
+  },
+  "max_approach_marginal_errors": {
+    "pair": 3.3306690738754696e-16,
+    "track": 2.220446049250313e-16
+  },
+  "ridge_penalty": 1.0,
+  "scope": "Exploratory held-out comparison on the original paired experiments."
+}

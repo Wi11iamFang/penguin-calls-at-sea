@@ -1,0 +1,30 @@
+{
+  "pair": {
+    "acoustic": {
+      "max_approach_marginal_error": 2.220446049250313e-16,
+      "max_conditional_composition_error": 2.220446049250313e-16,
+      "max_loss_identity_error": 1.3322676295501878e-15,
+      "control_eight_cells_identical": true
+    },
+    "compact": {
+      "max_approach_marginal_error": 3.3306690738754696e-16,
+      "max_conditional_composition_error": 2.220446049250313e-16,
+      "max_loss_identity_error": 1.1102230246251565e-15,
+      "control_eight_cells_identical": true
+    }
+  },
+  "track": {
+    "acoustic": {
+      "max_approach_marginal_error": 2.220446049250313e-16,
+      "max_conditional_composition_error": 2.220446049250313e-16,
+      "max_loss_identity_error": 8.326672684688674e-16,
+      "control_eight_cells_identical": true
+    },
+    "compact": {
+      "max_approach_marginal_error": 2.220446049250313e-16,
+      "max_conditional_composition_error": 2.220446049250313e-16,
+      "max_loss_identity_error": 1.3322676295501878e-15,
+      "control_eight_cells_identical": true
+    }
+  }
+}
