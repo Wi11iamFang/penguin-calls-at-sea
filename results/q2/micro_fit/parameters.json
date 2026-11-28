@@ -1,0 +1,1922 @@
+[
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9163216395267592,
+      4.7861214686374245,
+      2.124869009271004
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9177678699151086,
+      4.806151813610932,
+      1.6305766089151097
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.6993705005984404,
+      4.296452165904544,
+      1.2617437299508951
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8582178040732565,
+      5.214653678221458,
+      2.780962133479813
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8629012054464685,
+      5.297293484986108,
+      3.055101497522944
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.6635721163863898,
+      5.08235815432083,
+      1.6058696019582093
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.817551708726523,
+      5.431354389924831,
+      4.022545076248062
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8204595090239376,
+      5.500860884698094,
+      4.37120388152683
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.5543511570676035,
+      5.249855197179606,
+      3.7283592760217186
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9069381581412251,
+      4.7990464510127895,
+      2.1636945886961665
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8863043048762561,
+      4.85817701449962,
+      1.7099904635088399
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.6641808654924539,
+      4.349786395627831,
+      1.1431590869080526
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8812090135925464,
+      5.18718749197515,
+      2.6135592748401337
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8849130089781293,
+      5.272479505963867,
+      2.8655326732158097
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.7081141731289106,
+      4.978595862870941,
+      1.3959443019027866
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8421377114138255,
+      5.40604294909432,
+      3.6189859949720127
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8443525242509653,
+      5.480626382503101,
+      3.7896543583604023
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.5888046547371629,
+      5.194371233524156,
+      3.2269286719374453
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9078648253300193,
+      4.79608808419416,
+      2.1383341196099916
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9098505410798828,
+      4.846219585732386,
+      1.8942348330015808
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.6770750586905999,
+      4.321951099921773,
+      1.2093587095406297
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8794562992318294,
+      5.1901745205964085,
+      2.666277260476741
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8821890988427861,
+      5.276010305209232,
+      2.9127349978100536
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.7072473756298416,
+      5.000675538695824,
+      1.655950300782528
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8358876506182129,
+      5.412665655953837,
+      3.7214302907700136
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8362464559302438,
+      5.487696238679046,
+      3.9690863423410567
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.589659886967712,
+      5.194801428187576,
+      3.3036752629350086
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9108074780334746,
+      4.7810208979588165,
+      2.0804902849936275
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.915978797268397,
+      4.751086844658569,
+      1.4788537287860495
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.6604495757158815,
+      4.493698896682921,
+      1.3675929051727824
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8690608131285338,
+      5.195132332488326,
+      2.5449615448009233
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8730617555089925,
+      5.283125268954032,
+      2.8800918316478263
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.7391233934194857,
+      4.7567185142486315,
+      1.0322028419513936
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8261153916148035,
+      5.420844516903281,
+      3.782486562583864
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.828477968343616,
+      5.493611906616071,
+      4.064472998838343
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.5710913184084246,
+      5.221866673087919,
+      3.452876373778906
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9072053210519243,
+      4.842790050908463,
+      2.1447108883936816
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9033699068306634,
+      4.8113378783781595,
+      1.6952400055912629
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.674514667011571,
+      4.4352730650372605,
+      1.1928223560423186
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8679653080112273,
+      5.243337226745508,
+      2.9992911282220724
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8728072185781481,
+      5.319732708757573,
+      3.371779958180879
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.6967000740637621,
+      5.0732558484042904,
+      1.4391517018007869
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8298902738376579,
+      5.4655043314925384,
+      5.9999999999990745
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8324729920473951,
+      5.508792389497407,
+      5.999999999998838
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  },
+  {
+    "model_id": "component_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.5752058796127733,
+      5.160049561014902,
+      2.930940992478012
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.916255557710735,
+      4.786427089444298,
+      2.126363113318793
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9208442737844524,
+      4.813231244370223,
+      1.7117610361054345
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.6932470104735522,
+      4.2971675446278725,
+      1.3085776553559914
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.857966663043455,
+      5.214497521177188,
+      2.769668304974549
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8627765032912902,
+      5.297218275911274,
+      3.048966967001729
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.6702990054173751,
+      5.056309774591252,
+      1.5156636595166517
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8172633237808153,
+      5.4313288642644695,
+      4.011256785267871
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8206424268395632,
+      5.500611265427393,
+      4.351101354244214
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "envelope",
+    "parameters": [
+      0.5481089556925249,
+      5.259854140579005,
+      3.8186137823550172
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9069314048192946,
+      4.799300046086592,
+      2.165526569352569
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8852003410601761,
+      4.865939087852521,
+      1.7785057730802936
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.6665851617240564,
+      4.326124216161514,
+      1.1192312368348862
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8816435589084732,
+      5.186713692435443,
+      2.617199029549062
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8847439267625776,
+      5.272737297276794,
+      2.871645345259925
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.7041146982061451,
+      4.9790288535768665,
+      1.41969449873584
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8411758534859447,
+      5.407041431807593,
+      3.633550062187548
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8433191924746294,
+      5.481531029058279,
+      3.811031874609322
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "envelope",
+    "parameters": [
+      0.5997516217641949,
+      5.177929034905115,
+      3.134044976776474
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9079125972030365,
+      4.796273643438741,
+      2.139045231294749
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9120368200440313,
+      4.842867132078646,
+      1.8853433190813973
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.6782728793835604,
+      4.271894104859849,
+      1.1272015485775186
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8799249850746645,
+      5.18956905502159,
+      2.662552996695514
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8824475101674686,
+      5.2757122146977125,
+      2.9110790024723845
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.7018670972664958,
+      5.017790035783958,
+      1.6631087430955453
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8364016238701775,
+      5.412083467499032,
+      3.7112768013850372
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8368210359124547,
+      5.487183683867024,
+      3.9539229847662156
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "envelope",
+    "parameters": [
+      0.598634070801673,
+      5.180920638083419,
+      3.202958647040972
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.9109219584195862,
+      4.780655113073769,
+      2.0793885716700604
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9138391089787986,
+      4.7578726911870675,
+      1.496734165476198
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.6591560250096867,
+      4.489551612989661,
+      1.3611841338452058
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8667387764237356,
+      5.197960835666014,
+      2.564878471881623
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8708107564299131,
+      5.285546856444988,
+      2.8971163337319665
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.7319114985244564,
+      4.7787871523755125,
+      1.0391612394980099
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8226965084213976,
+      5.424219297532522,
+      3.8335729490369084
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8259039598993745,
+      5.495720823193728,
+      4.124652428879076
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "envelope",
+    "parameters": [
+      0.5717107545327056,
+      5.2215268821821725,
+      3.474020738435302
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.907301123135149,
+      4.842584410829217,
+      2.144072812913507
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.9037484420362029,
+      4.824355893054261,
+      1.7621684776889202
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.6709744898785858,
+      4.471887557808056,
+      1.1621886802551715
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8655871715424674,
+      5.253269782183709,
+      3.0905907078285804
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8703770607257186,
+      5.331213259356329,
+      3.534832781465672
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.6834954633053498,
+      5.129487789186879,
+      1.6584041477273324
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "spectrogram",
+    "parameters": [
+      0.8284984834329476,
+      5.465958352452809,
+      5.999999999999987
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "amplitude_spectrum",
+    "parameters": [
+      0.8316619114880531,
+      5.509085438794935,
+      5.999999999999999
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  },
+  {
+    "model_id": "component_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "envelope",
+    "parameters": [
+      0.5793657287747882,
+      5.1648405456404864,
+      3.0091989035610647
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.8423011930698088,
+      4.683977230789935,
+      1.584332137563975
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.7894983081832722,
+      5.224638027780539,
+      2.479952755683006
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.7306333479991667,
+      5.416046653239361,
+      3.9033501312547347
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.8132174249842764,
+      4.735985170728587,
+      1.6313398415354166
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.8176912167786636,
+      5.185341206063253,
+      2.261956834187782
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.7581101578176114,
+      5.383550893417149,
+      3.4473336287680474
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.8257052038494118,
+      4.724189140663581,
+      1.6894717665188808
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.8207979832513619,
+      5.183089581460158,
+      2.338590732607975
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.7536340968895927,
+      5.389225080023063,
+      3.534475630089627
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.8272612805318857,
+      4.699233747220834,
+      1.5990622631184177
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.8086440892132476,
+      5.185037827921784,
+      2.0661902065221014
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.7418576094322017,
+      5.4012705249715625,
+      3.631738863824615
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.8241223411371307,
+      4.741526629330241,
+      1.627125877218819
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.8062114286327743,
+      5.223959668192234,
+      2.4557644828762846
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_sse",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.7436823044787871,
+      5.457188133197777,
+      5.999999999998111
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.8416219319448047,
+      4.685392250696943,
+      1.5860040648279257
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.7901471921356308,
+      5.2231515119246374,
+      2.4624731448441044
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 8.0,
+    "component": "direct",
+    "parameters": [
+      0.73072880748293,
+      5.415711890658829,
+      3.89117568552647
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.8132341892480371,
+      4.735943518932859,
+      1.6310544216484886
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.8186986153223351,
+      5.184260826277433,
+      2.2852217186147743
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 16.0,
+    "component": "direct",
+    "parameters": [
+      0.7591894084981641,
+      5.382380560155506,
+      3.4386471089447106
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.8263919947449729,
+      4.72237316949216,
+      1.682209241328693
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.819743009695545,
+      5.184504174112211,
+      2.345285282151014
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 32.0,
+    "component": "direct",
+    "parameters": [
+      0.75674338897331,
+      5.385567903338579,
+      3.4906099411999296
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.8274545596417138,
+      4.6961457969340055,
+      1.5867540764145545
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.8039479238568525,
+      5.193280011215137,
+      2.1412369835934117
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 64.0,
+    "component": "direct",
+    "parameters": [
+      0.7397191667285637,
+      5.403711927243323,
+      3.6645383658132893
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "flat",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.8238564196392337,
+      4.741583114750266,
+      1.6224814047934666
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "modulated",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.8023670217720944,
+      5.241901889908737,
+      2.591520957740978
+    ],
+    "near_bounds": [
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "model_id": "direct_mean_softl1",
+    "call": "twovoice",
+    "held_distance_m": 128.0,
+    "component": "direct",
+    "parameters": [
+      0.7433219304482022,
+      5.457317077222116,
+      5.99999999999338
+    ],
+    "near_bounds": [
+      false,
+      false,
+      true
+    ]
+  }
+]

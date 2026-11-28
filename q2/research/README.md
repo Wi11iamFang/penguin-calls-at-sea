@@ -31,3 +31,8 @@
 ## 与 sevencheck 的直接对照
 
 [结构、成绩及解释价值](SEVENCHECK_COMPARISON.md)区分原归档分数与相同协议比较；补算入口为 python -m q2.research.compare_sevencheck。结果在results/q2/comparison_sevencheck，不纳入原候选选择或改写冻结采用条件。
+
+
+## 广度回读后的拟合微调与分布检查
+
+[微调结果及信息遗漏](MICRO_REPORT.md)：直接拟合均值与固定稳健损失均未胜原M7；新增原始比较达标份额，解释均值过线与保持稳定性的区别。入口为 python -m q2.research.micro_fit，可选 --raw-dir 读取哈希锁定的Data03—11。没有替换生产模型或将新描述对象称为预测精度提升。

@@ -1,0 +1,15 @@
+{
+  "frozen_four_configurations": [
+    "component_mean_softl1",
+    "component_mean_sse",
+    "direct_mean_softl1",
+    "direct_mean_sse"
+  ],
+  "same_historical_folds": true,
+  "held_responses_excluded": true,
+  "scores_independently_recomputed": true,
+  "passing_share_rows": 189,
+  "descriptive_missing_bounds_verified": true,
+  "original_input_hashes_match": true,
+  "production_model_changed": false
+}
