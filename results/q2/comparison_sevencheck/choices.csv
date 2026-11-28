@@ -1,0 +1,11 @@
+validation,outer_fold,C,inner_brier,candidate
+pair,1,1,0.141476299855,sevencheck_fixed_weights
+pair,2,1,0.133056596624,sevencheck_fixed_weights
+pair,3,0.1,0.134579216993,sevencheck_fixed_weights
+pair,4,0.1,0.145847143724,sevencheck_fixed_weights
+pair,5,1,0.127044051238,sevencheck_fixed_weights
+track,1,1,0.12820961976,sevencheck_fixed_weights
+track,2,0.1,0.140426363909,sevencheck_fixed_weights
+track,3,1,0.143412062199,sevencheck_fixed_weights
+track,4,1,0.126985757419,sevencheck_fixed_weights
+track,5,1,0.138481036536,sevencheck_fixed_weights

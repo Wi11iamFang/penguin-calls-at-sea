@@ -1,0 +1,18 @@
+{
+  "sevencheck_commit": "77bf51fc516bc3f1572694007a6855061c15da22",
+  "comparison": "sevencheck weight rule under this branch baseline/preprocessing/folds, not original whole pipeline",
+  "weights": [
+    0.3333333333333333,
+    0.5,
+    0.16666666666666666
+  ],
+  "eligible_in_original_search": false,
+  "adoption_gate_changed": false,
+  "input_hashes": {
+    "q2\\research\\data\\behavior_inputs.csv": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+    "results\\q2\\fusion\\fitted_parameters.json": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8"
+  },
+  "code_sha256": "c196406fc3edcf03ba5af8b08c3efa3d8cd7821f809770bea1d015278928a479",
+  "bootstrap_draws": 5000,
+  "protocol": "same outer and inner grouped folds; C tuned only on inner Brier"
+}

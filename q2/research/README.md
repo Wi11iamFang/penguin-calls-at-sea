@@ -26,3 +26,8 @@
 ## 本轮结论
 
 [中文结果报告](REPORT.md)：新选择流程未通过主要采用条件，保留当前Q2整合。[独立验收](../../results/q2/functional/validation.json)重算了折外成绩、区间和预处理；事后简单参照独立标记。该结论不依据某一个固定候选最好看的音轨成绩。
+
+
+## 与 sevencheck 的直接对照
+
+[结构、成绩及解释价值](SEVENCHECK_COMPARISON.md)区分原归档分数与相同协议比较；补算入口为 python -m q2.research.compare_sevencheck。结果在results/q2/comparison_sevencheck，不纳入原候选选择或改写冻结采用条件。
