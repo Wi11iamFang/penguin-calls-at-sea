@@ -1,0 +1,4 @@
+time,rows,observed_rows,min_scans,max_scans
+Playback,100,67,14,14
+Post_playback,100,67,12,12
+Pre_playback,100,67,12,12

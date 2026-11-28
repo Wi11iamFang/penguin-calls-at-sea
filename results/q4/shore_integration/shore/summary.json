@@ -1,0 +1,56 @@
+{
+  "version": "q4-shore-evidence-v1",
+  "source_doi": "10.5281/zenodo.23923079",
+  "article_doi": "10.1016/j.scitotenv.2026.182372",
+  "source_hashes": {
+    "DataTable_analysis1.csv": "9dd355a9d5270be156e88b18319fa6f798efc33d70b8900a0b28ea4b851c5d2f",
+    "DataTable_analysis2.csv": "708d90aa1d56a59e39f2b8193cf43592dc627ac0985cafac513f10e07096c303",
+    "DataTable_analysis3.csv": "39319feda43812ee821c7178c05dc24b3d1b1912a0a7f46eb56b63ff01e73bf1"
+  },
+  "license": "CC-BY-4.0",
+  "individuals": 100,
+  "videos": 19,
+  "scored_individuals": 67,
+  "unavailable_budgets": 33,
+  "complete_videos": 18,
+  "score4_individuals": 21,
+  "score4_with_unavailable_budget": 21,
+  "score4_definition": "Raw code retained; its behavioral meaning is pending the source codebook.",
+  "mean_vigilance": {
+    "Pre_playback": 0.1722993827160494,
+    "Playback": 0.6267857142857143,
+    "Post_playback": 0.24621913580246912
+  },
+  "pooled_lost_fraction": 0.5490950738457031,
+  "complete_video_loss_mean": 0.5480440931285593,
+  "pooled_loss_video_interval": [
+    0.4780721065308111,
+    0.6207797662283907
+  ],
+  "bootstrap_draws": 5000,
+  "bootstrap_unit": "complete video, 18 clusters",
+  "bootstrap_seed": 20261130,
+  "missing_completion_loss_bounds": [
+    0.21464325515284535,
+    0.6590158500114559
+  ],
+  "missing_complete_video_weight": 0.21581035923141187,
+  "missing_completion_scope": "19 video means; unavailable individual phase shares independently span [0,1].",
+  "group_total_by_label": {
+    "t0": 100,
+    "t2": 101,
+    "t4": 103,
+    "t6": 99
+  },
+  "no_scan_timestamps": true,
+  "mixture_population": "18 complete-budget videos, each with equal weight; conditioning on observable individual budgets.",
+  "shore_to_sea_scope": "An external time-allocation scenario; sea transfer eta is specified, not estimated.",
+  "label_conflicts": [
+    {
+      "video": "GOPR0895",
+      "noise": "high",
+      "group_table_noise": "medium"
+    }
+  ],
+  "score_table_label_conflicts": []
+}

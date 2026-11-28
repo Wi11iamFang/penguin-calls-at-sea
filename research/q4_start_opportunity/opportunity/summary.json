@@ -1,0 +1,21 @@
+{
+  "target_m": 63.753664529706676,
+  "original_advantage": 0.05227272727272727,
+  "minimum_retention": 0.9565217391304349,
+  "current_retention": 0.9082125603864735,
+  "current_advantage_after_time": 0.047474747474747475,
+  "required_retained_count": 396,
+  "current_retained_count": 376,
+  "maximal_extra_signal_loss_with_full_time": 0.03885267976266714,
+  "loss_ceiling_fidelity": 0.5747328573325924,
+  "frozen_input_sha256": {
+    "results/q4/shore_integration/shore/video_budgets.csv": "862008ecf3af91001ff469ca9fc89db6200e7e6271892e600a271844769181bc",
+    "results/q3/derived_events.csv": "c7915a8e77602b7c25aa26e13e3b8e11119ab9a04908785a27caa383cee10707",
+    "results/q4/shore_integration/shore_boundaries.csv": "66fde695395bcb8acb7995820929de7b2b082462c2c1eac687c3213c6d3c1d1b",
+    "results/q3/conditional_gate_trial/joint_model.json": "91c805649454437aaea32769144b8a82683314d013b1a25d20aec488f6e7d331"
+  },
+  "estimated_new_parameters": 0,
+  "units": "Model scenarios cross 18 video budgets with 23 conditional sea onsets; the 414 cells share observations.",
+  "intervention": "Only the two shortest budgets are hypothetically increased. Other 16 budgets and both empirical distributions fixed.",
+  "transfer": "eta is the specified proportion of the observed shore loss applied to sea opportunity time, not an estimated effect."
+}

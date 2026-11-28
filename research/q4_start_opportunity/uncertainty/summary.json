@@ -1,0 +1,71 @@
+{
+  "version": "q4-start-opportunity-uncertainty-v1",
+  "fixed_comparison": "Complete-video time mixture minus a fixed old pooled 27.0543 s opportunity",
+  "fixed_old_required_retention": 0.9565217391304348,
+  "fixed_uniform_time_s": 27.054295569257814,
+  "point_mixture_retention": 0.9082125603864735,
+  "point_gap_retention_pp": -4.8309178743961345,
+  "point_excess_gap_at_old_boundary_pp": -0.2525252525252525,
+  "gap_excess_95_pp": [
+    -0.8375420875420875,
+    0.18428831970498635
+  ],
+  "shore_videos": 18,
+  "sea_natural_tracks": 28,
+  "sea_tracks_with_approach": 19,
+  "approach_events": 23,
+  "draws": 5000,
+  "seed": 20261201,
+  "zero_approach_draws": 0,
+  "bootstrap_scope": "Independent complete-shore-video and all-natural-track draws; weighted positive-event CDF. Occurrence and frozen old requirement are fixed.",
+  "complete_budget_scope": "67 individuals in 18 videos; 33 unavailable individual budgets and one all-missing video remain outside the time mixture.",
+  "two_short_videos": [
+    {
+      "video": "GOPR0888",
+      "enrolled": 7,
+      "scored": 6,
+      "score4": 0,
+      "remaining_s": 12.442396313364048,
+      "group_t0": 7,
+      "group_t2": 11,
+      "group_t4": 10,
+      "group_t6": 10
+    },
+    {
+      "video": "GOPR0914",
+      "enrolled": 5,
+      "scored": 3,
+      "score4": 2,
+      "remaining_s": 6.635944700460827,
+      "group_t0": 5,
+      "group_t2": 5,
+      "group_t4": 3,
+      "group_t6": 3
+    }
+  ],
+  "two_short_floor_rule": "Other 16 video budgets fixed; raise each of the two initially shortest windows to at least a common floor.",
+  "two_short_floor_full_sea": {
+    "status": "sufficient",
+    "required_common_floor_s": 23.0,
+    "resulting_mixture_retention": 0.9565217391304347,
+    "added_total_seconds": 26.921658986175125
+  },
+  "leave_one_shore_delta_range": [
+    -0.053708439897698246,
+    -0.01790281329923271
+  ],
+  "leave_one_sea_vs_uniform_delta_range": [
+    -0.058080808080807955,
+    -0.036111111111111094
+  ],
+  "leave_one_sea_vs_frozen_gap_range": [
+    -0.05248133509003072,
+    -0.014602547211242767
+  ],
+  "source_sha256": {
+    "q4/data/noise_stony_point/DataTable_analysis1.csv": "9dd355a9d5270be156e88b18319fa6f798efc33d70b8900a0b28ea4b851c5d2f",
+    "q4/data/noise_stony_point/DataTable_analysis2.csv": "708d90aa1d56a59e39f2b8193cf43592dc627ac0985cafac513f10e07096c303",
+    "q4/data/noise_stony_point/DataTable_analysis3.csv": "39319feda43812ee821c7178c05dc24b3d1b1912a0a7f46eb56b63ff01e73bf1",
+    "results/q3/derived_events.csv": "c7915a8e77602b7c25aa26e13e3b8e11119ab9a04908785a27caa383cee10707"
+  }
+}

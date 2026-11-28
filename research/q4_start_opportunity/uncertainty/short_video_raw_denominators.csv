@@ -1,0 +1,13 @@
+video,noise,individual,budget_observed,score,video_remaining_s,Pre_playback_vigilance_scans,Pre_playback_all_scans,Playback_vigilance_scans,Playback_all_scans,Post_playback_vigilance_scans,Post_playback_all_scans
+GOPR0914,low,M100,False,4,6.635944700460827,,,,,,
+GOPR0914,low,M96,True,2,6.635944700460827,0,12,14,14,9,12
+GOPR0914,low,M97,True,-1,6.635944700460827,4,12,13,14,6,12
+GOPR0914,low,M98,True,2,6.635944700460827,1,12,11,14,8,12
+GOPR0914,low,M99,False,4,6.635944700460827,,,,,,
+GOPR0888,high,M14,True,2,12.44239631336405,2,12,10,14,3,12
+GOPR0888,high,M15,True,2,12.44239631336405,3,12,13,14,3,12
+GOPR0888,high,M16,True,3,12.44239631336405,2,12,7,14,1,12
+GOPR0888,high,M17,True,2,12.44239631336405,3,12,13,14,7,12
+GOPR0888,high,M18,True,2,12.44239631336405,0,12,13,14,2,12
+GOPR0888,high,M19,False,2,12.44239631336405,,,,,,
+GOPR0888,high,M20,True,2,12.44239631336405,0,12,13,14,6,12

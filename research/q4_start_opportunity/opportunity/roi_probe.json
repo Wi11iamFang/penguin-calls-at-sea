@@ -1,0 +1,21 @@
+{
+  "target": "flat, commuting, 8 birds, zero baseline, tau=.50, 5pp excess, 60s",
+  "reference": "20% relative signal loss, full time transfer",
+  "point_radius_m": {
+    "base": 37.48633935784226,
+    "signal_half": 49.00558497151439,
+    "time_half": 45.696736424932475
+  },
+  "point_signal_minus_time_m": 3.3088485465819133,
+  "draws": 5000,
+  "valid": 5000,
+  "seed": 20261128,
+  "shore_videos": 18,
+  "sea_tracks": 28,
+  "conditional_difference_percentile_95_m": [
+    -6.49487918435823,
+    10.798079577984701
+  ],
+  "fraction_resamples_signal_recovers_more": 0.7694,
+  "interpretation": "Paired draws reuse the same videos and tracks for both scenarios. Frozen occurrence, M7, criteria and transfer rule. No intervention cost model."
+}
