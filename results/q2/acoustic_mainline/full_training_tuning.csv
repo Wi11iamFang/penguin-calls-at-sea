@@ -1,0 +1,4 @@
+candidate,candidate_order,C,inner_brier,inner_log_loss,n_inner_scored,n_inner_groups,scope,selected
+acoustic,0,0.1,0.0682318004085,0.234810549109,278,139,full_training_C_selection_not_new_outer_validation,True
+acoustic,0,1,0.0697513449799,0.235262584012,278,139,full_training_C_selection_not_new_outer_validation,False
+acoustic,0,10,0.071034006697,0.244675717574,278,139,full_training_C_selection_not_new_outer_validation,False

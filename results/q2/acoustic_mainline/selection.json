@@ -1,0 +1,32 @@
+{
+  "selected_method": "acoustic",
+  "target": "ApproachYesNo == 1",
+  "target_events": 23,
+  "branch": "research/q2-acoustic-approach",
+  "selection_scope": "research_branch_binary_approach_mainline",
+  "decision_basis": "explicit_user_preference_for_acoustically_grounded_structure",
+  "decision_date": "2026-11-28",
+  "predictive_gain_proven": false,
+  "precision_maintenance_status": "uncertain",
+  "validated_run_manifest_sha256": "d0ab0cea849c947c380e93ff40031d94fcc4f6afc6798fd662462301d69fb85f",
+  "validation_decision_sha256": "f940bbafaaa69a662dd1987f33921423f707a2d134dad9d48fe16f891f306b9d",
+  "policy_sha256": "09007e8cf41b95beaefea6dd83135566de37c8eda284505bb20fce29de61e66c",
+  "exported_validation": {
+    "selected_oof_rows": 556,
+    "selected_score_rows": 6,
+    "selected_calibration_rows": 30,
+    "source_numeric_strings_preserved": true,
+    "recomputed_nested_oof": false
+  },
+  "final_C": 0.1,
+  "final_C_selection_metric": "all_stimulus_Brier",
+  "final_fit_scope": "full_training_fit_not_new_external_validation",
+  "fitted_methods": [
+    "acoustic"
+  ],
+  "full_training_tuning_model_fits": 15,
+  "final_model_fits": 1,
+  "main_updated": false,
+  "Q3_joint_replaced": false,
+  "Q4_radius_updated": false
+}

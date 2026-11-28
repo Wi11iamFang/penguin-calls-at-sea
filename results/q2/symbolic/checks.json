@@ -1,0 +1,16 @@
+{
+	"version":"15.0.0 for Microsoft Windows (64-bit) (June 2, 2026)",
+	"checks":{
+		"M7_decreasing":true,
+		"M7_half_height":true,
+		"M7_inverse":true,
+		"arithmetic_envelope_inverse":true,
+		"geometric_envelope_inverse":true,
+		"softmin_envelope_inverse":true,
+		"strict_minimum_boundary":true,
+		"joint_approach_tilt_derivative":true,
+		"joint_other_margin_coupling":true
+	},
+	"all_passed":true,
+	"scope":"Three groups of symbolic identities under explicit assumptions; no statistical or biological validation"
+}

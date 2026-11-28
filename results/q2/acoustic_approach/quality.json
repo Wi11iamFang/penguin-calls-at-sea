@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "base_commit": "281906ab210b63372e123b65551615c4823674bf",
+  "branch": "research/q2-acoustic-approach",
+  "protocol_commits": [
+    "15bfd07",
+    "4093e9d"
+  ],
+  "target": "ApproachYesNo == 1",
+  "events": 23,
+  "natural_events": 23,
+  "control_events": 0,
+  "primary_evaluation": "natural_stimuli_brier",
+  "unit_tests_passed": 97,
+  "protected_existing_files_byte_identical": 818,
+  "new_markdown_local_links_checked": 11,
+  "scientific_verification_sha256": "34b3c00cd2907e6b0521535dd65ea08bc9433ce9eb1be7360667f5495f606533",
+  "changed_production_model": false,
+  "Q3_joint_replacement_tested": false,
+  "Q4_radius_updated": false,
+  "changed_main": false
+}

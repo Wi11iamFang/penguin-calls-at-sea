@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "base_main": "31518b4023bcf8d43eb28289415b977f129231f4",
+  "source_q2": "d5e97e1b9d6a92b4c9abd6194a9ad23b59cd5767",
+  "backup_ref": "backup/main-before-q2-adoption-31518b4",
+  "protected_source_files_byte_identical": 868,
+  "authorized_document_updates": [
+    "readme.md",
+    "research_plan.md",
+    "q2/README.md",
+    "q2/research/ACOUSTIC_APPROACH_REPORT.md",
+    "q2/research/Q3_ACOUSTIC_HANDOFF.md",
+    "results/q2/acoustic_approach/README.md",
+    "results/q2/acoustic_mainline/README.md"
+  ],
+  "root_readme_outside_q2_byte_identical": true,
+  "research_plan_outside_q2_byte_identical": true,
+  "Q1_Q3_code_and_results_unchanged": true,
+  "scientific_manifest_sets_verified": [
+    "structure_decision/structure",
+    "structure_decision/decision",
+    "acoustic_approach",
+    "acoustic_mainline"
+  ],
+  "q3_probability_rows": 480,
+  "q3_normalization_max_error": 7.771561172376096e-16,
+  "q3_approach_marginal_max_error": 3.3306690738754696e-16,
+  "q3_primary_time_terminal_rows": 108,
+  "q3_time_terminal_max_error": 4.879985304739876e-13,
+  "unit_tests_passed": 105,
+  "symbolic_groups": 3,
+  "symbolic_checks_passed": 9,
+  "local_markdown_links_checked": 194,
+  "new_model_search_run": false,
+  "Q3_joint_refit_run": false,
+  "symbolic_script_sha256": "c695c3f0e8d7fa712ed0815d90b93f40f76a11a2e332db3e05d3db9df5ce327d",
+  "scope": "Repository adoption and paper narrative integration; preserve historical statistical evidence and Q3 architecture",
+  "expected_merge_parents": [
+    "31518b4023bcf8d43eb28289415b977f129231f4",
+    "d5e97e1b9d6a92b4c9abd6194a9ad23b59cd5767"
+  ],
+  "revert_target_rule": "The published Q2 adoption merge with first parent=base_main and second parent=source_q2; never infer from the latest merge alone."
+}

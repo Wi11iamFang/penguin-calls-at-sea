@@ -1,0 +1,22 @@
+{
+  "backend": "Python/matplotlib",
+  "single_panel_figures": true,
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "png_dpi": 600,
+  "width_mm": 180,
+  "script_sha256": "453c6132cf28784b28bf5ab34c8905f687b6b97896246fe2289b4c856cc85f5e",
+  "input_sha256": {
+    "structure/paired_differences.csv": "0da321a3b7f5910ed5ee658bd25d70c6142931c8cb942036d0f8ff97c5e57cce",
+    "frozen_M7_parameters": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8"
+  },
+  "uncertainty_scope": "95% cluster-composition range of fixed OOF differences; no refitting",
+  "requirement_scope": "conditional inversion of three existing equal-weight rules, tau=.70; not animal recognition",
+  "source_rows": {
+    "compression_effect": 4,
+    "envelope_requirement": 408
+  }
+}

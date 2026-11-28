@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "base_main": "31518b4023bcf8d43eb28289415b977f129231f4",
+  "branch": "research/q2-structure-decision",
+  "protocol_commit": "99c9363",
+  "existing_files_byte_identical": 756,
+  "unit_tests_passed": 88,
+  "new_markdown_local_links_checked": 18,
+  "scientific_verification_sha256": "d947357949b022ca186327616db554fe35d2ae28fa2cbee31f8ecaa4d30e375c",
+  "figures": {
+    "count": 2,
+    "pdf_minimum_font_pt": 7,
+    "collision_failures": 0,
+    "collision_warnings": 0,
+    "source_failures": 0,
+    "accepted_source_warning": "No TIFF; the internal export contract requires PDF/SVG and a 600-dpi PNG preview."
+  },
+  "changed_production_model": false,
+  "changed_main": false,
+  "scheme_3_run": false
+}

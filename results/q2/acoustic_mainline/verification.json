@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "policy_and_original_evidence_locked": true,
+  "selected_exports": {
+    "selected_oof_rows": 556,
+    "selected_score_rows": 6,
+    "selected_calibration_rows": 30,
+    "source_values_preserved_as_csv_strings": true,
+    "historical_predictive_gain_proven": false,
+    "historical_precision_maintenance_status": "uncertain"
+  },
+  "selected_only_training_records_verified": true,
+  "full_training_C_selection": {
+    "selected_method": "acoustic",
+    "grouped_C_validation_fits_replayed": 15,
+    "C_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "maximum_C_validation_prediction_difference": 4.990730051446235e-13,
+    "hyperparameter_selection_scope": "full-data five-fold grouped tuning; not new independent performance"
+  },
+  "final_model": {
+    "selected_C": 0.1,
+    "behavior_coefficient_count_including_intercept": 12,
+    "train_scaler_independently_verified": true,
+    "final_fit_independently_replayed": true,
+    "final_fit_prediction_replay_absolute_tolerance": 1e-08,
+    "maximum_final_fit_prediction_difference": 4.98434626905464e-13
+  },
+  "production_and_history_protection": {
+    "unchanged_files": 853,
+    "allowed_document_changes": [
+      "q2/research/ACOUSTIC_APPROACH_REPORT.md",
+      "results/q2/acoustic_approach/README.md"
+    ],
+    "allowed_document_comparison_base_commit": "b011edf452f73aa277f201031e709dec761b2e89",
+    "all_numerical_inputs_outputs_and_q3_preserved": true
+  },
+  "main_compatibility_record": {
+    "record_sha256": "4c159a81503dc8bacd58f72d9cf955844a14bc4bd6e126aeed5b19d7278554d7",
+    "checked_main_commit": "31518b4023bcf8d43eb28289415b977f129231f4",
+    "core_main_blob_identities_verified": 8,
+    "current_Q3_approach_nodes_replayed": 480,
+    "standalone_binary_does_not_replace_joint_marginal": true
+  },
+  "validator_sha256": "380d2d68cde6e46dd547314140632ed5c61fd9ea94090e99e7ca6be40643ca35",
+  "scope": "user-selected research-branch model; original held-out evidence unchanged; 15 tuning fits plus final fit independently replayed, no new generalization or predictive-gain claim"
+}

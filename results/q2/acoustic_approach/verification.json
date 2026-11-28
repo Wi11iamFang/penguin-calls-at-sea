@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "target": "ApproachYesNo == 1",
+  "events": 23,
+  "natural_events": 23,
+  "control_events": 0,
+  "validations": [
+    {
+      "validation": "pair",
+      "oof_rows": 278,
+      "events": 23,
+      "inner_models_replayed": 240,
+      "inner_score_tolerance": 1e-08,
+      "train_only_rate_baselines_verified": true,
+      "train_only_scaling_verified": 20
+    },
+    {
+      "validation": "track",
+      "oof_rows": 278,
+      "events": 23,
+      "inner_models_replayed": 240,
+      "inner_score_tolerance": 1e-08,
+      "train_only_rate_baselines_verified": true,
+      "train_only_scaling_verified": 20
+    }
+  ],
+  "decision": {
+    "clear_exploratory_gain": false,
+    "precision_maintenance_satisfied": false,
+    "primary_natural_voice_contrasts": {
+      "pair": {
+        "difference": -0.00166530169939,
+        "lower": -0.00448647985124,
+        "upper": 0.0010726670811,
+        "log_loss_difference": -0.0109971742099,
+        "acoustic_minus_type_rate_brier": -0.00224503868879
+      },
+      "track": {
+        "difference": 0.000403618518082,
+        "lower": -0.00299743424281,
+        "upper": 0.00374793170216,
+        "log_loss_difference": -0.00485871664268,
+        "acoustic_minus_type_rate_brier": 0.00598961846814
+      }
+    },
+    "clear_gain_status": "not_satisfied",
+    "precision_maintenance_status": "uncertain"
+  },
+  "average_precision_zero_positive_is_undefined": true,
+  "protected_files_unchanged": 818,
+  "validator_sha256": "e95005493bf2bbfdf3093bdf1f8e7b0d5ffe26a1c1b45eb39197896f6b00460d",
+  "scope": "Independent nested replay, train-only priors and proper scoring; fixed-OOF uncertainty, not new-sample confirmation or an old vocal-target replay"
+}

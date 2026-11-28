@@ -1,0 +1,146 @@
+{
+  "target": "ApproachYesNo == 1",
+  "total_events": 23,
+  "primary_scoring_subset": "natural",
+  "clear_gain_status": "not_satisfied",
+  "clear_exploratory_gain": false,
+  "clear_gain_criteria": {
+    "both_validation_schemes_available": true,
+    "pair_natural_brier_gain_at_least_margin": false,
+    "pair_natural_brier_interval_upper_below_zero": false,
+    "track_natural_brier_improves": false,
+    "both_natural_log_losses_not_worse": true,
+    "both_natural_briers_not_above_type_rate": false
+  },
+  "precision_maintenance_status": "uncertain",
+  "precision_maintenance_satisfied": false,
+  "practical_brier_gain": 0.002,
+  "practical_brier_tolerance": 0.002,
+  "checks": [
+    {
+      "validation": "pair",
+      "subset": "natural",
+      "brier_difference": -0.0016653016993933912,
+      "brier_lower": -0.004486479851238764,
+      "brier_upper": 0.0010726670811000048,
+      "log_loss_difference": -0.01099717420985561,
+      "brier_vs_type_rate": -0.0022450386887918517,
+      "brier_point_above_tolerance": false,
+      "log_loss_worse": false
+    },
+    {
+      "validation": "track",
+      "subset": "natural",
+      "brier_difference": 0.0004036185180819339,
+      "brier_lower": -0.00299743424281281,
+      "brier_upper": 0.003747931702159576,
+      "log_loss_difference": -0.004858716642679722,
+      "brier_vs_type_rate": 0.005989618468138302,
+      "brier_point_above_tolerance": false,
+      "log_loss_worse": false
+    }
+  ],
+  "secondary_natural_contrasts": [
+    {
+      "validation": "pair",
+      "reference": "free",
+      "metric": "brier",
+      "difference": -0.0021716775560202393,
+      "lower": -0.007784968578240886,
+      "upper": 0.0038075254634144435
+    },
+    {
+      "validation": "pair",
+      "reference": "free",
+      "metric": "log_loss",
+      "difference": -0.007673586055765094,
+      "lower": -0.026591257131271407,
+      "upper": 0.011808423965463565
+    },
+    {
+      "validation": "pair",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": -0.003504520465635562,
+      "lower": -0.006972144366187782,
+      "upper": -0.0002896434158883704
+    },
+    {
+      "validation": "pair",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": -0.021624577993981594,
+      "lower": -0.044936004498977854,
+      "upper": -0.0033304631422906286
+    },
+    {
+      "validation": "pair",
+      "reference": "global_rate",
+      "metric": "brier",
+      "difference": -0.008701317798820888,
+      "lower": -0.025948335889368363,
+      "upper": 0.0073629922208345595
+    },
+    {
+      "validation": "pair",
+      "reference": "global_rate",
+      "metric": "log_loss",
+      "difference": -0.0342091186786644,
+      "lower": -0.09983016639490305,
+      "upper": 0.02755590234462396
+    },
+    {
+      "validation": "track",
+      "reference": "free",
+      "metric": "brier",
+      "difference": -0.012204000497237523,
+      "lower": -0.025109487844118945,
+      "upper": -0.0009706033512246401
+    },
+    {
+      "validation": "track",
+      "reference": "free",
+      "metric": "log_loss",
+      "difference": -0.03348717618218824,
+      "lower": -0.0666733703048151,
+      "upper": -0.003107907159817071
+    },
+    {
+      "validation": "track",
+      "reference": "quadratic",
+      "metric": "brier",
+      "difference": -0.004633934767199154,
+      "lower": -0.009172212622761402,
+      "upper": -0.0005382890144090222
+    },
+    {
+      "validation": "track",
+      "reference": "quadratic",
+      "metric": "log_loss",
+      "difference": -0.02262408625205342,
+      "lower": -0.049221487771235084,
+      "upper": -5.336817333200457e-05
+    },
+    {
+      "validation": "track",
+      "reference": "global_rate",
+      "metric": "brier",
+      "difference": 0.0005251082001366984,
+      "lower": -0.01714558078166836,
+      "upper": 0.018537442707773497
+    },
+    {
+      "validation": "track",
+      "reference": "global_rate",
+      "metric": "log_loss",
+      "difference": -0.01915204690870344,
+      "lower": -0.08374534654684103,
+      "upper": 0.03911190616137921
+    }
+  ],
+  "unconditional_adoption_recommended": false,
+  "changed_production_model": false,
+  "Q3_joint_replacement_tested": false,
+  "old_net_vocal_conclusion_changed": false,
+  "scope": "exploratory binary approach prediction on previously examined Data02; no joint-model, causal or auditory calibration claim"
+}
