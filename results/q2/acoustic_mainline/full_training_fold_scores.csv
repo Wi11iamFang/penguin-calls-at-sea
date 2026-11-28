@@ -1,0 +1,16 @@
+candidate,C,fold,n_train,n_validation,events_train,events_validation,train_groups,validation_groups,brier,log_loss,scope
+acoustic,0.1,1,222,56,18,5,111,28,0.0732472038673,0.249361544422,full_training_C_selection_not_new_outer_validation
+acoustic,0.1,2,222,56,19,4,111,28,0.0532875499145,0.18536967914,full_training_C_selection_not_new_outer_validation
+acoustic,0.1,3,222,56,18,5,111,28,0.0738797765736,0.23525601933,full_training_C_selection_not_new_outer_validation
+acoustic,0.1,4,222,56,18,5,111,28,0.0674462419124,0.225242781686,full_training_C_selection_not_new_outer_validation
+acoustic,0.1,5,224,54,19,4,112,27,0.0734858753069,0.280452801408,full_training_C_selection_not_new_outer_validation
+acoustic,1,1,222,56,18,5,111,28,0.0761531123434,0.257232486378,full_training_C_selection_not_new_outer_validation
+acoustic,1,2,222,56,19,4,111,28,0.0525836813486,0.174858538427,full_training_C_selection_not_new_outer_validation
+acoustic,1,3,222,56,18,5,111,28,0.0752957217415,0.230381410234,full_training_C_selection_not_new_outer_validation
+acoustic,1,4,222,56,18,5,111,28,0.0657975723921,0.211985030252,full_training_C_selection_not_new_outer_validation
+acoustic,1,5,224,54,19,4,112,27,0.079266462707,0.304321857392,full_training_C_selection_not_new_outer_validation
+acoustic,10,1,222,56,18,5,111,28,0.0816437215954,0.307295286735,full_training_C_selection_not_new_outer_validation
+acoustic,10,2,222,56,19,4,111,28,0.052217008431,0.172297940377,full_training_C_selection_not_new_outer_validation
+acoustic,10,3,222,56,18,5,111,28,0.0756429985929,0.230529189472,full_training_C_selection_not_new_outer_validation
+acoustic,10,4,222,56,18,5,111,28,0.0652804188457,0.208291784049,full_training_C_selection_not_new_outer_validation
+acoustic,10,5,224,54,19,4,112,27,0.0807322519209,0.307197300927,full_training_C_selection_not_new_outer_validation

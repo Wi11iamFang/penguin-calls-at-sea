@@ -1,5 +1,7 @@
 # 声学替代的接近预测探索
 
+当前研究分支已按用户选择将声学 `acoustic` 提升为接近预测主线，采用声明与原验证结论分开记录。默认主线入口为 `python -m q2.research.approach_mainline`，导出到[独立主线目录](../acoustic_mainline/README.md)；本目录继续保留原四候选与两个率参照的验证证据，不改写评分。
+
 本目录检验冻结声学结构在 `ApproachYesNo` 接近事件上的预测作用。先读[用户报告](../../../q2/research/ACOUSTIC_APPROACH_REPORT.md)，方法边界与成功标准见[计算前约定](../../../q2/research/ACOUSTIC_APPROACH_PROTOCOL.md)，数值与来源检查见[独立验收](verification.json)。
 
 四个结构候选与两个训练内概率参照使用相同留出行。`pair`、`track` 分别记录整实验对、整自然音轨的折外预测、训练内调参、系数、评分与成簇差值；汇总文件保留自然声、海浪和全部刺激三个对象。

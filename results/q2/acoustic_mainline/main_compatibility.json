@@ -1,0 +1,69 @@
+{
+  "main_commit": "31518b4023bcf8d43eb28289415b977f129231f4",
+  "previous_main": "62c253fe7744a52e1370f15d1f5cda46281a1689",
+  "core_files": [
+    {
+      "path": "q3/joint.py",
+      "same_blob": true,
+      "blob_sha": "430c7a302bdcbeafc92c966924045bcfbbecac7a"
+    },
+    {
+      "path": "q3/audit.py",
+      "same_blob": true,
+      "blob_sha": "ce50e54449130d09a6c82f07aa970601feaa5c19"
+    },
+    {
+      "path": "q3/shared_latency.py",
+      "same_blob": true,
+      "blob_sha": "4f274f2c6efa7c0e9125b1366c28d0d5d331af99"
+    },
+    {
+      "path": "q3/validate.py",
+      "same_blob": true,
+      "blob_sha": "de1881369674c2b3f4c6e783189769bc2328285f"
+    },
+    {
+      "path": "q3/time_intensity.py",
+      "same_blob": true,
+      "blob_sha": "7cdd96e241f9c6aabb5f144ac7f434c2b803229b"
+    },
+    {
+      "path": "q3/report.py",
+      "same_blob": true,
+      "blob_sha": "98768daa1c7c9425f8c6051f7cdf2746006e9b2a"
+    },
+    {
+      "path": "results/q3/joint_model.json",
+      "same_blob": true,
+      "blob_sha": "79191769b59c13736337fd09bd638d45fd882caf"
+    },
+    {
+      "path": "results/q3/q4_conditional_probabilities.csv",
+      "same_blob": true,
+      "blob_sha": "eac5d88e1ebe269040f7cc237924682cda3f6aba"
+    }
+  ],
+  "q4_rows": 480,
+  "approach_marginal_max_error": 3.3306690738754696e-16,
+  "passed": true,
+  "source_data_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "binary_and_joint_approach_definition": "ApproachYesNo == 1",
+  "approach_events": 23,
+  "branch_already_contains_checked_main": true,
+  "joint_probability_sum_max_error": 7.771561172376096e-16,
+  "time_terminal_rows": 108,
+  "time_scope": "three primary behaviors; secondary any clock excluded",
+  "shared_time_joint_p60_max_error": 4.879985304739876e-13,
+  "stored_time_p60_joint_p60_max_error": 4.879985304739876e-13,
+  "q3_code_changed_by_adoption": false,
+  "main_updated": false,
+  "joint_model_replaced": false,
+  "future_integration_requires": [
+    "joint refit with explicit acoustic role",
+    "eight-state and marginal consistency",
+    "fold-specific occurrence/time/Q4 regeneration",
+    "replace or reject log-distance-linear threshold root assumption"
+  ],
+  "current_probability_interface_compatible": true,
+  "standalone_binary_probability_is_not_a_joint_marginal": true
+}

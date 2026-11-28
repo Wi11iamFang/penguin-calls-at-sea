@@ -1,0 +1,94 @@
+{
+  "version": "q2-acoustic-approach-final-v1",
+  "selected_method": "acoustic",
+  "target": "ApproachYesNo == 1",
+  "C": 0.1,
+  "scaler_mean": [
+    0.17266187050359713,
+    0.11870503597122302,
+    0.20863309352517986,
+    0.2733812949640288,
+    0.2589928057553957,
+    0.1366906474820144,
+    0.12949640287769784,
+    0.3082053844473454,
+    -0.17835808448657892,
+    0.0928119599781476,
+    0.3254135763387289
+  ],
+  "scaler_scale": [
+    0.3779546916996747,
+    0.3234411080958845,
+    0.4063315466602284,
+    0.44569492091319535,
+    0.4380816502917505,
+    0.3435204715485848,
+    0.3357485435849794,
+    0.6486903122543949,
+    1.061825420762792,
+    0.35618198310653415,
+    0.33741110161383703
+  ],
+  "model_coefficients": [
+    0.062020348762715366,
+    0.32089582640500575,
+    0.30500797427686405,
+    0.005944764098455301,
+    -0.053444004423682474,
+    0.24703092243414398,
+    0.10299093181088281,
+    -0.1966747799312488,
+    -0.1735902685320141,
+    0.025436719679325263,
+    0.6187861702743526
+  ],
+  "intercept": -2.9834967170339284,
+  "iterations": 18,
+  "extra_coefficient_standardized": 0.6187861702743526,
+  "extra_coefficient_unscaled": 1.8339235647988428,
+  "residualizer": null,
+  "feature_names": [
+    "flat",
+    "mod",
+    "tv",
+    "searching",
+    "after",
+    "natural_searching",
+    "natural_after",
+    "log_distance_50",
+    "log_group_size_8",
+    "log1p_before_calls",
+    "frozen_M7_equal_mean"
+  ],
+  "feature_count": 11,
+  "behavior_coefficient_count_including_intercept": 12,
+  "residualization": "none",
+  "frozen_M7": {
+    "sha256": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+    "model_id": "M7",
+    "curve_count": 9,
+    "parameter_count": 27,
+    "support_m": [
+      4,
+      256
+    ]
+  },
+  "policy_sha256": "09007e8cf41b95beaefea6dd83135566de37c8eda284505bb20fce29de61e66c",
+  "training_rows": 278,
+  "training_events": 23,
+  "fit_scope": "full_training_fit_not_out_of_sample_evaluation",
+  "C_selection_scope": "full_training_C_selection_not_new_outer_validation",
+  "acoustic_input_domain_m": [
+    4,
+    256
+  ],
+  "behavior_training_global_distance_m": [
+    5.0,
+    200.0
+  ],
+  "behavior_support_note": "Valid M7 inputs do not imply joint behavioral observation support; downstream Q3 must retain call-type, context and group-size support flags.",
+  "raw_control_acoustic_input": 0.0,
+  "predictive_gain_proven": false,
+  "Q3_joint_replaced": false,
+  "Q4_radius_updated": false
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "branch": "research/q2-acoustic-approach",
+  "selected_mainline": "acoustic",
+  "selection_basis": "explicit_user_preference_not_proven_predictive_superiority",
+  "checked_remote_main": "31518b4023bcf8d43eb28289415b977f129231f4",
+  "unit_tests_passed": 105,
+  "protected_existing_files_byte_identical": 853,
+  "authorized_document_updates": [
+    "q2/research/ACOUSTIC_APPROACH_REPORT.md",
+    "results/q2/acoustic_approach/README.md"
+  ],
+  "local_markdown_links_checked": 31,
+  "validated_OOF_and_scores_preserved": true,
+  "C": 0.1,
+  "main_updated": false,
+  "Q3_code_changed": false,
+  "verification_sha256": "2e7daec256e75b55537d52cac683e6f67fce9206076d0d713c12764af9b40d96",
+  "compatibility_sha256": "4c159a81503dc8bacd58f72d9cf955844a14bc4bd6e126aeed5b19d7278554d7"
+}
