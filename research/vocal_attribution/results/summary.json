@@ -1,0 +1,66 @@
+{
+  "version": "vocal-attribution-fixed-predictions-v1",
+  "refitted": false,
+  "formal_labels_changed": false,
+  "rows": 278,
+  "pairs": 139,
+  "natural_tracks": 28,
+  "official_events": {
+    "heads": 68,
+    "vocal_any": 85,
+    "approach_flag": 23
+  },
+  "alternate_definitions_not_used": {
+    "vocal_original": 81,
+    "approach_nonempty_time": 28
+  },
+  "natural_vocal_events": 78,
+  "control_vocal_events": 7,
+  "natural_rows_with_definite_different_type": 65,
+  "candidate_csv_lines": [
+    25,
+    58,
+    72,
+    79,
+    87,
+    108,
+    136,
+    152,
+    166,
+    194,
+    214,
+    227,
+    239
+  ],
+  "assignments_per_validation": 8192,
+  "assignment_bit_encoding": "b-prefixed 13 bits in candidate_csv_lines order; 1 changes that hypothetical V label to 0. The prefix preserves leading zeroes in CSV readers.",
+  "modflat_rule": "Not treated as a definite different type or assigned to flat/mod; it remains ambiguous in this conservative screen.",
+  "candidate_meaning": "Hypothetical susceptibility to a pure assigned-playback-copy explanation; not evidence of actual source misattribution.",
+  "mechanism_scope": "Only 13 natural V=1 labels may change to V=0. Controls, H, A, predictions, folds and clocks stay frozen.",
+  "vr_count_mismatch_csv_lines": [
+    62,
+    128,
+    198
+  ],
+  "paired_distance_mismatches": 90,
+  "paired_group_size_mismatches": 2,
+  "paired_bounds_interpretation": "Conditional descriptive bounds under this single mechanism, not confidence intervals or a causal effect.",
+  "score_interpretation": "NLL(selected gate)-NLL(original joint), equal weight per one of 278 recording rows; negative favors gate. Assignments are possibilities, not posterior draws.",
+  "selection_limit": "Frozen OOF models were chosen during prior exploration on this dataset; this is not independent model-selection validation or refitting under corrected labels.",
+  "q4_scope": {
+    "Context": "commuting",
+    "goal": "contact",
+    "contact_weight": 1,
+    "signal_loss": 0,
+    "tau": 0.5,
+    "kappa": 0.05,
+    "available_time_s": 60,
+    "Npenguins": 8,
+    "VocalNcallsBefore": 0,
+    "bisection_steps": 18
+  },
+  "q4_error_interpretation": "Worst constant downward differential bias in natural-minus-control 60-second contact probability, over the entire original supported near-continuous range. This is a sensitivity budget, not an estimated false-positive rate.",
+  "q4_point_share_interpretation": "Point-only hypothetical natural false-source share with the control fixed; not a universal contamination estimate. Preserve signal_pass, including false for flat at 100 m.",
+  "continuous_minimum_method": "18-step cutoff bisection; each step uses Q4 certified threshold-root isolation and complete near-continuous pass-set checks, not a distance grid or endpoint-only minimum.",
+  "sample_video_used_as_training_data": false
+}

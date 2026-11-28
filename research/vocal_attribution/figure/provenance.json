@@ -1,0 +1,103 @@
+{
+  "version": "vocal-attribution-figure-sources-v1",
+  "attribution": "Thiebault et al. (2026), Supplementary 2, African penguins sea-surface vocalisations and playback experiment at sea",
+  "dataset_doi": "10.5281/zenodo.21376649",
+  "dataset_url": "https://zenodo.org/records/21376649",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_video": {
+    "file_name": "Supplementary2_Video_recordings_of_a_playback_experiment.mp4",
+    "url": "https://zenodo.org/records/21376649/files/Supplementary2_Video_recordings_of_a_playback_experiment.mp4?download=1",
+    "sha256": "77a3450fa8070503035f50002913716270526de7c309bb4b486c166609192586",
+    "duration_seconds": 44.92797916666667
+  },
+  "source_frame": {
+    "frame_index_zero_based": 267,
+    "pts": 267000,
+    "time_base": [
+      1,
+      30000
+    ],
+    "time_seconds": 8.9,
+    "resolution_px": [
+      1920,
+      1080
+    ],
+    "decoded_png_sha256": "6bfd4703354d6c2a6d35eb56e4ab81c9b6dc0d3e282f6904ce589f79d3b2527f",
+    "decoder": "avcodec 58.91.100 / avformat 58.45.100 sequential software decode",
+    "included": false
+  },
+  "full_source_pcm": {
+    "sha256": "0507bbf9ed89b5aa3ba160f10036228a47b1b9a64aa8aae125707f3f443949cf",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "bits_per_sample": 16,
+    "sample_frames": 2156544,
+    "decoder": "Windows MediaTranscoder via Windows PowerShell 5.1 WinRT",
+    "included": false
+  },
+  "inputs": {
+    "assets/pcm_context_411776_452224.wav": {
+      "sha256": "762895846a9b393a3e4da726af5b29bd5adcae587793704aef9b15af037c8719",
+      "pcm_bytes_sha256": "43b9d0d917ad55d13cf71a5f79b5577bc093574974b743cb09d11afced20a3da",
+      "parent_frame_start_inclusive": 411776,
+      "parent_frame_end_exclusive": 452224,
+      "start_seconds": 8.578666666666667,
+      "end_seconds": 9.421333333333333,
+      "sample_frames": 40448,
+      "context_each_side_frames": 1024,
+      "display_start_seconds": 8.6,
+      "display_end_seconds": 9.4,
+      "transform": "Exact interleaved PCM slice; no resampling, fading, gain changes, denoising or event alignment"
+    },
+    "assets/frame_267_water_roi.png": {
+      "sha256": "d40e17cc1acf780ac0e2f29794b22772b7ea9fadf82a708bd79b5f986e454b43",
+      "crop_half_open_ltrb_px": [
+        710,
+        432,
+        1172,
+        648
+      ],
+      "resolution_px": [
+        462,
+        216
+      ],
+      "pixel_match_to_source_crop_verified": true,
+      "transform": "Integer pixel crop outside text overlay; no inpainting, stabilization, sharpening or intensity changes"
+    }
+  },
+  "spectrum": {
+    "window": "hann",
+    "nperseg": 1024,
+    "noverlap": 896,
+    "nfft": 1024,
+    "detrend": false,
+    "scaling": "density",
+    "mode": "psd",
+    "channel_aggregation": "Arithmetic average of separate-channel PSDs",
+    "float_scale_divisor": 32768,
+    "positive_floor_before_log10": 1e-16,
+    "frequency_bin_hz": 46.875,
+    "display_frequency_khz": [
+      0,
+      3
+    ],
+    "calculated_frequency_upper_hz": 3050,
+    "display_db_limits": [
+      -120,
+      -30
+    ],
+    "units": "dB re 1 FS^2/Hz; not dB SPL"
+  },
+  "alignment": {
+    "timeline": "Original container time, no applied shift",
+    "independent_physical_av_sync_calibration": false
+  },
+  "interpretation": "Existing weak harmonic candidate only; no new event, species or source attribution labels",
+  "reviewed_original": {
+    "spectrum_csv_sha256": "3084c7c79ea0cf85b3da1577bac418768cd1b625344841c3294e861b0dd594e8",
+    "pdf_sha256": "40a0061cdfc675b24c96d2a8d438b0c8388dcd2c461aa54c0b722cbd8266f85a",
+    "png_sha256": "bc683cb25a1762c57147dc1796ab02c800fdcc59d66dadd6d9025e517eb9d59a",
+    "svg_sha256": "5fbb8d28d66a14d67e6b9ec2984cc9bad1266b035af4f2e5d9dd14b49b8db52b"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "checked_on": "2026-11-29",
+  "remote_references": [
+    {
+      "title": "Contact and recruit – the importance of acoustic communication in the foraging strategy of a flightless seabird",
+      "url": "https://ore.eu/article/view/1538",
+      "doi": "10.12688/openreseurope.24618.1",
+      "version": "Published Manuscript Under Review 1.0",
+      "section_for_design": "Methods / Playback experiment",
+      "scope": "Original research context; archive counts below refer to actual table identifiers."
+    },
+    {
+      "title": "African penguins sea-surface vocalisations and playback experiment at sea.",
+      "url": "https://zenodo.org/records/21376649",
+      "doi": "10.5281/zenodo.21376649",
+      "version": "v1",
+      "scope": "Published file names and MD5 checksums for all 20 source files."
+    },
+    {
+      "title": "System.DateAcquired",
+      "url": "https://learn.microsoft.com/en-us/windows/win32/properties/props-system-dateacquired",
+      "scope": "Definition of the acquisition-date property; not confirmation of recording date."
+    }
+  ],
+  "published_download_links": [
+    {
+      "file": "Supplementary2_Video_recordings_of_a_playback_experiment.mp4",
+      "url": "https://zenodo.org/records/21376649/files/Supplementary2_Video_recordings_of_a_playback_experiment.mp4?download=1"
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_flat.wav",
+      "url": "https://zenodo.org/records/21376649/files/Supplementary5_Audio_recordings_of_African_penguins%E2%80%99_sea-surfacecalls_flat.wav?download=1"
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_modulated.wav",
+      "url": "https://zenodo.org/records/21376649/files/Supplementary5_Audio_recordings_of_African_penguins%E2%80%99_sea-surfacecalls_modulated.wav?download=1"
+    },
+    {
+      "file": "Supplementary4_Signaldegradationestimation.pdf",
+      "url": "https://zenodo.org/records/21376649/files/Supplementary4_Signaldegradationestimation.pdf?download=1"
+    }
+  ],
+  "download_link_check_scope": "Link destinations were read from the published v1 record. Binary downloads were not repeated; source bytes were checked against its listed MD5 values.",
+  "local_references": [
+    {
+      "file": "Code1_AfricanPenguins_playbacks_analyses.R",
+      "line": 16,
+      "line_sha256": "c49d1a2e109b72eade39a33270f4d2c3948bff384e53300ac49136094fa708d4",
+      "purpose": "Original script reports 139 expID experiments."
+    },
+    {
+      "file": "Code1_AfricanPenguins_playbacks_analyses.R",
+      "line": 24,
+      "line_sha256": "e519b9df5d90683ce8379887a5116c5319fb0ed787a9da5ffda24302a3a3f3dd",
+      "purpose": "Original code comment reports 11 flat, 10 tv, 7 mod table track identifiers."
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 14,
+      "line_sha256": "e53206e028293119a4afd35aacae9454891918568aa81263933764daf720ae9e",
+      "purpose": "Distance vectors repeat each distance 300 times before stacking."
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 20,
+      "line_sha256": "129e2aed27d47af757337d22468c6771f6d9b0012e7ea963004ce308965cac97",
+      "purpose": "Original script removes missing rows from the stacked flat spectrogram table."
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 22,
+      "line_sha256": "e358cfe65c173e1c09ed401c82d7e6443caae6830071d6b2133d91fcc5003e1e",
+      "purpose": "Original script computes distance-wise means with missing values omitted."
+    },
+    {
+      "file": "Supplementary3_Modelling_analyses_on_playback_experiments.pdf",
+      "pages": [
+        4,
+        8
+      ],
+      "purpose": "Model summaries list 29 CallType:PlaybackTrack levels and 139 expID levels."
+    },
+    {
+      "file": "Supplementary4_Signal_degradation_estimation.pdf",
+      "pages": [
+        1
+      ],
+      "purpose": "Caption identifies three correlation representations and effective distance-wise N of 190 to 300."
+    }
+  ]
+}

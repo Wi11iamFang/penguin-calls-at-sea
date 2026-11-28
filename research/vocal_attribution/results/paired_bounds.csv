@@ -1,0 +1,6 @@
+﻿group,n_pairs,recorded_natural_vocal,different_type_natural_vocal,control_vocal,lower_excess,upper_excess
+all,139,78,65,7,0.41726618705,0.510791366906
+same_distance,49,31,27,2,0.510204081633,0.591836734694
+flat,48,26,18,2,0.333333333333,0.5
+mod,33,16,13,1,0.363636363636,0.454545454545
+tv,58,36,34,4,0.51724137931,0.551724137931

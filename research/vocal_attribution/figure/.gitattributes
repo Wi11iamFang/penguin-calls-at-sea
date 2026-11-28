@@ -1,0 +1,8 @@
+*.wav binary
+*.png binary
+*.pdf binary
+*.gz binary
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.svg text eol=lf

@@ -1,0 +1,240 @@
+{
+  "method": "全片12张0.5秒视觉接触表、四个0.1秒ROI窗口全部12页（8.5–10.5、19–21、25–27、33–35秒）、8.5–10.5秒全景加密帧及原尺寸270、585、750、990已查看；字幕带3–15秒各0.1秒已查看；全片9张声谱及4张局部声谱已查看。仅图像判时频，未实际听音。时间为原片绝对秒，帧号30fps零基；边界为采样界限。",
+  "events": [
+    {
+      "id": "V1",
+      "start_s": 0,
+      "end_s": 19,
+      "modality": "视觉/群体",
+      "observation": "远处水面有紧密黑点和水面扰动，疑为同一水鸟群；前段个体难分辨。",
+      "confidence": "中",
+      "status": "不确定",
+      "evidence": "画面中央水面细长深色群及尾迹；陆地和地平线随镜头倾斜变化。",
+      "frames": [
+        0,
+        270,
+        450
+      ],
+      "uncertainty": "远距离限制物种及个体动作判断。"
+    },
+    {
+      "id": "V2",
+      "start_s": 19.5,
+      "end_s": 35.5,
+      "modality": "视觉/群体",
+      "observation": "多只黑白水鸟的头颈在水面露出，群体伴随尾迹移动。",
+      "confidence": "高",
+      "status": "可确认",
+      "evidence": "帧585中央少数头部；750中央密集头颈及水面波纹；990群体及向左延伸尾迹。",
+      "frames": [
+        585,
+        750,
+        990
+      ],
+      "uncertainty": "个体重叠，无法可靠计数或追踪；相机向右转和倾斜，不能单凭画面位移确认向船接近。"
+    },
+    {
+      "id": "V3",
+      "start_s": 36,
+      "end_s": 44.83,
+      "modality": "视觉/群体",
+      "observation": "水面群体继续移动，后段逐渐难辨。",
+      "confidence": "中",
+      "status": "可确认",
+      "evidence": "群体及尾迹从帧1080至1200仍可见，帧1335强反光附近仅小点。",
+      "frames": [
+        1080,
+        1200,
+        1335
+      ],
+      "uncertainty": "反光及距离遮蔽个体动作。"
+    },
+    {
+      "id": "V4",
+      "start_s": 0,
+      "end_s": 44.83,
+      "modality": "视觉/个体",
+      "observation": "特定个体主动抬头、张嘴、具体声源定位及个体反应不可评估。",
+      "confidence": "高",
+      "status": "不可评估",
+      "evidence": "个体太小、部分相互遮挡，且水面反光。",
+      "frames": [
+        270,
+        750,
+        990
+      ],
+      "uncertainty": "不可评估不等于没有行为。"
+    },
+    {
+      "id": "T1",
+      "start_s": 4.7,
+      "end_s": 8.4,
+      "modality": "画面文字",
+      "observation": "playback叠字：4.7无，4.8部分进入，4.9–8.2各0.1秒采样均可见，8.3部分淡出，8.4无；0.5秒有字点为5、5.5、6、6.5、7、7.5、8。",
+      "confidence": "高",
+      "status": "可确认",
+      "evidence": "字幕带0.1秒采样；中间采样未见消失。",
+      "frames": [
+        141,
+        144,
+        252
+      ],
+      "uncertainty": "字幕是旁证，不证明声音来源。"
+    },
+    {
+      "id": "T2",
+      "start_s": 8.8,
+      "end_s": 10.2,
+      "modality": "画面文字",
+      "observation": "RESPONSE叠字；8.8无、8.9有；10.1有、10.2无。",
+      "confidence": "高",
+      "status": "可确认",
+      "evidence": "加密帧264、267、303、306。",
+      "frames": [
+        264,
+        267,
+        303,
+        306
+      ],
+      "uncertainty": "字幕不是动物回叫的独立观测。"
+    },
+    {
+      "id": "T3",
+      "start_s": 10.5,
+      "end_s": 11.8,
+      "modality": "画面文字",
+      "observation": "playback叠字：10.5无，10.6–11.7各0.1秒采样可见，11.8无；0.5秒有字点为11、11.5。",
+      "confidence": "高",
+      "status": "可确认",
+      "evidence": "字幕带0.1秒采样。",
+      "frames": [
+        315,
+        318,
+        354
+      ],
+      "uncertainty": "起止位于相邻0.1秒采样之间；字幕不能独立证明声源。"
+    },
+    {
+      "id": "A1",
+      "start_s": 5.6,
+      "end_s": 6.0,
+      "modality": "声谱/候选",
+      "observation": "强低频平行带及振幅包络。",
+      "confidence": "高（时频形态）",
+      "status": "不确定",
+      "evidence": "audio/seg_005_010.png 约0.2–1.5 kHz多条带；同期playback文字。",
+      "frames": [
+        168,
+        174,
+        180
+      ],
+      "spectra": [
+        "audio/seg_005_010.png",
+        "audio/details/clip_005250_006450.png"
+      ],
+      "uncertainty": "未听音；无法单凭图证明播放声或动物声。"
+    },
+    {
+      "id": "A2",
+      "start_s": 8.05,
+      "end_s": 8.45,
+      "modality": "声谱/候选",
+      "observation": "强低频平行带及振幅包络。",
+      "confidence": "高（时频形态）",
+      "status": "不确定",
+      "evidence": "audio/seg_005_010.png；8秒画面有playback文字。",
+      "frames": [
+        243,
+        249,
+        252
+      ],
+      "spectra": [
+        "audio/seg_005_010.png",
+        "audio/details/clip_007700_008600.png"
+      ],
+      "uncertainty": "未听音，无法归属声源。"
+    },
+    {
+      "id": "A3",
+      "start_s": 8.8,
+      "end_s": 9.1,
+      "modality": "声谱/候选",
+      "observation": "较弱低频平行带候选。",
+      "confidence": "中（时频形态）",
+      "status": "不确定",
+      "evidence": "audio/seg_005_010.png；同期RESPONSE叠字。",
+      "frames": [
+        264,
+        267,
+        273
+      ],
+      "spectra": [
+        "audio/seg_005_010.png",
+        "audio/details/clip_008600_009400.png"
+      ],
+      "uncertainty": "未听音；文字与附近鸟群均不能证明回叫或定位发声者。"
+    },
+    {
+      "id": "A4",
+      "start_s": 10.73,
+      "end_s": 11.13,
+      "modality": "声谱/候选",
+      "observation": "强低频平行带及振幅包络。",
+      "confidence": "高（时频形态）",
+      "status": "不确定",
+      "evidence": "audio/seg_010_015.png；11秒画面有playback文字。",
+      "frames": [
+        321,
+        327,
+        333
+      ],
+      "spectra": [
+        "audio/seg_010_015.png",
+        "audio/details/clip_010400_011500.png"
+      ],
+      "uncertainty": "未听音；无法仅凭声谱区分播放和动物声。"
+    },
+    {
+      "id": "V5",
+      "start_s": 19.0,
+      "end_s": 19.6,
+      "modality": "视觉/个体候选",
+      "observation": "画面中央水面一处头颈逐渐明显，右侧另一处随后显现；主动抬头仅为候选。",
+      "confidence": "高（显露）；低（主动抬头）",
+      "status": "不确定",
+      "evidence": "ROI帧570、579、585显示头颈可见程度增加；原尺寸585核对。",
+      "frames": [
+        570,
+        579,
+        585
+      ],
+      "uncertainty": "水面遮挡、身体浮出及姿态改变无法区分，不可认定主动抬头或回叫。"
+    }
+  ],
+  "review": [
+    {
+      "start_s": 8.6,
+      "end_s": 9.4,
+      "priority": 1,
+      "question": "核对弱时频候选和字幕的时间关系；仅看图不能决定声源或回叫，需独立音频及来源证据。"
+    },
+    {
+      "start_s": 19,
+      "end_s": 21,
+      "priority": 2,
+      "question": "检查头颈显露前后连续性与个体匹配；无法排除浮出/水面遮挡时主动抬头保留unknown。"
+    },
+    {
+      "start_s": 33,
+      "end_s": 35,
+      "priority": 3,
+      "question": "核查群体头颈及左向尾迹、背景地标移动；无距离标定或相机运动补偿时是否接近保留unknown。"
+    },
+    {
+      "start_s": 25,
+      "end_s": 27,
+      "priority": 4,
+      "question": "核查群体运动、重叠和可见姿态；个体身份与发声者仍为unknown。"
+    }
+  ]
+}

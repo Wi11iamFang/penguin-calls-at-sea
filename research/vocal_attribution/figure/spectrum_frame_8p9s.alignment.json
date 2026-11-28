@@ -1,0 +1,32 @@
+{
+  "verdict": "PASS",
+  "method": "Self-contained two-panel rendered geometry check",
+  "tolerance_pt": 1.5,
+  "figure_inches": [
+    7.09,
+    3.5
+  ],
+  "main_panel_boxes_xywh_pt": [
+    [
+      38.286,
+      85.68,
+      204.192,
+      95.4663896103896
+    ],
+    [
+      285.8688,
+      85.68,
+      204.19199999999995,
+      95.4663896103896
+    ]
+  ],
+  "edge_and_size_differences_pt": {
+    "bottom": 0.0,
+    "top": 0.0,
+    "width": 5.684341886080802e-14,
+    "height": 0.0,
+    "title_anchor_x": 0.0,
+    "title_anchor_y": 0.0
+  },
+  "inset_scope": "Left-panel color legend excluded from comparable data rectangles"
+}

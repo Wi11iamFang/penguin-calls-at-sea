@@ -1,0 +1,37 @@
+{
+  "original_name": "Supplementary2_Video_recordings_of_a_playback_experiment.mp4",
+  "source_sha256": "77a3450fa8070503035f50002913716270526de7c309bb4b486c166609192586",
+  "source_md5": "6505ef5822e46e9dd7dc5eb5e882dee9",
+  "source_bytes": 62493953,
+  "movie_duration_s": 44.92797916666667,
+  "clock": "file presentation seconds from zero",
+  "annotation_model_requested": "gpt-6.1-terra",
+  "reasoning_effort": "medium",
+  "tracks": [
+    {
+      "kind": "vide",
+      "codec": "avc1",
+      "time_scale": 30000,
+      "track_header_duration_s": 44.86663333333333,
+      "sample_count": 1346,
+      "sample_duration_ticks": 1000,
+      "edits": false,
+      "fps": 30.0,
+      "last_frame_index_zero_based": 1345,
+      "last_frame_start_s": 44.833333333333336,
+      "size_px": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "kind": "soun",
+      "codec": "mp4a",
+      "time_scale": 48000,
+      "track_header_duration_s": 44.92797916666667,
+      "sample_count": 2106,
+      "sample_duration_ticks": 1024,
+      "edits": false
+    }
+  ]
+}

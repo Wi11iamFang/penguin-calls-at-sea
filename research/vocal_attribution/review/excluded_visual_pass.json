@@ -1,0 +1,58 @@
+{
+  "method": "Visual only. First J wide and fixed ROI, then M wide and fixed ROI. Sample spacing 0.1 s. Times relative to each panel. No source, key or previous ratings consulted.",
+  "blinding": {
+    "J": "Read before M. Only neutral panel/time labels noticed.",
+    "M": "Word RESPONSE visible in sky of wide frames +0.4 through +1.6 s. M visual read partially unblinded to editorial expectation. This overlay supplies no independent behavioral evidence."
+  },
+  "J": [
+    {
+      "t": [
+        0,
+        0.3
+      ],
+      "observation": "At centre a low, small dark/white point progressively clearer against water, upright silhouette by +0.2 to +0.3, with a reflection below. This candidate is already partly visible at first frame; no pre-onset baseline."
+    },
+    {
+      "t": [
+        0.3,
+        0.9
+      ],
+      "observation": "A second low point to the right at +0.3 develops a short upright profile by +0.4 to +0.5. The left profile lowers then is intermittently clearer. Two separated contours, streaks/reflections at waterline."
+    },
+    {
+      "t": [
+        1,
+        2
+      ],
+      "observation": "Right profile becomes low/dark near +1.0 to +1.3. Later several separate projections are clearest at +1.7 to +2.0. Individual continuity uncertain, especially near upper edge of fixed crop."
+    }
+  ],
+  "M": [
+    {
+      "t": [
+        0,
+        0.4
+      ],
+      "observation": "Several projections and dark trailing water patch already visible initially. Rightmost projection higher/brighter about +0.1 to +0.4; left and central projections appear and flatten at different times."
+    },
+    {
+      "t": [
+        0.5,
+        1.4
+      ],
+      "observation": "Row of low dark/light forms; several are more distinct/upright around +0.9 to +1.3. No unique first surfacing or simultaneous group movement."
+    },
+    {
+      "t": [
+        1.4,
+        2
+      ],
+      "observation": "Group remains visible with alternating dark and bright profiles and a leftward-extending disturbed surface. Forms shift left in fixed crop; background coastline also shifts. Size and spacing fluctuate."
+    }
+  ],
+  "interpretation": {
+    "H": "Head-like profiles become more visible. Exposure with wave phase, ordinary surfacing, changed viewing or body angle, and real head elevation all fit. Head-to-body angle unresolvable; no confident active head raise.",
+    "A": "A leftward wake is compatible with ordinary swimming. No identified source position, calibrated distance or corrected platform trajectory. Cannot infer directed approach.",
+    "V": "Still images do not resolve bill movement or vocal identity."
+  }
+}

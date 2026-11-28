@@ -1,0 +1,14 @@
+﻿csv_line,expID,CallType,Context,Distance,Npenguins,state,VR1,VR2,VR3,VR4,VR5,VR6,VR7,VR8,VR9,VR10,VR11,VR12,VR13,VR14,VR15,VR16,VR17,VR18,VR19,alternative_state
+25,12,flat,commuting,80,14,6,flat,modflat,flat,flat,flat,modflat,,,,,,,,,,,,,,4
+58,33,flat,commuting,80,12,6,flat,,,,,,,,,,,,,,,,,,,4
+72,40,tv,searching,100,6,2,tv,,,,,,,,,,,,,,,,,,,0
+79,44,flat,after,200,15,2,flat,flat,flat,,,,,,,,,,,,,,,,,0
+87,48,mod,searching,50,4,7,mod,,,,,,,,,,,,,,,,,,,5
+108,62,mod,searching,40,4,7,mod,,,,,,,,,,,,,,,,,,,5
+136,81,flat,searching,50,1,7,flat,flat,flat,modflat,,,,,,,,,,,,,,,,5
+152,90,flat,searching,70,1,6,flat,flat,flat,flat,flat,flat,flat,,,,,,,,,,,,,4
+166,98,flat,searching,100,1,2,flat,modflat,,,,,,,,,,,,,,,,,,0
+194,113,flat,commuting,30,2,6,flat,flat,modflat,,,,,,,,,,,,,,,,,4
+214,124,flat,commuting,5,16,2,flat,flat,flat,,,,,,,,,,,,,,,,,0
+227,131,tv,commuting,80,15,7,tv,,,,,,,,,,,,,,,,,,,5
+239,137,mod,searching,80,1,6,mod,mod,modflat,mod,mod,,,,,,,,,,,,,,,4

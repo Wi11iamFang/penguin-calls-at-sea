@@ -1,0 +1,16 @@
+{
+  "reviewed_pdf": "spectrum_frame_8p9s.pdf",
+  "reviewed_pdf_sha256": "40a0061cdfc675b24c96d2a8d438b0c8388dcd2c461aa54c0b722cbd8266f85a",
+  "visual_review": "PASS: final PDF page rendered and both panels inspected; crop, marker, scale and editable labels match the approved figure",
+  "minimum_text_pt": 7.1,
+  "collision": {
+    "fail": 0,
+    "warn": 0
+  },
+  "main_panel_alignment": "PASS; equal main panels and title anchors within 1.5 pt",
+  "audit_tools": "Author-side static source check, PDF text-size audit and strict geometric collision audit; these tools are not runtime dependencies of reproduce.py",
+  "static_warning_resolution": {
+    "raster": "PNG is a 300 dpi preview; PDF/SVG are primary outputs. The 462x216 source ROI is preserved without inventing resolution.",
+    "log": "PSD is floored at 1e-16 before log10 and checked finite."
+  }
+}

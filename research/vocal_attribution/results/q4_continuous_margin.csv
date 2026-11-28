@@ -1,0 +1,4 @@
+﻿call,near_m,far_m,radius_status,minimum_advantage_lower,minimum_advantage_upper,admissible_differential_bias_lower_pp,admissible_differential_bias_upper_pp
+flat,5,88.0732663668,crossing,0.343402935173,0.343406559132,29.3402935173,29.3406559132
+mod,20,149.343142488,crossing,0.269289358097,0.269292982056,21.9289358097,21.9292982056
+tv,20,150,right_censored,0.407470899044,0.407474523003,35.7470899044,35.7474523003

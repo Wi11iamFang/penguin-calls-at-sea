@@ -1,0 +1,966 @@
+{
+  "version": "vocal-attribution-source-audit-v1",
+  "source_files_verified": 20,
+  "csv": [
+    {
+      "file": "Data01_AfricanPenguins_seasurface_calls_acoustics.csv",
+      "rows": 108,
+      "columns": 11,
+      "headers": [
+        "Date",
+        "Location",
+        "CallType",
+        "Duration",
+        "F01",
+        "F02",
+        "Fpeak",
+        "Q25",
+        "Q50",
+        "Q75",
+        "PulseRate"
+      ],
+      "missing_by_column": {
+        "F02": 84,
+        "PulseRate": 54
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "call_counts": {
+        "tv": 24,
+        "flat": 44,
+        "mod": 40
+      },
+      "call_missing_counts": {
+        "flat": {
+          "F02": 44,
+          "PulseRate": 44
+        },
+        "mod": {
+          "F02": 40,
+          "PulseRate": 6
+        },
+        "tv": {
+          "F02": 0,
+          "PulseRate": 4
+        }
+      },
+      "date_location_calltype_unique": 31,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data02_AfricanPenguins_playbacks_data.csv",
+      "rows": 278,
+      "columns": 40,
+      "headers": [
+        "Date",
+        "expID",
+        "Context",
+        "Type",
+        "CallType",
+        "PlaybackTrack",
+        "Distance",
+        "Npenguins",
+        "ResponseYesNo",
+        "HeadsUpYesNo",
+        "HeadsUpLatency",
+        "HeadsUpDuration",
+        "ApproachYesNo",
+        "ApproachLatency",
+        "ApproachDuration",
+        "ApproachRelDist",
+        "VocalYesNo",
+        "VocalLatency",
+        "VocalNcallsBefore",
+        "VocalNcalls",
+        "VocalRelNCalls",
+        "VR1",
+        "VR2",
+        "VR3",
+        "VR4",
+        "VR5",
+        "VR6",
+        "VR7",
+        "VR8",
+        "VR9",
+        "VR10",
+        "VR11",
+        "VR12",
+        "VR13",
+        "VR14",
+        "VR15",
+        "VR16",
+        "VR17",
+        "VR18",
+        "VR19"
+      ],
+      "missing_by_column": {
+        "HeadsUpLatency": 210,
+        "ApproachLatency": 250,
+        "VocalLatency": 193,
+        "VR1": 193,
+        "VR2": 214,
+        "VR3": 235,
+        "VR4": 246,
+        "VR5": 254,
+        "VR6": 261,
+        "VR7": 266,
+        "VR8": 268,
+        "VR9": 271,
+        "VR10": 273,
+        "VR11": 274,
+        "VR12": 275,
+        "VR13": 275,
+        "VR14": 276,
+        "VR15": 277,
+        "VR16": 277,
+        "VR17": 277,
+        "VR18": 277,
+        "VR19": 277
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "expID_unique": 139,
+      "expID_row_multiplicity": {
+        "2": 139
+      },
+      "expID_type_unique": true,
+      "track_counts_by_call": {
+        "control": {
+          "control": 139
+        },
+        "flat": {
+          "flatN1": 5,
+          "flatN2": 6,
+          "flat2": 5,
+          "flatN3": 6,
+          "flat10_N3": 4,
+          "flat09_N1": 7,
+          "flat16_N7": 3,
+          "flatN4": 3,
+          "flat16_N9": 3,
+          "flat22_N3": 5,
+          "flat16_N11": 1
+        },
+        "mod": {
+          "mod1": 1,
+          "mod2": 5,
+          "mod09_N1": 6,
+          "mod09_N2": 5,
+          "mod15": 6,
+          "mod15_N2": 7,
+          "mod16": 3
+        },
+        "tv": {
+          "tv1": 8,
+          "tv2": 4,
+          "tvN2": 7,
+          "tvN3": 5,
+          "tv10_N1": 6,
+          "tv09_N1": 10,
+          "tv16": 3,
+          "tv22_N1": 9,
+          "tv25_N2": 4,
+          "tv25": 2
+        }
+      },
+      "natural_track_unique": 28,
+      "approach_flag_events": 23,
+      "approach_nonmissing_latency": 28,
+      "approach_flag_latency_disagreements": 5,
+      "head_event_time_missing": 0,
+      "vocal_post_event_time_missing": 0,
+      "media_filename_column_present": false
+    },
+    {
+      "file": "Data03_correlation1m_flat_call_spectrogram.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 10,
+        "64m": 50,
+        "128m": 70,
+        "256m": 10
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 290,
+        "64m": 250,
+        "128m": 230,
+        "256m": 290
+      },
+      "numeric_min": 0.051,
+      "numeric_max": 0.989,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data04_correlation1m_modulated_call_spectrogram.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "128m": 70
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 300,
+        "64m": 300,
+        "128m": 230,
+        "256m": 300
+      },
+      "numeric_min": 0.126,
+      "numeric_max": 0.973,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data05_correlation1m_twovoice_call_spectrogram.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 30,
+        "64m": 10,
+        "128m": 110,
+        "256m": 90
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 270,
+        "64m": 290,
+        "128m": 190,
+        "256m": 210
+      },
+      "numeric_min": 0.215,
+      "numeric_max": 0.954,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data06_correlation1m_flat_call_amplitude_spectrum.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 10,
+        "64m": 50,
+        "128m": 70,
+        "256m": 10
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 290,
+        "64m": 250,
+        "128m": 230,
+        "256m": 290
+      },
+      "numeric_min": 0.059,
+      "numeric_max": 0.995,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data07_correlation1m_modulated_call_amplitude_spectrum.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "128m": 70
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 300,
+        "64m": 300,
+        "128m": 230,
+        "256m": 300
+      },
+      "numeric_min": 0.137,
+      "numeric_max": 0.982,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 30,
+        "64m": 10,
+        "128m": 110,
+        "256m": 90
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 270,
+        "64m": 290,
+        "128m": 190,
+        "256m": 210
+      },
+      "numeric_min": 0.248,
+      "numeric_max": 0.957,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data09_correlation1m_flat_call_envelope.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 10,
+        "64m": 50,
+        "128m": 70,
+        "256m": 10
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 290,
+        "64m": 250,
+        "128m": 230,
+        "256m": 290
+      },
+      "numeric_min": 0.09,
+      "numeric_max": 0.946,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data10_correlation1m_modulated_call_envelope.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "128m": 70
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 300,
+        "64m": 300,
+        "128m": 230,
+        "256m": 300
+      },
+      "numeric_min": 0.099,
+      "numeric_max": 0.908,
+      "recording_id_column_present": false
+    },
+    {
+      "file": "Data11_correlation1m_twovoice_call_envelope.csv",
+      "rows": 300,
+      "columns": 7,
+      "headers": [
+        "4m",
+        "8m",
+        "16m",
+        "32m",
+        "64m",
+        "128m",
+        "256m"
+      ],
+      "missing_by_column": {
+        "32m": 30,
+        "64m": 10,
+        "128m": 110,
+        "256m": 90
+      },
+      "all_columns_missing_rows": 0,
+      "exact_duplicate_rows": 0,
+      "finite_by_column": {
+        "4m": 300,
+        "8m": 300,
+        "16m": 300,
+        "32m": 270,
+        "64m": 290,
+        "128m": 190,
+        "256m": 210
+      },
+      "numeric_min": 0.083,
+      "numeric_max": 0.855,
+      "recording_id_column_present": false
+    }
+  ],
+  "wav": [
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_flat.wav",
+      "file_bytes": 30118,
+      "declared_riff_bytes": 30118,
+      "parsed_end_offset": 30118,
+      "format": {
+        "format_tag": 1,
+        "channels": 1,
+        "sample_rate": 12000,
+        "byte_rate": 24000,
+        "block_align": 2,
+        "bits_per_sample": 16
+      },
+      "duration_seconds": 1.21125,
+      "chunks": [
+        {
+          "id": "fmt ",
+          "offset": 12,
+          "payload_bytes": 16
+        },
+        {
+          "id": "data",
+          "offset": 36,
+          "payload_bytes": 29070
+        },
+        {
+          "id": "bext",
+          "offset": 29114,
+          "payload_bytes": 858
+        },
+        {
+          "id": "LBL ",
+          "offset": 29980,
+          "payload_bytes": 130
+        }
+      ],
+      "bext": {
+        "description": "",
+        "originator": "ZOOM Handy Recorder H4n",
+        "originator_reference": "",
+        "origination_date": "2008-01-01",
+        "origination_time": "02:33:07",
+        "coding_history": "A=PCM,F=44100,W=16,M=stereo,T=ZOOM Handy Recorder H4n",
+        "time_reference_samples": 402633000,
+        "version": 0,
+        "reserved_identity_bytes_all_zero": true
+      },
+      "label_chunks": [
+        {
+          "offset": 29980,
+          "numeric_fields": [
+            0.2708321,
+            0.7893333
+          ],
+          "labels": [
+            "call_flat"
+          ]
+        }
+      ],
+      "LIST_INFO_present": false,
+      "iXML_or_ID3_present": false
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_modulated.wav",
+      "file_bytes": 25048,
+      "declared_riff_bytes": 25048,
+      "parsed_end_offset": 25048,
+      "format": {
+        "format_tag": 1,
+        "channels": 1,
+        "sample_rate": 12000,
+        "byte_rate": 24000,
+        "block_align": 2,
+        "bits_per_sample": 16
+      },
+      "duration_seconds": 1.0,
+      "chunks": [
+        {
+          "id": "fmt ",
+          "offset": 12,
+          "payload_bytes": 16
+        },
+        {
+          "id": "data",
+          "offset": 36,
+          "payload_bytes": 24000
+        },
+        {
+          "id": "bext",
+          "offset": 24044,
+          "payload_bytes": 858
+        },
+        {
+          "id": "LBL ",
+          "offset": 24910,
+          "payload_bytes": 130
+        }
+      ],
+      "bext": {
+        "description": "",
+        "originator": "ZOOM Handy Recorder H4n",
+        "originator_reference": "",
+        "origination_date": "2008-01-01",
+        "origination_time": "00:32:05",
+        "coding_history": "A=PCM,F=44100,W=16,M=stereo,T=ZOOM Handy Recorder H4n",
+        "time_reference_samples": 80879400,
+        "version": 0,
+        "reserved_identity_bytes_all_zero": true
+      },
+      "label_chunks": [
+        {
+          "offset": 24910,
+          "numeric_fields": [
+            0.2699203,
+            0.7770004
+          ],
+          "labels": [
+            "call_mod"
+          ]
+        }
+      ],
+      "LIST_INFO_present": false,
+      "iXML_or_ID3_present": false
+    },
+    {
+      "file": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_two-voice.wav",
+      "file_bytes": 24910,
+      "declared_riff_bytes": 24910,
+      "parsed_end_offset": 24910,
+      "format": {
+        "format_tag": 1,
+        "channels": 1,
+        "sample_rate": 12000,
+        "byte_rate": 24000,
+        "block_align": 2,
+        "bits_per_sample": 16
+      },
+      "duration_seconds": 1.0,
+      "chunks": [
+        {
+          "id": "fmt ",
+          "offset": 12,
+          "payload_bytes": 16
+        },
+        {
+          "id": "data",
+          "offset": 36,
+          "payload_bytes": 24000
+        },
+        {
+          "id": "bext",
+          "offset": 24044,
+          "payload_bytes": 858
+        }
+      ],
+      "bext": {
+        "description": "",
+        "originator": "ZOOM Handy Recorder H4n",
+        "originator_reference": "",
+        "origination_date": "2008-01-01",
+        "origination_time": "01:23:05",
+        "coding_history": "A=PCM,F=44100,W=16,M=stereo,T=ZOOM Handy Recorder H4n",
+        "time_reference_samples": 217765800,
+        "version": 0,
+        "reserved_identity_bytes_all_zero": true
+      },
+      "label_chunks": [],
+      "LIST_INFO_present": false,
+      "iXML_or_ID3_present": false
+    }
+  ],
+  "mp4": [
+    {
+      "file": "Supplementary2_Video_recordings_of_a_playback_experiment.mp4",
+      "file_bytes": 62493953,
+      "parsed_box_count": 42,
+      "clocks": [
+        {
+          "path": "/moov/mvhd",
+          "offset": 62476243,
+          "creation_time_1904_seconds": 3738990310,
+          "creation_time_decoded": "2022-06-25 08:25:10",
+          "timescale": 48000,
+          "duration": 2156543
+        },
+        {
+          "path": "/moov/trak/mdia/mdhd",
+          "offset": 62476459,
+          "creation_time_1904_seconds": 3758716412,
+          "creation_time_decoded": "2023-02-08 15:53:32",
+          "timescale": 30000,
+          "duration": 1345999
+        },
+        {
+          "path": "/moov/trak/mdia/mdhd",
+          "offset": 62484455,
+          "creation_time_1904_seconds": 3758716412,
+          "creation_time_decoded": "2023-02-08 15:53:32",
+          "timescale": 48000,
+          "duration": 2156543
+        }
+      ],
+      "metadata_boxes": [
+        {
+          "path": "/uuid",
+          "offset": 24,
+          "size": 40
+        },
+        {
+          "path": "/moov/udta",
+          "offset": 62493812,
+          "size": 141
+        },
+        {
+          "path": "/moov/udta/meta",
+          "offset": 62493820,
+          "size": 53
+        },
+        {
+          "path": "/moov/udta/meta/hdlr",
+          "offset": 62493832,
+          "size": 33
+        },
+        {
+          "path": "/moov/udta/meta/ilst",
+          "offset": 62493865,
+          "size": 8
+        },
+        {
+          "path": "/moov/udta/Xtra",
+          "offset": 62493873,
+          "size": 80
+        }
+      ],
+      "properties": [
+        {
+          "path": "/moov/udta/Xtra",
+          "offset": 62493873,
+          "property": "System.DateAcquired",
+          "filetime": 133006191100000000,
+          "decoded": "2022-06-25 08:25:10",
+          "meaning": "File/media acquisition date; not proof of recording date or timezone."
+        }
+      ],
+      "container_tracks": [
+        {
+          "offset": 62476359,
+          "container_track_id": 1
+        },
+        {
+          "offset": 62484355,
+          "container_track_id": 2
+        }
+      ],
+      "xmp_marker_offsets": {
+        "<x:xmpmeta": [],
+        "<rdf:RDF": [],
+        "<?xpacket": [],
+        "XMP_": []
+      },
+      "explicit_experiment_or_playback_key_found": false,
+      "limitations": "Container metadata only; no pixel, caption, waveform, or compressed-payload semantic analysis."
+    }
+  ],
+  "cross_representation_missingness": [
+    {
+      "call": "flat",
+      "files": [
+        "Data03_correlation1m_flat_call_spectrogram.csv",
+        "Data06_correlation1m_flat_call_amplitude_spectrum.csv",
+        "Data09_correlation1m_flat_call_envelope.csv"
+      ],
+      "same_missing_cell_mask": true,
+      "recording_identity_confirmed": false
+    },
+    {
+      "call": "mod",
+      "files": [
+        "Data04_correlation1m_modulated_call_spectrogram.csv",
+        "Data07_correlation1m_modulated_call_amplitude_spectrum.csv",
+        "Data10_correlation1m_modulated_call_envelope.csv"
+      ],
+      "same_missing_cell_mask": true,
+      "recording_identity_confirmed": false
+    },
+    {
+      "call": "tv",
+      "files": [
+        "Data05_correlation1m_twovoice_call_spectrogram.csv",
+        "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv",
+        "Data11_correlation1m_twovoice_call_envelope.csv"
+      ],
+      "same_missing_cell_mask": true,
+      "recording_identity_confirmed": false
+    }
+  ],
+  "wav_duration_candidates": [
+    {
+      "wav": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_flat.wav",
+      "label_start_seconds": 0.2708321,
+      "label_end_seconds": 0.7893333,
+      "label_duration_seconds": 0.5185012,
+      "call_label": "flat",
+      "nearest_Data01_csv_line": 51,
+      "nearest_duration_seconds": 0.518500000000003,
+      "duration_difference_seconds": 1.1999999970369046e-06,
+      "nearest_date": "09/06/2022",
+      "nearest_location": "FalseBay",
+      "same_call_candidates_within_1ms": 1,
+      "identity_confirmed": false,
+      "evidence": "Duration and broad call type only; no recording ID."
+    },
+    {
+      "wav": "Supplementary5_Audio_recordings_of_African_penguins’_sea-surfacecalls_modulated.wav",
+      "label_start_seconds": 0.2699203,
+      "label_end_seconds": 0.7770004,
+      "label_duration_seconds": 0.5070801,
+      "call_label": "mod",
+      "nearest_Data01_csv_line": 46,
+      "nearest_duration_seconds": 0.507100000000008,
+      "duration_difference_seconds": 1.990000000795522e-05,
+      "nearest_date": "09/06/2022",
+      "nearest_location": "FalseBay",
+      "same_call_candidates_within_1ms": 1,
+      "identity_confirmed": false,
+      "evidence": "Duration and broad call type only; no recording ID."
+    }
+  ],
+  "video_date_candidate": {
+    "date": "25/06/2022",
+    "experiment_pairs": 16,
+    "candidate_records": [
+      {
+        "expID": "105",
+        "Context": "commuting",
+        "CallType": "flat",
+        "PlaybackTrack": "flat22_N3",
+        "Distance": "80",
+        "Npenguins": "40"
+      },
+      {
+        "expID": "107",
+        "Context": "commuting",
+        "CallType": "flat",
+        "PlaybackTrack": "flat22_N3",
+        "Distance": "100",
+        "Npenguins": "20"
+      },
+      {
+        "expID": "108",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "70",
+        "Npenguins": "15"
+      },
+      {
+        "expID": "109",
+        "Context": "commuting",
+        "CallType": "flat",
+        "PlaybackTrack": "flat22_N3",
+        "Distance": "60",
+        "Npenguins": "20"
+      },
+      {
+        "expID": "110",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "80",
+        "Npenguins": "10"
+      },
+      {
+        "expID": "111",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "40",
+        "Npenguins": "20"
+      },
+      {
+        "expID": "112",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "60",
+        "Npenguins": "15"
+      },
+      {
+        "expID": "113",
+        "Context": "commuting",
+        "CallType": "flat",
+        "PlaybackTrack": "flat22_N3",
+        "Distance": "30",
+        "Npenguins": "2"
+      },
+      {
+        "expID": "114",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv09_N1",
+        "Distance": "50",
+        "Npenguins": "15"
+      },
+      {
+        "expID": "115",
+        "Context": "commuting",
+        "CallType": "tv",
+        "PlaybackTrack": "tv09_N1",
+        "Distance": "40",
+        "Npenguins": "2"
+      },
+      {
+        "expID": "116",
+        "Context": "commuting",
+        "CallType": "flat",
+        "PlaybackTrack": "flat2",
+        "Distance": "80",
+        "Npenguins": "3"
+      },
+      {
+        "expID": "117",
+        "Context": "searching",
+        "CallType": "mod",
+        "PlaybackTrack": "mod15",
+        "Distance": "30",
+        "Npenguins": "2"
+      },
+      {
+        "expID": "118",
+        "Context": "searching",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "80",
+        "Npenguins": "1"
+      },
+      {
+        "expID": "119",
+        "Context": "after",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "80",
+        "Npenguins": "30"
+      },
+      {
+        "expID": "120",
+        "Context": "after",
+        "CallType": "flat",
+        "PlaybackTrack": "flat22_N3",
+        "Distance": "5",
+        "Npenguins": "6"
+      },
+      {
+        "expID": "122",
+        "Context": "after",
+        "CallType": "tv",
+        "PlaybackTrack": "tv22_N1",
+        "Distance": "60",
+        "Npenguins": "2"
+      }
+    ],
+    "identity_confirmed": false,
+    "two_date_fields_independent": false,
+    "limitation": "Acquisition/creation metadata does not establish recording date, timezone, trial ID, or response source."
+  },
+  "R_line_references_verified": [
+    {
+      "file": "Code1_AfricanPenguins_playbacks_analyses.R",
+      "line": 16,
+      "line_hash_verified": true
+    },
+    {
+      "file": "Code1_AfricanPenguins_playbacks_analyses.R",
+      "line": 24,
+      "line_hash_verified": true
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 14,
+      "line_hash_verified": true
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 20,
+      "line_hash_verified": true
+    },
+    {
+      "file": "Code2_AfricanPenguins_signal_degradation.R",
+      "line": 22,
+      "line_hash_verified": true
+    }
+  ],
+  "semantic_media_analysis_performed": false
+}

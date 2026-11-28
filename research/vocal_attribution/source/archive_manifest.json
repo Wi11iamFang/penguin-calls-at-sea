@@ -1,0 +1,11 @@
+{
+  "version": "vocal-attribution-source-audit-v1",
+  "scope": "Registered-source metadata audit only; no new labels or fitted models.",
+  "sha256": {
+    "audit_local.py": "57511e9fd7ca9760518c2e51f371d3c67ba911cd8611be8f99a69ee73c3699cc",
+    "inventory.json": "77a198fa9f16ba54b883be1b4b758fefdff3988433eab6fe22c54f79350b1c76",
+    "evidence.json": "fd87cf953c1de077088e50cb671eeb8d93702184f8936a94791cf99e3a6942ee",
+    "references.json": "536c5da1cc100ae120f1fb74bfeb2f6f9878e8a346ff6b8037fcb53a34902ff3",
+    "README.md": "b6b5a3efc6ded59da179d8c7796549c79bd2edff103d3944517b4cd4035e1c6f"
+  }
+}

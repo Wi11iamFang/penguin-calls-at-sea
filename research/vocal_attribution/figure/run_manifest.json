@@ -1,0 +1,34 @@
+{
+  "version": "vocal-attribution-figure-run-v1",
+  "inputs_sha256": {
+    "reproduce.py": "5b409e5328ce6831d940d65a8575cf7dfcaec2d7fb4344f29990051316eb359a",
+    "provenance.json": "8eb4fefb75a570fbd9c6b280b67079d407e438b4bb19a960cd1b91b992a4b09f",
+    "requirements.txt": "521593224d8396082bd03384f93511cebb282d970e4a33e401b359a7eed8f1d9",
+    "assets/pcm_context_411776_452224.wav": "762895846a9b393a3e4da726af5b29bd5adcae587793704aef9b15af037c8719",
+    "assets/frame_267_water_roi.png": "d40e17cc1acf780ac0e2f29794b22772b7ea9fadf82a708bd79b5f986e454b43"
+  },
+  "outputs_sha256": {
+    "spectrum_frame_8p9s.png": "bc683cb25a1762c57147dc1796ab02c800fdcc59d66dadd6d9025e517eb9d59a",
+    "spectrum_frame_8p9s.pdf": "40a0061cdfc675b24c96d2a8d438b0c8388dcd2c461aa54c0b722cbd8266f85a",
+    "spectrum_frame_8p9s.svg": "5fbb8d28d66a14d67e6b9ec2984cc9bad1266b035af4f2e5d9dd14b49b8db52b",
+    "spectrum_frame_8p9s.alignment.json": "6f08777c069481bd5cc961ea5d15ed8b2a874be9a37c172c2116a67893e1b5fd",
+    "spectrogram_source.csv.gz": "f95b20e57d77e58148a70932d6d9839a2c49d0066dd9c1a19f3660fbaf549bd6"
+  },
+  "uncompressed_spectrum_csv_sha256": "3084c7c79ea0cf85b3da1577bac418768cd1b625344841c3294e861b0dd594e8",
+  "matches_reviewed_outputs": {
+    "png": true,
+    "pdf": true,
+    "svg": true,
+    "spectrum_csv": true
+  },
+  "python_version": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "matplotlib": "3.8.4",
+    "Pillow": "10.3.0"
+  },
+  "available_preferred_font": "Microsoft YaHei",
+  "main_panel_alignment": "PASS",
+  "qa_scope": "Archived PDF audits apply to the reviewed PDF bytes; different fonts or library versions need fresh visual QA"
+}
