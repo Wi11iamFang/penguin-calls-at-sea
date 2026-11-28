@@ -1,0 +1,102 @@
+{
+  "version": "q2-frozen-structure-decision-q3-acoustic-v1",
+  "input_hashes": {
+    "behavior_inputs": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+    "behavior_source": "431bd0af7288fdab9b6566679823774c51d16393b89f8655d011b33008fe1bb8",
+    "frozen_m7": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+    "frozen_q3": "f5eaa8adc3672c1d42446000850790b1b599fde2defc1d6f91a6db151091ae81",
+    "q3_export": "450e8a75af7b2d0cfc43ef93fd457a32a4c0115ee4ee30b1a47d811a62fe9006"
+  },
+  "input_paths": {
+    "behavior_inputs": "q2/research/data/behavior_inputs.csv",
+    "behavior_source": "q2/research/data/source.json",
+    "frozen_m7": "results/q2/fusion/fitted_parameters.json",
+    "frozen_q3": "joint_model.json",
+    "q3_export": "q4_conditional_probabilities.csv"
+  },
+  "frozen_inputs_unchanged": true,
+  "code_hashes": {
+    "q2/research/decision_audit.py": "8b2f596b0396264a53b5a63a84cd97ac402604b8c7ce08b41513bc6a3adf4123",
+    "q2/research/functional.py": "5d513baf81be717d484baa725c96483a965d8feb5be245767f4255480ffca9a4",
+    "q2/fusion_models.py": "d5d69fe3a388e34546fd3283a96d0064a5c9b4403a9c898f0815f0d23db27a37",
+    "q2/models.py": "3e703ad5b2ba13b37d44ccc28f162f74fd74d627ff36d2d2c2f0aa8e4bdf3444",
+    "q3/joint.py": "b137602581793fa2f066c67035e5b292870b01516f4e13256315acd295717845",
+    "q3/acoustic_joint.py": "02faefacea69cc7ed2bd63412cfbeaa4870586f2bd9588770fa79b3978949d09"
+  },
+  "protocol_sha256": "ec1ba171cbea9bd085eb18007b82459b0cd468ffca5e99fd322b234657648aea",
+  "q3_export_replay": {
+    "rows": 480,
+    "state_and_marginal_columns": 12,
+    "maximum_absolute_error": 4.440892098500626e-16,
+    "tolerance": 2e-12,
+    "passed": true
+  },
+  "scenarios": {
+    "candidates": [
+      "mean_equal",
+      "mean_spectral",
+      "mean_temporal",
+      "geometric_equal",
+      "geometric_spectral",
+      "geometric_temporal",
+      "softmin_equal",
+      "softmin_spectral",
+      "softmin_temporal",
+      "hard_min"
+    ],
+    "tau": [
+      0.5,
+      0.6,
+      0.7
+    ],
+    "q": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "Npenguins": 8,
+    "VocalNcallsBefore": 0,
+    "envelope_distances_m": [
+      4.0,
+      8.0,
+      16.0,
+      32.0,
+      50.0,
+      64.0,
+      100.0,
+      128.0,
+      150.0,
+      256.0
+    ]
+  },
+  "numerical": {
+    "value_tolerance": 2e-12,
+    "distance_tolerance_m": 1e-07,
+    "behavior_roots": "Interval bounds on the nonlinear threshold numerator and its first two derivatives",
+    "acoustic_roots": "Bracketed roots of fixed monotone M7 generalized means"
+  },
+  "support": "Per-call/context observed distance intersection with 4–256 m; N=8 inside marginal group bounds; joint covariate support not guaranteed",
+  "interpretation": "Operating scenarios, not confidence intervals, auditory calibration, trained sensory weights, or predictive gains; no propagation comparison shares assigned to Data02 rows",
+  "rows": {
+    "support": 9,
+    "decision_ranges": 1620,
+    "rule_summary": 162,
+    "call_rankings": 54,
+    "functional_order": 81,
+    "envelope_requirements": 900
+  },
+  "output_sha256": {
+    "support.csv": "c6189b5b856afe2912cf2d044aaba4bd43e7429403a6d9c56ead9d2733abf5f9",
+    "decision_ranges.csv": "e735efe30d71c8b1d85bac0ce0520ee3373cf2dc4c2a2d1185c103870cebb18f",
+    "rule_summary.csv": "87a9e143495a999e52f3e9c6c7ed35d903166f9709a8424a5c4c6f051542d4d0",
+    "call_rankings.csv": "4d8e51fddde4d8b845a7d6fe259169eacad9eefe1533ffa1569ca79f0ac19b1c",
+    "functional_order.csv": "fb2e1de9161e01ea367597817f2a46e5ad8767ffe9e6d70695656241685bc9d8",
+    "envelope_requirements.csv": "1f71acb62cefe7d5aed683af4173a8334962660bdefb1566164f4aa754d41ac4"
+  },
+  "packages": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1"
+  }
+}

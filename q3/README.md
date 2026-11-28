@@ -1,5 +1,11 @@
 # 第三问｜叫声传到企鹅群后，会发生什么？
 
+## 研究分支的声学接入
+
+在 `research/q3-acoustic-adaptation` 中，冻结的 M7 等权保真度只加到接近倾向，再共同重拟合八格概率。接近仍为原始标志的 23 次，发声仍为播放后至少叫过一次。相对同设计的共同距离模型，声学模型在整对与整音轨留出的自然声接近 Brier 分别下降约 0.00076 和 0.00072，差值区间均跨 0。与历史正式流程对读时，接近评分的点估计改善，完整八格损失上升。 [模型、对照与取舍](ACOUSTIC_ADAPTATION.md)
+
+研究输出使用 [新八格及第四问表](../results/q3/acoustic_adaptation/q4_conditional_probabilities.csv)，[共享时间](../results/q3/acoustic_adaptation/shared_time_representative.csv) 的 60 秒终点由同一模型给出，并有[适配非线性模型的连续范围](../results/q3/acoustic_adaptation/boundary/decision_ranges.csv)。用 `python -m q3.acoustic_adaptation --data $data02` 复算，用同一命令加 `--verify` 重放核验。下文保留原 Q3 主文及其数值，供读者对照。
+
 在 139 对海上回放中，自然叫声后有 **91 次**观察到至少一种行为，海浪对照后有 **20 次**。差异主要体现在哪些组合？换到相同情境、距离和群体规模后，差异还在吗？如果企鹅群有回应，通常在什么时候开始？这三个问题分别由实测分布、八组合的条件预测和首发时间回答。 [配对结果](../results/q3/paired_comparisons.csv) · [题源实验](https://ore.eu/article/view/1538)
 
 ## 1. 先看一次播放实际记录了什么

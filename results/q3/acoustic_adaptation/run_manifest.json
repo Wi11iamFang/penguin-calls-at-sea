@@ -1,0 +1,101 @@
+{
+  "version": "q3-acoustic-adaptation-v1",
+  "base_main": "700f579aa27b61f7a9eab9bddb388292f86d856c",
+  "selected": "acoustic",
+  "selection_scope": "research_branch_structural_preference",
+  "input_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "frozen_m7_sha256": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+  "q2_binary_model_sha256": "83b0c89a601977c40a1f300a96cfab87c7cab49fa01259fe37b1759f3927e590",
+  "historical_binary_evidence": {
+    "mode": "independent_binary_approach",
+    "clear_gain_status": "not_satisfied",
+    "precision_maintenance_status": "uncertain",
+    "decision_sha256": "f940bbafaaa69a662dd1987f33921423f707a2d134dad9d48fe16f891f306b9d"
+  },
+  "counts": {
+    "rows": 278,
+    "pairs": 139,
+    "natural_tracks": 28,
+    "heads": 68,
+    "vocal_any": 85,
+    "vocal_net_increase": 81,
+    "approach_flag": 23,
+    "approach_time_available": 28,
+    "control_approach": 0
+  },
+  "validation": {
+    "q4_rows": 480,
+    "representative_rows": 36,
+    "oof_rows": 2780,
+    "states_and_marginals_verified": true,
+    "support_matches_legacy": true,
+    "out_of_fold_membership_matches_legacy": true
+  },
+  "downstream_validation": {
+    "passed": true,
+    "q4_rows": 480,
+    "representative_rows": 36,
+    "q4_waiting_rows": 1920,
+    "representative_time_points": 8784,
+    "oof_time_rows": 2224,
+    "oof_time_folds_train_only": true,
+    "terminal_probability_equals_marginal": true,
+    "support_matches_observations": true,
+    "figure_source_matches_representative_curves": true,
+    "time_interval_scope": "Point predictions. No frozen historical interval reused.",
+    "any_scope": "Exploratory marginal clock. Intermediate joint timing is not modeled."
+  },
+  "continuous_boundary_replay": {
+    "rows": 480,
+    "state_and_marginal_columns": 12,
+    "maximum_absolute_error": 4.440892098500626e-16,
+    "tolerance": 2e-12,
+    "passed": true
+  },
+  "continuous_boundary_verification": {
+    "supported_scenarios_checked": 48,
+    "exported_endpoints_and_midpoints_verified": true
+  },
+  "protected_old_result_file_count": 516,
+  "protected_old_results_unchanged": true,
+  "code_sha256": {
+    "q3/ACOUSTIC_PROTOCOL.md": "0a1993717feee2775e05a7d51e6d3b57b79dad182e4833e5e2e57817da41e5ee",
+    "q3/acoustic_adaptation.py": "d321ba200b5684070687b12e891b1014a2be198e3f32e72ed0b6d556b561482c",
+    "q3/acoustic_joint.py": "02faefacea69cc7ed2bd63412cfbeaa4870586f2bd9588770fa79b3978949d09",
+    "q3/acoustic_outputs.py": "5b2a724bf3e32db9b7f9e7d974781ee79ea3f9ac7d1d150cd510c86a1b70fb53",
+    "q3/acoustic_figures.py": "335c34b26e72ded92d051f9f292b8e528946973d246f9a561e1233040ef437eb",
+    "q2/research/decision_audit.py": "8b2f596b0396264a53b5a63a84cd97ac402604b8c7ce08b41513bc6a3adf4123"
+  },
+  "output_sha256": {
+    "archived_q3_comparison.csv": "646028a78d1f4d055f554063d3a61c502fa84e6af9e76f67a3ea1d464828af2c",
+    "boundary/call_rankings.csv": "4d8e51fddde4d8b845a7d6fe259169eacad9eefe1533ffa1569ca79f0ac19b1c",
+    "boundary/decision_ranges.csv": "e735efe30d71c8b1d85bac0ce0520ee3373cf2dc4c2a2d1185c103870cebb18f",
+    "boundary/envelope_requirements.csv": "1f71acb62cefe7d5aed683af4173a8334962660bdefb1566164f4aa754d41ac4",
+    "boundary/functional_order.csv": "fb2e1de9161e01ea367597817f2a46e5ad8767ffe9e6d70695656241685bc9d8",
+    "boundary/manifest.json": "cb64393686302cba006ffde2f73bb6b4a4af194ce0395d868916753baa7ee68d",
+    "boundary/rule_summary.csv": "87a9e143495a999e52f3e9c6c7ed35d903166f9709a8424a5c4c6f051542d4d0",
+    "boundary/support.csv": "c6189b5b856afe2912cf2d044aaba4bd43e7429403a6d9c56ead9d2733abf5f9",
+    "calibration.csv": "67ae09d15147dea61280bfd0645d83b03b0a5de16f7cd6f7c9ac4d848a6114ab",
+    "comparisons.csv": "bab5aaa51d9f04ed443623958e21a166214a501a4bd95eb96598e0ffe6393685",
+    "figures/shared_time.alignment.json": "33ee9098a8208362865a4e8dfbd7fb81b7cecbc7bf0c5a8de52c4ba30f840161",
+    "figures/shared_time.pdf": "1545bdf2dc4e65816e0435ef57d0d7f7df0e6a398c5c9b9dda813468256c884b",
+    "figures/shared_time.png": "bea3f7d77b5f468f449c4471881e22bc134165186602b175c8a3a87f8d487ea2",
+    "figures/shared_time.svg": "f8043249e84ddbc3b85c47aed9eb1fe1e01cfc9cd6975cad41a631d40b520108",
+    "folds.csv": "c75222994d147c0057c50c93ece6fd0bc7ff3edd87cc9d73172ac3677f60bcb1",
+    "inner_folds.csv": "2dfd7d747a315299440f2dd869eb7e14cc010ace70adbd5a3254051dcdc2c4c0",
+    "joint_model.json": "f5eaa8adc3672c1d42446000850790b1b599fde2defc1d6f91a6db151091ae81",
+    "joint_oof.csv": "6301efa308ac16a8404f7521da43171c172cc9a4cf73ae593c970df1e12f6809",
+    "joint_representative.csv": "47f37cf03150744ce0e1c9f82be89921053d55a9deea909422328e9733b9f721",
+    "output_validation.json": "988695f9c55f10c05bb59fd930a33daca550ca32e033b1998ed7d5a6cbae21f2",
+    "q4_conditional_probabilities.csv": "450e8a75af7b2d0cfc43ef93fd457a32a4c0115ee4ee30b1a47d811a62fe9006",
+    "scalers.csv": "0d05a06561369c2c0d8a8ea13138f423910a9cb605e80b1b5b5d3dfb530c6844",
+    "scores.csv": "34ceddaf67155e958f0f8352365071ac555abcde5c8b0d44118b99264c673551",
+    "shared_time_figure_source.csv": "31b958f1d73de32a1ee8330bea56c206bb68400e0a1a2ef5981359ce4270d8ae",
+    "shared_time_fold_clocks.csv": "69581e64d30e0644574c426e38e541ef4ca0142f0a8647a22330926ca52eccf6",
+    "shared_time_oof.csv": "59cb06503b761042cee1ed1b752c3513fb7bb4e57bd18e9c310ea98fed15347b",
+    "shared_time_q4.csv": "8a68dbef9cea4f6f527e1840a5647ccba242babf208c423159f87b4be9a24380",
+    "shared_time_representative.csv": "c05a1ecf138c28992cfc4924d296809092c8ddd53ac572a92a4e28492518bf5f",
+    "shared_time_representative_curves.csv": "54aec0c998c6d2310ad3f4763cfb7a9747515d8be8d1acc97939e411b53201c3",
+    "tuning.csv": "224aac6bb9d23a1fb61644498dbe47c954c0bf4331c517f53f2ac3c1a448826b"
+  }
+}
