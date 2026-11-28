@@ -1,0 +1,39 @@
+{
+  "version": "q2-acoustic-approach-mainline-v1",
+  "branch": "research/q2-acoustic-approach",
+  "selected_method": "acoustic",
+  "target": "ApproachYesNo == 1",
+  "target_events": 23,
+  "decision_date": "2026-11-28",
+  "decision_basis": "explicit_user_preference_for_acoustically_grounded_structure",
+  "selection_scope": "research_branch_binary_approach_mainline",
+  "competing_methods": [
+    "compact",
+    "free",
+    "quadratic"
+  ],
+  "diagnostic_references": [
+    "global_rate",
+    "type_rate"
+  ],
+  "validated_run_manifest": "results/q2/acoustic_approach/manifest.json",
+  "validated_run_manifest_sha256": "d0ab0cea849c947c380e93ff40031d94fcc4f6afc6798fd662462301d69fb85f",
+  "validation_decision": "results/q2/acoustic_approach/decision.json",
+  "validation_decision_sha256": "f940bbafaaa69a662dd1987f33921423f707a2d134dad9d48fe16f891f306b9d",
+  "predictive_gain_proven": false,
+  "precision_maintenance_status": "uncertain",
+  "main_updated": false,
+  "q3_joint_replaced": false,
+  "q4_radius_updated": false,
+  "entry": "python -m q2.research.approach_mainline",
+  "full_training_fit": {
+    "C_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "selection": "five_grouped_pair_folds_all_stimulus_Brier_then_existing_tie_rule",
+    "model_fits": "selected_acoustic_only",
+    "interpretation": "fit for branch use; no new held-out performance claim"
+  }
+}
