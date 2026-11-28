@@ -1,0 +1,27 @@
+{
+  "source_doi": "10.5281/zenodo.21376649",
+  "study_doi": "10.12688/openreseurope.24618.1",
+  "source_file": "Data02_AfricanPenguins_playbacks_data.csv",
+  "source_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "derived_file": "behavior_inputs.csv",
+  "derived_sha256": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+  "operation": "column selection with one-based data row; no imputation, exclusion or label changes",
+  "rows": 278,
+  "pairs": 139,
+  "net_vocal_events": 81,
+  "columns": [
+    "source_row_1based",
+    "Date",
+    "expID",
+    "Context",
+    "Type",
+    "CallType",
+    "PlaybackTrack",
+    "Distance",
+    "Npenguins",
+    "VocalNcallsBefore",
+    "VocalNcalls",
+    "VocalYesNo",
+    "ApproachYesNo"
+  ]
+}

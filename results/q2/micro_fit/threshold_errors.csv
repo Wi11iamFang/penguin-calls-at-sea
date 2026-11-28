@@ -1,0 +1,8 @@
+model_id,rule,metric,threshold,call,distance_m,observed,prediction,prediction_status,observed_pass,predicted_pass,error_type,near_005
+component_mean_softl1,mean,mean,0.6,modulated,128,0.553166666667,0.608524769852,ok,False,True,false_pass,True
+component_mean_softl1,mean,mean,0.7,twovoice,16,0.697854444433,0.761280460049,ok,False,True,false_pass,True
+component_mean_sse,mean,mean,0.7,twovoice,16,0.697854444433,0.758322227329,ok,False,True,false_pass,True
+direct_mean_softl1,mean,mean,0.7,twovoice,16,0.697854444433,0.759093276062,ok,False,True,false_pass,True
+direct_mean_softl1,mean,mean,0.7,twovoice,128,0.6538526316,0.724153167068,ok,False,True,false_pass,True
+direct_mean_sse,mean,mean,0.7,twovoice,16,0.697854444433,0.758016691326,ok,False,True,false_pass,True
+direct_mean_sse,mean,mean,0.7,twovoice,128,0.6538526316,0.72448978773,ok,False,True,false_pass,True

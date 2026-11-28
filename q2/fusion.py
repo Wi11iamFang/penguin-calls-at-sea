@@ -150,6 +150,8 @@ def run(data_dir,out):
                               row_order_diagnostic, raw_rebound_diagnostics)
     out.mkdir(parents=True,exist_ok=True)
     summary,inputs=load_data(data_dir); raw=raw_array(data_dir)
+    from .retention import retention_summary
+    save_csv(out,'comparison_retention.csv',retention_summary(raw))
     pb=data_dir/'Data02_AfricanPenguins_playbacks_data.csv'
     expected=json.loads(Path(__file__).with_name('expected_inputs.json').read_text())
     if not pb.is_file() or expected.get(pb.name)!=sha(pb):

@@ -1,0 +1,262 @@
+{
+  "kind": "before_retention_mainline_upgrade",
+  "production_model_fitted_parameters": "results/q2/fusion/fitted_parameters.json",
+  "protected_numeric_files": [
+    {
+      "path": "results/q2/fusion/boundary_diagnostics.csv",
+      "sha256": "d8da405fd5c26c430da31e07c1cfa8109f75ab6692930d44305058bf9c76c714",
+      "bytes": 3696
+    },
+    {
+      "path": "results/q2/fusion/call_order_sensitivity.csv",
+      "sha256": "259c1d6706d9dbf381629d8eeb0e10d575824c6eb3bb7c795fb0bb3b4bdf3b23",
+      "bytes": 462996
+    },
+    {
+      "path": "results/q2/fusion/completion_bounds.csv",
+      "sha256": "14bee72e0f03bbc2ece62263574a7862f70ef5d01e1a8eaa4e9a4de7fbac9dd8",
+      "bytes": 5182
+    },
+    {
+      "path": "results/q2/fusion/completion_conditional_bounds.csv",
+      "sha256": "864c2d54c7e8cddc6ddfaee1e62a73d55ea5401924fc4ca76e6487f5be7a2ec5",
+      "bytes": 30658
+    },
+    {
+      "path": "results/q2/fusion/completion_rank_guarantees.csv",
+      "sha256": "8da59127b632de4bccbe5ecc89bcaa0659e4bb3c7e50a2672efccb89cae7f112",
+      "bytes": 19200
+    },
+    {
+      "path": "results/q2/fusion/distance_summary.csv",
+      "sha256": "7d77dad2dc6d575faaf517e2c468a2decc558852672763c7feeee959838008c7",
+      "bytes": 11875
+    },
+    {
+      "path": "results/q2/fusion/example_ranges.csv",
+      "sha256": "f53b8c680fe9ec591997cb4de3e122c92b889b0a330cb5706a354803a2e45c43",
+      "bytes": 33811
+    },
+    {
+      "path": "results/q2/fusion/fit_diagnostics.csv",
+      "sha256": "552bc03f76dde0fb8f5c30bb4948ebdb2e22c973c1ada30cafe45beee1e8dbe3",
+      "bytes": 33865
+    },
+    {
+      "path": "results/q2/fusion/fitted_curves.csv",
+      "sha256": "7110b5cad6426599190dfb80a79580fea6968cff127cff2cc9f581be9069575c",
+      "bytes": 2743010
+    },
+    {
+      "path": "results/q2/fusion/fitted_parameters.json",
+      "sha256": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+      "bytes": 72098
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/comparison.csv",
+      "sha256": "f140c6cb39993946914cebcf7ad080abf22471b67633fd935ed76503bf500265",
+      "bytes": 1130
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/completion_conditional_mean_bounds.csv",
+      "sha256": "dbb5f8e694b7c00bddd0d9ec4ce7806bb6ab9787b075d9f0a6e41a12d25b19c6",
+      "bytes": 242
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/completion_mean_bounds.csv",
+      "sha256": "005e2ac4213c2765769db32c4cd7be2c9240b756beed2b29c8eee96912b8be31",
+      "bytes": 266
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/raw_vs_fitted_support.csv",
+      "sha256": "829bf1c12f305e9f1d884e8dc0c8dfaa68c627bb9a30b5b598d8a6f1cff11fe9",
+      "bytes": 414
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/same_model_rules.csv",
+      "sha256": "7d147f1fda973a58149ac37f7e01ce203654280b6a10aca102f2bd82ee21079d",
+      "bytes": 157
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/selected_ranges.csv",
+      "sha256": "13c53b9dd664657b8566a751ae33ed8a88222d6ac348b843371754ab46b2db7e",
+      "bytes": 275
+    },
+    {
+      "path": "results/q2/fusion/narrative_tables/setting_ranges.csv",
+      "sha256": "f1b44700cf79b73f06831a11d2ee56eba6c9422e65e8257802fac6ef4d92383d",
+      "bytes": 481
+    },
+    {
+      "path": "results/q2/fusion/observed_node_guarantees.csv",
+      "sha256": "0e30c0c7b54486ea7fc993959835cb92a8f8dc62df2fcbbf1adafd1c39feded8",
+      "bytes": 38591
+    },
+    {
+      "path": "results/q2/fusion/playback_checks.csv",
+      "sha256": "186706691cb73f11de7a2b76ce94423073b5a409a15e9e6c21852d9547d3e515",
+      "bytes": 1699
+    },
+    {
+      "path": "results/q2/fusion/raw_first_crossings.csv",
+      "sha256": "7c4debd4e12192d2fc5d9070257f94c5929455b66ecf465fc6019e9a489839c3",
+      "bytes": 5113
+    },
+    {
+      "path": "results/q2/fusion/raw_nodes.csv",
+      "sha256": "42ee2e8d458382b167bee27556947e692fe1155c3407d10e62238f8f1f13bb1f",
+      "bytes": 5693
+    },
+    {
+      "path": "results/q2/fusion/raw_rebounds.csv",
+      "sha256": "e081b15c705faa1d4c985a898a3658ea48828d856b442e9b0e9c2f85e266ef45",
+      "bytes": 1857
+    },
+    {
+      "path": "results/q2/fusion/recommended_curves.csv",
+      "sha256": "4db804021893bd6f1980f504a5ccfc8072a6163e54c8a11b555b3d01461501ae",
+      "bytes": 704908
+    },
+    {
+      "path": "results/q2/fusion/recommended_threshold_grid.csv",
+      "sha256": "543245aa8bc3aa2421c280e6240b1ab1508ac899b481daf984ec9c3f86da15b2",
+      "bytes": 24006
+    },
+    {
+      "path": "results/q2/fusion/row_order_diagnostic.csv",
+      "sha256": "c563a8b3069385de2499c2424cebf439144c80420d466ed4a7f03c8f95791222",
+      "bytes": 3961
+    },
+    {
+      "path": "results/q2/fusion/setting_validation_scores.csv",
+      "sha256": "05db4cce76d8897d23546f51da18725f8434051271dcb044961a99d9fac6ee47",
+      "bytes": 956
+    },
+    {
+      "path": "results/q2/fusion/threshold_local_diagnostic.csv",
+      "sha256": "a4ef69a993bf91d6e32d5d67a6ef4fe7098780fcc0e56c13e433d79d2ed99427",
+      "bytes": 6103
+    },
+    {
+      "path": "results/q2/fusion/threshold_ranges.csv",
+      "sha256": "ba63b2d40d84b10a950238b0a847d3550d477776a56c84776486bc2c1e041d52",
+      "bytes": 1349095
+    },
+    {
+      "path": "results/q2/fusion/threshold_stability.csv",
+      "sha256": "5b1a56b279fe83cc7af1351b5630339b64914684d936c88eb08f7b1359b2192b",
+      "bytes": 44943
+    },
+    {
+      "path": "results/q2/fusion/training_residuals.csv",
+      "sha256": "83e6b120a38efaa733b7a28a32bc0645f415934e3da1fdcc262b9f380ab86aae",
+      "bytes": 44984
+    },
+    {
+      "path": "results/q2/fusion/unified_validation.csv",
+      "sha256": "aa51daa2914ba84a022ed72de41e2fb57fba63eeeaf6453b279c6032119df96e",
+      "bytes": 1699
+    },
+    {
+      "path": "results/q2/fusion/validation_by_call.csv",
+      "sha256": "f5aab0098dfd486f852e5313a1e0a875fecabf5247019d14dbc6218664e71952",
+      "bytes": 7264
+    },
+    {
+      "path": "results/q2/fusion/validation_by_distance_m.csv",
+      "sha256": "e03191e7d37149e227ef716c17b527180a4c81408706d935daf54c77d9a1de0a",
+      "bytes": 11032
+    },
+    {
+      "path": "results/q2/fusion/validation_by_metric.csv",
+      "sha256": "e65d8370633af3aabfa2b14c9ffae7de1b2686076213e76012f350e73c66f301",
+      "bytes": 4354
+    },
+    {
+      "path": "results/q2/fusion/validation_edf2.5_predictions.csv",
+      "sha256": "fde022fe2da0ad8a276b96c7a00e898bb7828b5cc723870fcbad01997fdb4d65",
+      "bytes": 11916
+    },
+    {
+      "path": "results/q2/fusion/validation_edf3.5_predictions.csv",
+      "sha256": "0f9f396f2651f4a34a7a824dcf895cb0a9dc538d3f315ccbfeaa59cbdcf12a63",
+      "bytes": 11895
+    },
+    {
+      "path": "results/q2/fusion/validation_median_predictions.csv",
+      "sha256": "ccbbe9cd5834a4548364cc4e59c847303d2f97a870e465c4067822d9ed18f620",
+      "bytes": 22724
+    },
+    {
+      "path": "results/q2/fusion/validation_predictions.csv",
+      "sha256": "6970368296987e8846909edb9e9d1e6e976734166846a56e398afaf7f248322a",
+      "bytes": 127281
+    },
+    {
+      "path": "results/q2/fusion/validation_scores.csv",
+      "sha256": "39b272956083f388c0b641290412b029d95f2856e44fff8109f1c0a10e015806",
+      "bytes": 2346
+    }
+  ],
+  "excluded_metadata": [
+    "run_manifest.json",
+    "selection.json",
+    "verification.json",
+    "reproducibility_reference.json",
+    "peer_agreement.json"
+  ],
+  "original_inputs": [
+    {
+      "name": "Data03_correlation1m_flat_call_spectrogram.csv",
+      "sha256": "a75ab6b2828ed7f7529151c9fb9ba253cf7ab37c7e59f232395adb4d8c43f045",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data03_correlation1m_flat_call_spectrogram.csv"
+    },
+    {
+      "name": "Data04_correlation1m_modulated_call_spectrogram.csv",
+      "sha256": "2934077adf9fc73a292c1598bc8960ed8aac0964f59dc5cf8aa644db504ac0c8",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data04_correlation1m_modulated_call_spectrogram.csv"
+    },
+    {
+      "name": "Data05_correlation1m_twovoice_call_spectrogram.csv",
+      "sha256": "7b2caf853e081badf344336204ff1a348a9251185a8fc863597ccf56eeadbd86",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data05_correlation1m_twovoice_call_spectrogram.csv"
+    },
+    {
+      "name": "Data06_correlation1m_flat_call_amplitude_spectrum.csv",
+      "sha256": "3ad36a05550833806aa8eb9907ad17ef5c2ac2a49ee9360f14c60f4f6013bb64",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data06_correlation1m_flat_call_amplitude_spectrum.csv"
+    },
+    {
+      "name": "Data07_correlation1m_modulated_call_amplitude_spectrum.csv",
+      "sha256": "242c542f98a9220e37d4dbbc9919a623adc5313ad5d090d391cdc0822033cc14",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data07_correlation1m_modulated_call_amplitude_spectrum.csv"
+    },
+    {
+      "name": "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv",
+      "sha256": "0e30187ab35b9951c631b42d783b316e1c2bab8df5880f2a7245cc0b1625fdd5",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data08_correlation1m_twovoice_call_amplitude_spectrum.csv"
+    },
+    {
+      "name": "Data09_correlation1m_flat_call_envelope.csv",
+      "sha256": "99fcc427448d7abac15dcf097b73095a25942ab2094fbe2a8274b51da1293ed4",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data09_correlation1m_flat_call_envelope.csv"
+    },
+    {
+      "name": "Data10_correlation1m_modulated_call_envelope.csv",
+      "sha256": "100aac915d008ccc6775cd7b4b5ccbb3e65769c760b0dbacb42f617b6e09e771",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data10_correlation1m_modulated_call_envelope.csv"
+    },
+    {
+      "name": "Data11_correlation1m_twovoice_call_envelope.csv",
+      "sha256": "7644f11053056cfc3e86db0ebce98001ee9e7d7ee428602101cf18acd083157c",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data11_correlation1m_twovoice_call_envelope.csv"
+    },
+    {
+      "name": "Data02_AfricanPenguins_playbacks_data.csv",
+      "sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+      "path": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date\\Data02_AfricanPenguins_playbacks_data.csv"
+    }
+  ],
+  "raw_directory": "C:\\Users\\p-c\\Desktop\\xjtu_info\\比赛\\亚太杯\\2026 APMCM Problems B&C&D\\2026 APMCM Problems B&C&D\\2026 APMCM Problems\\2026 APMCM Problem C\\date",
+  "scope": "All pre-existing CSV outputs and fitted parameters are protected, including narrative tables and interfaces; no prediction or radius may change."
+}

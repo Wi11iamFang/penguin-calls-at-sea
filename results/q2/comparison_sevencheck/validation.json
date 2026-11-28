@@ -1,0 +1,6 @@
+{
+  "sevencheck_head": "77bf51fc516bc3f1572694007a6855061c15da22",
+  "max_component_curve_difference_on_behavior_rows": 6.6851729707551044e-09,
+  "curve_comparison_scope": "archived rounded sevencheck parameters versus frozen current M7, both evaluated on natural Data02 rows",
+  "score_scope": "new fixed weight comparator, C selected inner, baseline includes log1p before unlike original sevencheck bridge"
+}

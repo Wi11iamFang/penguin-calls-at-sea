@@ -1,0 +1,153 @@
+{
+  "version": "q2-functional-v1",
+  "input_hashes": {
+    "behavior_inputs": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+    "source_manifest": "431bd0af7288fdab9b6566679823774c51d16393b89f8655d011b33008fe1bb8",
+    "frozen_curve_parameters": "e41a1dc92229dff165392c3dbb715bb98147552df71f87c20f6aa04c8e7976a8",
+    "protocol": "838ab5e3d81826867f8d45bab1c302ab1890a9211d59f05e1dfe0ac6a5c19e02"
+  },
+  "source_data": {
+    "source_doi": "10.5281/zenodo.21376649",
+    "study_doi": "10.12688/openreseurope.24618.1",
+    "source_file": "Data02_AfricanPenguins_playbacks_data.csv",
+    "source_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+    "derived_file": "behavior_inputs.csv",
+    "derived_sha256": "16d91bab29703e598b832e035e60e08e7b526d71f67241f2e3bf9d4d233b50f6",
+    "operation": "column selection with one-based data row; no imputation, exclusion or label changes",
+    "rows": 278,
+    "pairs": 139,
+    "net_vocal_events": 81,
+    "columns": [
+      "source_row_1based",
+      "Date",
+      "expID",
+      "Context",
+      "Type",
+      "CallType",
+      "PlaybackTrack",
+      "Distance",
+      "Npenguins",
+      "VocalNcallsBefore",
+      "VocalNcalls",
+      "VocalYesNo",
+      "ApproachYesNo"
+    ]
+  },
+  "code_hashes": {
+    "q2/research/functional.py": "5d513baf81be717d484baa725c96483a965d8feb5be245767f4255480ffca9a4",
+    "q2/fusion_models.py": "d5d69fe3a388e34546fd3283a96d0064a5c9b4403a9c898f0815f0d23db27a37",
+    "q2/models.py": "3e703ad5b2ba13b37d44ccc28f162f74fd74d627ff36d2d2c2f0aa8e4bdf3444"
+  },
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit_learn": "1.4.2"
+  },
+  "candidate_order": [
+    "base",
+    "distance_quad",
+    "mean_equal",
+    "geometric_equal",
+    "softmin_equal",
+    "hard_min",
+    "mean_spectral",
+    "geometric_spectral",
+    "softmin_spectral",
+    "mean_temporal",
+    "geometric_temporal",
+    "softmin_temporal"
+  ],
+  "C_values": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "output_methods": [
+    "base",
+    "distance_quad",
+    "mean_equal",
+    "geometric_equal",
+    "softmin_equal",
+    "hard_min",
+    "selected_compensation",
+    "selected_weights"
+  ],
+  "rho_values": {
+    "mean": 1.0,
+    "geometric": 0.0,
+    "softmin": -2.0,
+    "hard_min": "negative_infinity"
+  },
+  "weights": {
+    "equal": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "spectral": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "temporal": [
+      0.25,
+      0.25,
+      0.5
+    ]
+  },
+  "base_features": [
+    "flat",
+    "mod",
+    "tv",
+    "searching",
+    "after",
+    "natural_searching",
+    "natural_after",
+    "log_distance_50",
+    "flat_log_distance",
+    "mod_log_distance",
+    "tv_log_distance",
+    "log_group_size_8",
+    "log1p_before_calls"
+  ],
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed_pair": 2026112708,
+  "bootstrap_seed_track": 2026112709,
+  "validation": "both",
+  "output_sha256": {
+    "data_audit.json": "7162b51a532757e96396d7e7fd6ba1018ba3dd6e470fdea68119d3ed2d2e80cb",
+    "frozen_cue_values.csv": "3db45f80d54d4aa06b038b0831e77ee3ec3419c5aa9a9aa0c8c6fda41efe9b74",
+    "scores.csv": "42e21bd5d515b1a55b8dac81968ef70ca1f743fe3ed46682d5829e08f2bb440a",
+    "pair/oof.csv": "78dca500f053a90f1b17fb28ab09f111478023df3c4d6bbc77c121a6abce623f",
+    "pair/outer_folds.csv": "477f08116b0fbe22a6ecf183d4e8945e1b227b7415996c0d03e6afd5580df6c1",
+    "pair/inner_folds.csv": "a526defd3dd4e2421e05783fe36f6e9838bb4b025f2e046fee22eb0980df5099",
+    "pair/inner_scores.csv": "0be85d59f12948213520a80fdfd4e33bd2fe6d99a63df4740b80c6156249e903",
+    "pair/selections.csv": "a1c4d85e8389cb68b84610815e1bd12cef8ecb876ee7a841a97442dc1ce142fb",
+    "pair/coefficients.csv": "b6f2cec5ea9a8038dfbbdd5b4968007a670619dc56c7fbbf2d75d8ec530b31da",
+    "pair/scores.csv": "4ead719cf317b87405108d3984f73a3873c972c3194b8ef6e487e439e2733866",
+    "pair/calibration.csv": "4e4b09d53506fd125f374c8280c2fadae90a06a4a6681080cad3225546cd8366",
+    "pair/paired_differences.csv": "73fde91251cbab7e005cc9299fee1f3297ec277804dba1c9daa8d6be0a0c387c",
+    "pair/outer_preprocessing.json": "513e6a160fccc79d536905d804d75cded0f1abd22ea75db64abcd0aa6741b81d",
+    "track/oof.csv": "448d458a806f2d6461438debb1fb11fb81568eeb27b621aafb745c0433f70aa4",
+    "track/outer_folds.csv": "57c0593f4e777ccf2bbec32a971c6fc442328540bf2758b7b53408672a1cb3bb",
+    "track/inner_folds.csv": "7a5e24557ac2c15cf16e42599363ac5b39c08316f74d5e8eff81ebf9abccd464",
+    "track/inner_scores.csv": "3541c95811be8f188ef5d12e63f496c23eeff007a93ad09199469cdec627ca7c",
+    "track/selections.csv": "7d6714b7753cee63815f44ddf27c725774e7dadf2bd01508b51092d2718ca085",
+    "track/coefficients.csv": "7ead145d1a17f74c7701904d1cc7f082ea1d682264b180e26919de4df0432222",
+    "track/scores.csv": "52acb28a1768dec239477ec35679f79f3b82b4741078aee06aefab36af12dbe8",
+    "track/calibration.csv": "2bcf96cf7730fc987454719f70082692790174d6add1b8565a6d3a33af9f83db",
+    "track/paired_differences.csv": "d6d06be2a096f24fb2deee8b980a6762680b2a7709c53c9730debec2783f6840",
+    "track/outer_preprocessing.json": "57d01819c27e43922f9f250ce552b8e80111d67d7f2cd0163b99678df3115ea5"
+  },
+  "input_unchanged": true,
+  "changed_production_model": false,
+  "scope": "exploratory cross-dataset functional prediction; not new-sample or auditory calibration",
+  "residualization": "per natural call type train-only OLS on intercept and log distance",
+  "control_extra_feature": "zero before and after residualization",
+  "model_selection": "all candidate and C choices inside each outer training set",
+  "uncertainty": "paired cluster bootstrap of fixed nested OOF; no model refitting in resamples"
+}

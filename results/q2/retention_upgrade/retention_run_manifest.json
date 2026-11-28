@@ -1,0 +1,169 @@
+{
+  "version": "fusion-v2",
+  "python": "3.12.4",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.4.2",
+    "matplotlib": "3.8.4"
+  },
+  "inputs": [
+    {
+      "file": "Data03_correlation1m_flat_call_spectrogram.csv",
+      "sha256": "a75ab6b2828ed7f7529151c9fb9ba253cf7ab37c7e59f232395adb4d8c43f045",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data04_correlation1m_modulated_call_spectrogram.csv",
+      "sha256": "2934077adf9fc73a292c1598bc8960ed8aac0964f59dc5cf8aa644db504ac0c8",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data05_correlation1m_twovoice_call_spectrogram.csv",
+      "sha256": "7b2caf853e081badf344336204ff1a348a9251185a8fc863597ccf56eeadbd86",
+      "rows": 300,
+      "valid_values": 1860
+    },
+    {
+      "file": "Data06_correlation1m_flat_call_amplitude_spectrum.csv",
+      "sha256": "3ad36a05550833806aa8eb9907ad17ef5c2ac2a49ee9360f14c60f4f6013bb64",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data07_correlation1m_modulated_call_amplitude_spectrum.csv",
+      "sha256": "242c542f98a9220e37d4dbbc9919a623adc5313ad5d090d391cdc0822033cc14",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data08_correlation1m_twovoice_call_amplitude_spectrum.csv",
+      "sha256": "0e30187ab35b9951c631b42d783b316e1c2bab8df5880f2a7245cc0b1625fdd5",
+      "rows": 300,
+      "valid_values": 1860
+    },
+    {
+      "file": "Data09_correlation1m_flat_call_envelope.csv",
+      "sha256": "99fcc427448d7abac15dcf097b73095a25942ab2094fbe2a8274b51da1293ed4",
+      "rows": 300,
+      "valid_values": 1960
+    },
+    {
+      "file": "Data10_correlation1m_modulated_call_envelope.csv",
+      "sha256": "100aac915d008ccc6775cd7b4b5ccbb3e65769c760b0dbacb42f617b6e09e771",
+      "rows": 300,
+      "valid_values": 2030
+    },
+    {
+      "file": "Data11_correlation1m_twovoice_call_envelope.csv",
+      "sha256": "7644f11053056cfc3e86db0ebce98001ee9e7d7ee428602101cf18acd083157c",
+      "rows": 300,
+      "valid_values": 1860
+    },
+    {
+      "file": "Data02_AfricanPenguins_playbacks_data.csv",
+      "sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5"
+    }
+  ],
+  "sources": {
+    "__init__.py": "c0493450f9dadc12665298573bed21eadc4d990dc906fc37d87f4839eab42cc9",
+    "__main__.py": "f1844f594b90b8b4420319aab81f01c702527f6866fd4d60d6f07f64039682cd",
+    "figures.py": "6862748c8e6acd382841ab02dbb39c6eefc67142f73478ce9c5b9c355a854db2",
+    "fusion.py": "a678556438aaf83ef100eb119831639733ef555e1fe96f491b6b277cdda750e6",
+    "fusion_figures.py": "3c34d955be8ecde045cbd1ce29e49f035bdf157a577e8e61332e394fe001981d",
+    "fusion_models.py": "d5d69fe3a388e34546fd3283a96d0064a5c9b4403a9c898f0815f0d23db27a37",
+    "legacy_report.py": "f812a605008da1489db23dc10a2c83ec98bbb12f9974d46b16760074f06ca81c",
+    "models.py": "3e703ad5b2ba13b37d44ccc28f162f74fd74d627ff36d2d2c2f0aa8e4bdf3444",
+    "report.py": "c15ea44defa4a39a9e3358b728e742527e9ee58f4d3bfb6f8a3b5ca87da818e0",
+    "retention.py": "789596544e84e72afd3a72a10fc74b12e775c73a8c6d8c403ef6250d207f464b",
+    "task_audit.py": "9dbe98e1bb7c388554769302a8a826b2877e476d80b3053fa8b33e8686d453cc",
+    "test_fusion.py": "1e441c6b107fdc5c90c89b8b446bde69558881f7e7103bf3283f830919484c41",
+    "test_q2.py": "ae33c23c02076f39fa58ba746810394fe5aebeda65c787aaf4306a56f464d171",
+    "test_retention.py": "80bbd3bf54db3ac3ee4127460aeb7e1de3504a4f58724b3167dd49220f5261d4",
+    "test_task_audit.py": "d019b9a7e6bf346f808dfb08930822e2445a75055c3dda1daad236865ba33cb4",
+    "test_uncertainty.py": "e0892e87c56f6369e909d13a6df7bbaed59b850fb9e666adb9775afbcb5d6236",
+    "uncertainty.py": "0eb166b717bffb8cf0361f1d87ecce67ae80741e0347a8748828cb77c62b10ce",
+    "verify_peer.py": "15017db624661757858089d0ae8d82d8ec27b41be95605605639b22a82ed5d23"
+  },
+  "main_folds": [
+    8.0,
+    16.0,
+    32.0,
+    64.0,
+    128.0
+  ],
+  "boundary_folds": [
+    4,
+    256
+  ],
+  "main_expected_counts": {
+    "components": 45,
+    "mean": 15,
+    "all": 15
+  },
+  "roles": {
+    "mean": "M7",
+    "all": "M4"
+  },
+  "row_order_diagnostic_seed": 20261126,
+  "threshold_grid": [
+    0.4,
+    0.41,
+    0.42,
+    0.43,
+    0.44,
+    0.45,
+    0.46,
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.57,
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67,
+    0.68,
+    0.69,
+    0.7,
+    0.71,
+    0.72,
+    0.73,
+    0.74,
+    0.75,
+    0.76,
+    0.77,
+    0.78,
+    0.79,
+    0.8,
+    0.81,
+    0.82,
+    0.83,
+    0.84,
+    0.85,
+    0.86,
+    0.87,
+    0.88,
+    0.89,
+    0.9
+  ],
+  "peer_reference": "zeta-fivecheck-git bcf258a9a275dcfa20fe09f28d15f8ea1c6b1697; reviewed Q2 formulas, no runtime dependency",
+  "protocol_sha256": "f0bc64c1e34ccd354b1ebbe894f2b7cb9df1db28cb03b06e5c4d689c623f8081",
+  "run_scope": "full reproduction in scratch; only new retention evidence promoted to production directory",
+  "retention_output_sha256": "b37455c140127103f305585ba142ed46dd037e6446e8dc22fa04011fab21ac93"
+}

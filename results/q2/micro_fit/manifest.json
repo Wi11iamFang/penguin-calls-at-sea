@@ -1,0 +1,9 @@
+{
+  "scope": "exploratory historical distance-holdout, same mean target and thresholds",
+  "input_sha256": "7d77dad2dc6d575faaf517e2c468a2decc558852672763c7feeee959838008c7",
+  "baseline_predictions_sha256": "6970368296987e8846909edb9e9d1e6e976734166846a56e398afaf7f248322a",
+  "code_sha256": "990b21eaa2df8e85eb593cec791b0df48e6d55dd179e2ea5f913e6b5fc54bb2b",
+  "robust_scale": 0.05,
+  "models_refit_in_isolated_output": true,
+  "production_model_changed": false
+}
