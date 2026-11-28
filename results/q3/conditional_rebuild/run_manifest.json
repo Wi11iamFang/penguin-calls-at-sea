@@ -1,0 +1,31 @@
+{
+  "version": "q3-conditional-rebuild-v1",
+  "scope": "archived_oof_exploratory_rebuild",
+  "source_revision_reference": "bf3bcb3dc45cda21ac42a03cb648f3bdd37e96a2",
+  "data_sha256": "1480671419ace67d8e94d819c758f2954550a7a40cba92ad43fd9ffa392a61a5",
+  "input_sha256": {
+    "results/q3/derived_events.csv": "c7915a8e77602b7c25aa26e13e3b8e11119ab9a04908785a27caa383cee10707",
+    "results/q3/acoustic_adaptation/joint_oof.csv": "6301efa308ac16a8404f7521da43171c172cc9a4cf73ae593c970df1e12f6809",
+    "results/q3/acoustic_adaptation/run_manifest.json": "fad7b6d940c9236305a566360c337a187870c6183bfcf33f775bce99277fd93c",
+    "results/q3/joint_pair_folds.csv": "187dd5bd7458f7a5a7a23d29bb9e4c2f85a0e0ef7100022467e9eb3777415236",
+    "results/q3/joint_track_folds.csv": "a1591e1efc39106d01ed9b0ca302cb54801d18e4a668a258eb727d49d9e7ced0",
+    "results/q3/joint_oof_pair_bernoulli.csv": "b45530ac5ca07d007410e980f108bde75e9836ad1f43718d6d300f54740ffe37",
+    "results/q3/joint_oof_track_bernoulli.csv": "c2f2a9d617444c422cdd518974b48a295fec785453e30f883a033461a43922f0"
+  },
+  "script_sha256": "44c864f2412e6ea01fe964fa50b86b9507b5dd6b1eef0204f40dcb9a3cd70adf",
+  "joint_state_code_sha256": "b137602581793fa2f066c67035e5b292870b01516f4e13256315acd295717845",
+  "libraries": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.4.2"
+  },
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261130,
+  "output_sha256": {
+    "scores.csv": "60dba34d49ba0ca17e04a40829b0f4d82f02e91fe26edc140f76e75de8626a1b",
+    "contrasts.csv": "3c4845dc5ff4cc9cc546eedf825158a670864f21fedea96cb211c75897a861bc",
+    "eight_state_oof.csv": "e559a2c656fc701a3bbc45d905405b75313c84e3e5d7d8c4311e6d957e082703",
+    "true_111_diagnostic.csv": "e397743731e638fa5b3a041f453c481426305e87334b17addd076a324c22fd0e",
+    "checks.json": "4356a5ce1be2f77d469354796e8c23d560532230a878c5730ccaafb5c006ade2"
+  }
+}
