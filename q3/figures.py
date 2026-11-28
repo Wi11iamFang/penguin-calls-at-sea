@@ -102,10 +102,12 @@ def run(out):
     fig.text(.065,.035,'60秒未发生者仍保留；零秒事件不改写；这里只描述观察，不代表8只、固定距离的预测。',fontsize=8,color='#555555')
     pd.DataFrame(curve_rows).to_csv(out/'survival_figure_source.csv',index=False)
     save(fig,fo,'survival_observed_cumulative')
-    contract='''# 图件说明与绘图约定
+    contract='''# 第三问原诊断图与补图
+
+以下说明逐距离的原八格差值图、校准图及实测累计比例图。当前主文四张图见[第三问正文](../../q3/README.md)，由 q3.paper_figures 从存档结果重建。
 
 主要问题：固定情境、距离、群体规模和播放前发声，换成自然声后八种回应组合的概率如何变化？
-图为 quantitative grid，三个面板分别检验同一分布变化在三种情境中的表现；主图100米，50与150米为补图。保留000–111全部八格，没有以小概率为由删格。实跑估计与音轨整簇bootstrap95%区间取自joint_contrasts.csv；并非逐群体从一个状态转移到另一个状态的因果路径。区间固定模型选择，单一control录音和未知企鹅身份的外推不确定性不被覆盖。
+三个面板按三种情境展开，50、100 和 150 米各有一张差值图。每张保留 000–111 全部八格。模型估计与自然音轨整簇重抽样的 95% 区间取自 joint_contrasts.csv。差值为同条件下两种播放的概率之差。区间固定模型选择，条件于唯一的海浪录音。
 导出Python/matplotlib的PDF、SVG（文本可编辑）、300dpi PNG。最终画布10.6×5.5英寸，可用于横向排版，文字不低于8pt。源数据与脚本同步交付。所有面板对齐在导出前检查；PDF字号和碰撞检查另存QA文件。校准图不作独立假设检验，不以五个分箱证明个别稀疏条件可靠。
 '''
     (out/'figure_contract.md').write_text(contract,encoding='utf-8')

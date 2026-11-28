@@ -27,9 +27,9 @@ def main():
         shared_latency(out=out/'shared_latency', joint_path=out/'joint_representative.csv')
         timing(root, out, args.time_bootstrap)
     from .figures import run as figures
-    from .joint_figure import run as joint_figure
+    from .paper_figures import run as paper_figures
     figures(out)
-    joint_figure(out)
+    paper_figures(out)
     from .report import run as report
     report(root,out)
     manifest={'python':platform.python_version(),'platform':platform.platform(),
