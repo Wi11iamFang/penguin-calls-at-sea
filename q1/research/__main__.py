@@ -35,7 +35,7 @@ def audio_inventory(directory):
             "scope": "Inventory of provided examples, not an audio classifier evaluation."}
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--audio-dir", type=Path)
@@ -43,7 +43,7 @@ def main():
                         help="Result container; verified runs are published via CURRENT.json.")
     parser.add_argument("--bootstrap-draws", type=int, default=2000)
     parser.add_argument("--skip-plots", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     if args.bootstrap_draws < 100:
         parser.error("At least 100 bootstrap draws are required (default 2000).")
     data = load_data(args.data)
