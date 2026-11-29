@@ -493,6 +493,7 @@ Data02 的 `VR1–VR19` 依次记录回应叫声的声型。在78次记录到发
 | Q4信号情景、岸上证据与逐视频时间 | [第四问主结果](q4/README.md) · [正式Q3衔接](q4/MAIN_HANDOFF.md) |
 | 大模型声谱复核与回叫归属的敏感性 | [声画证据、数学分析及复算](research/vocal_attribution/README.md) · [论文引文与数据出处](research/vocal_attribution/SOURCES.md) |
 | 旧版本与历史探索 | [历史资料导航](docs/history/README.md) |
+| 问题分析与建模怎样分工、论文怎样安排侧重 | [华为杯D24106570027原文与写作迁移分析](docs/writing_references/D24106570027/README.md) |
 
 使用Python 3.12，安装根目录依赖，将数据路径替换为比赛附件中的原始Data01：
 
